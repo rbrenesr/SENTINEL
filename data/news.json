@@ -1,8 +1,282 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-11-30T01:18:09.440848+00:00",
-  "lastAttemptAt": "2026-11-30T01:18:09.440848+00:00",
+  "updatedAt": "2026-11-30T10:06:35.329090+00:00",
+  "lastAttemptAt": "2026-11-30T10:06:35.329090+00:00",
   "items": [
+    {
+      "title": "Pakistan sends troops to Saudi Arabia to help defend against Houthis",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
+      "canonicalUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis",
+      "source": "Al Jazeera",
+      "category": "Conflictos",
+      "published": "2026-11-30T09:43:01+00:00",
+      "summary": "Pakistan’s military says it is sending troops to support Saudi Arabia as it continues to be attacked by Yemen’s Houthis.",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "troops"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-11-30T10:06:35.329090+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
+      "id": "f21dbe439b6ef1c634f7",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "SA",
+          "label": "Arabia Saudita",
+          "relation": "mentioned",
+          "matchedAlias": "Saudi Arabia",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss"
+        },
+        {
+          "countryCode": "PK",
+          "label": "Pakistán",
+          "relation": "mentioned",
+          "matchedAlias": "Pakistan",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss"
+        },
+        {
+          "countryCode": "YE",
+          "label": "Yemen",
+          "relation": "mentioned",
+          "matchedAlias": "Yemen",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Rodrigo Duterte trial begins over killings during Philippine ‘war on drugs’",
+      "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
+      "canonicalUrl": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
+      "source": "The Guardian World",
+      "category": "Conflictos",
+      "published": "2026-11-30T09:20:06+00:00",
+      "summary": "Former leader, 81, faces charges of crimes against humanity at international criminal court Rodrigo Duterte has become the first Asian leader to go on trial at the international criminal court, where the former president of the Philippines is facing three charges of crimes against humanity for his “war on drugs” that killed thousands. Wearing a grey suit and no tie, the 81-year-old, who once said he would be “happy to slaughter” millions of drug addicts, pleaded not guilty to the charges. He had been awaiting trial in a detention cell in the Netherlands after being arrested in Manila last year and flown to The Hague on a chartered jet. Contin",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "war"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-11-30T10:06:35.329090+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
+      "id": "68479e523af1e5c079b3",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "NL",
+          "label": "Países Bajos",
+          "relation": "mentioned",
+          "matchedAlias": "Netherlands",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs"
+        },
+        {
+          "countryCode": "PH",
+          "label": "Filipinas",
+          "relation": "mentioned",
+          "matchedAlias": "Philippines",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Inyección de entidades externas XML en Multidomain MDM de Informatica",
+      "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/inyeccion-de-entidades-externas-xml-en-multidomain-mdm-de-informatica",
+      "canonicalUrl": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/inyeccion-de-entidades-externas-xml-en-multidomain-mdm-de-informatica",
+      "source": "INCIBE-CERT",
+      "category": "Ciberseguridad",
+      "published": "2026-11-30T09:14:50+00:00",
+      "summary": "Inyección de entidades externas XML en Multidomain MDM de Informatica Lun, 30/11/2026 - 10:14 Aviso Recursos Afectados Interfaz REST de Multidomain MDM de Informática. Descripción INCIBE ha coordinado la publicación de una vulnerabilidad en Multidomain MDM de Informatica, una plataforma de gestión de datos maestros. La vulnerabilidad ha sido descubierta por Alfredo (A.K.A Hans_Moleman.PNG). A esta vulnerabilidad se le ha asignado el siguiente código, puntuación base CVSS v4.0, vector del CVSS y tipo de vulnerabilidad CWE: CVE-2026-127054: CVSS v4.0: 7.2 | CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:L/VA:L/SC:N/SI:N/SA:N | CWE-611 Identificador ",
+      "language": "es",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Ciberseguridad",
+        "reason": "summary_context",
+        "signals": [
+          "cve-2026",
+          "vulnerabilidad"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-11-30T10:06:35.329090+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
+      "id": "21494f4a4ae9592cf9ec",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "official_advisory",
+      "countries": [],
+      "locations": []
+    },
+    {
+      "title": "Hear the eerily human AI bots cold calling Australians about their super",
+      "url": "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super",
+      "canonicalUrl": "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super",
+      "source": "The Guardian World",
+      "category": "IA",
+      "published": "2026-11-30T06:00:30+00:00",
+      "summary": "Alex sounds like a helpful call centre worker – but is in fact AI encouraging people to make ‘significant decisions about their retirement savings’ Get our breaking news email , free app or daily news podcast Alex sounds like a friendly Australian call centre worker who uses word fillers like “uh” and an audible breath as he pitches a free superannuation health check. Surrounded by background office chatter, he drops in Australian-accented words and phrases – “gotcha”, “fair enough”, “awesome” and “yeah” – to keep the call sounding unscripted. Continue reading...",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "IA",
+        "reason": "title_topic",
+        "signals": [
+          "ai"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-11-30T10:06:35.329090+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
+      "id": "57b63e3d5097ec1ce6bf",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [],
+      "locations": []
+    },
+    {
+      "title": "Yemen leader vows to continue military operations ‘until Houthis defeated’",
+      "url": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss",
+      "canonicalUrl": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated",
+      "source": "Al Jazeera",
+      "category": "Conflictos",
+      "published": "2026-11-30T05:41:56+00:00",
+      "summary": "Yemen's Rashad al-Alimi gives updates on ongoing military operations across Marib, Taiz, Saada and Hodeidah.",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "military"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-11-30T10:06:35.329090+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
+      "id": "257c2332554327cd2af2",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "YE",
+          "label": "Yemen",
+          "relation": "mentioned",
+          "matchedAlias": "Yemen",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Rightwing figures hail Spain election as Le Pen celebrates ‘patriotic wave’ sweeping Europe",
+      "url": "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe",
+      "canonicalUrl": "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe",
+      "source": "The Guardian World",
+      "category": "Conflictos",
+      "published": "2026-11-30T03:17:40+00:00",
+      "summary": "French presidential frontrunner among the loudest voices proclaiming the triumph of the People’s party and Vox as sign of the right’s rise across the EU Spain’s rightwing parties win majority, ending Sánchez era Spanish election – latest updates Rightwing leaders across Europe have leapt on the victory of the People’s party (PP) and Vox in Spain’s general election as a signal of a “patriotic wave” set to sweep across the continent, as they look ahead to major elections in some of the EU’s largest countries over the next 12 months. Marine Le Pen, the frontrunner in next year’s French presidential election, said that through working with Vox – ",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "summary_context",
+        "signals": [
+          "elections",
+          "presidential election"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-11-30T10:06:35.329090+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
+      "id": "8cdde7b14f86cac75616",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "ES",
+          "label": "España",
+          "relation": "mentioned",
+          "matchedAlias": "Spain",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.theguardian.com/world/2026/nov/30/right-wing-figures-hail-spain-election-results-pp-vox-win-europe"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "3 claves de la victoria de la derecha en las elecciones en España (y qué puede cambiar si Vox entra en el gobierno)",
+      "url": "https://www.bbc.com/mundo/articles/cx8dve3p7918o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.com/mundo/articles/cx8dve3p7918o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Mundo",
+      "category": "Conflictos",
+      "published": "2026-11-30T01:22:40+00:00",
+      "summary": "Tras ocho años de Pedro Sánchez en el poder, el PP de Alberto Núñez Feijóo necesita el apoyo de Vox para gobernar España, y ese pacto podría marcar las políticas del nuevo ejecutivo en inmigración, vivienda e impuestos.",
+      "language": "es",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "elecciones"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-11-30T10:06:35.329090+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
+      "id": "e0b8eebe80c1a9a4ccd6",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "ES",
+          "label": "España",
+          "relation": "mentioned",
+          "matchedAlias": "España",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.bbc.com/mundo/articles/cx8dve3p7918o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "locations": []
+    },
     {
       "title": "VIDEO: Así te contamos las elecciones en España en BBC Mundo",
       "url": "https://www.bbc.com/mundo/watch/c60rkpwjxqxqo?at_medium=RSS&at_campaign=rss",
@@ -24,7 +298,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-30T01:18:09.440848+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "239e64bfb43537ed06a4",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -42,13 +316,13 @@
       "locations": []
     },
     {
-      "title": "Elecciones en España: el conservador PP y la extrema derecha de Vox superan la mayoría absoluta",
+      "title": "Elecciones en España: el conservador Partido Popular logra la victoria y podrá gobernar con el apoyo de la extrema derecha de Vox",
       "url": "https://www.bbc.com/mundo/articles/cwgklzygd5gno?at_medium=RSS&at_campaign=rss",
       "canonicalUrl": "https://www.bbc.com/mundo/articles/cwgklzygd5gno?at_medium=RSS&at_campaign=rss",
       "source": "BBC Mundo",
       "category": "Conflictos",
       "published": "2026-11-30T00:11:26+00:00",
-      "summary": "El rápido recuento de los votos en España muestra una clara ventaja de los partidos de derecha.",
+      "summary": "Tras una jornada de participación histórica, España gira a la derecha. PP y Vox obtienen184 escaños, superando así con holgura la mayoría que necesitan para gobernar.",
       "language": "es",
       "languageMethod": "feed_declaration",
       "relevance": {
@@ -62,7 +336,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-30T01:18:09.440848+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "d84edf53deb166a6c4af",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -175,7 +449,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-30T01:18:09.440848+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "1f309855a3f553b5accb",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -383,7 +657,7 @@
       "locations": []
     },
     {
-      "title": "El conservador PP gana las elecciones en España: Feijóo asegura que van a gobernar \"sin miedos y sin excusas\"",
+      "title": "Así fue nuestra cobertura en vivo: el conservador PP gana las elecciones en España y Feijóo dice que gobernará \"sin miedos y sin excusas\"",
       "url": "https://www.bbc.co.uk/mundo/live/ckregnpv7g02t?at_medium=RSS&at_campaign=rss",
       "canonicalUrl": "https://www.bbc.co.uk/mundo/live/ckregnpv7g02t?at_medium=RSS&at_campaign=rss",
       "source": "BBC Mundo",
@@ -403,7 +677,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-29T18:57:35.635957+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "253eed0ed5bac2ce3204",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -670,12 +944,12 @@
       "locations": []
     },
     {
-      "title": "El INE ya permite conectar agentes de IA con su MCP oficial. Acabo de probarlo y me ha creado una gráfica del paro en minutos",
+      "title": "El INE ya permite conectar agentes IA con su MCP: Acabo de probarlo y me ha creado una gráfica del paro en minutos",
       "url": "https://www.xataka.com/robotica-e-ia/ine-permite-conectar-agentes-ia-su-mcp-oficial-acabo-probarlo-me-ha-creado-grafica-paro-minutos",
       "canonicalUrl": "https://www.xataka.com/robotica-e-ia/ine-permite-conectar-agentes-ia-su-mcp-oficial-acabo-probarlo-me-ha-creado-grafica-paro-minutos",
       "source": "Xataka IA",
       "category": "IA",
-      "published": "2026-11-29T13:00:27+00:00",
+      "published": "2026-11-29T13:00:00+00:00",
       "summary": "El Instituto Nacional de Estadística acumula una ingente cantidad de datos públicos que ofrece a través de su web. Como muchas páginas de la administración española, la del INE no es precisamente moderna: pese a dar acceso a la información completa, encontrarla es una tortura. Aunque esta vez se han subido al carro de la IA: acaban de estrenar un servidor MCP propio . El INE abre la puerta a la IA . A sabiendas de que la inteligencia artificial allana el camino para las tareas más tediosas, en el Instituto Nacional de Estadística han decidido crear su propio servidor MCP (Model Context Protocol) y compartirlo de manera pública . De momento so",
       "language": "es",
       "languageMethod": "source_configuration",
@@ -690,7 +964,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-29T18:57:35.635957+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "785e7750b4e4e2241ef0",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -1091,7 +1365,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-29T02:23:57.291898+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "dce7931f642831859d6e",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -1507,7 +1781,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-28T13:28:23.290199+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "a34c4236bcf75c85cc82",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -1612,7 +1886,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-28T13:28:23.290199+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "f5784ff706e10a8f86fb",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -1696,7 +1970,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-28T13:28:23.290199+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "c98e8b5b0af3fff52768",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -2230,7 +2504,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-27T22:51:13.680611+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "9064d3864e250d5015b7",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -2353,7 +2627,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-27T22:51:13.680611+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "7af7bc7a24ebd432bfba",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -2429,7 +2703,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-27T22:51:13.680611+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "0b5d82f7ad3e712fc950",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -2458,7 +2732,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-27T14:24:14.924516+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "8a71ecc919eecc0c1ff9",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -2581,7 +2855,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-27T14:24:14.924516+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "c41e1fcc73aba47b6179",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -2610,7 +2884,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-27T22:51:13.680611+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "a939823268298b2351a6",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -2996,7 +3270,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-27T14:24:14.924516+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "5e1939ccf554fe93d399",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -3056,7 +3330,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-27T14:24:14.924516+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "63482120f9e5ea7a1e49",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -3085,7 +3359,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-27T14:24:14.924516+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "d1809ee0e85e011b15d6",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -3123,7 +3397,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-27T14:24:14.924516+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "8d480d206300496c4c8b",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -3161,7 +3435,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-27T14:24:14.924516+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "0834dfa4be1d3e40c0fa",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -3611,7 +3885,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-26T22:46:21.587052+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "ab796c00b49ebd07bbbe",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -3906,7 +4180,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-26T22:46:21.587052+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "748335ae13d6dbf193d2",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -4031,7 +4305,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-26T13:52:59.295797+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "a0fbe8398564906f40da",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -4077,7 +4351,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-26T13:52:59.295797+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "feeb9fd3109e665aabdc",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -4353,7 +4627,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-27T04:39:40.889925+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "d7baa645eb26b1b14362",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -4450,7 +4724,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-27T04:39:40.889925+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "0c999831a1f751fef147",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -5741,7 +6015,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-25T22:04:04.559585+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "c232ab95006f02e0b53c",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -5770,7 +6044,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-25T22:04:04.559585+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "2657378cc9a01249adc5",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -6235,7 +6509,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-25T22:04:04.559585+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "512602f4df32b71b5cc5",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -6310,7 +6584,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-25T22:04:04.559585+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "c0fdeca5bfd2c130fa49",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -6452,7 +6726,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-25T12:45:21.399589+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "aa2815536f14a5a8498b",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -6481,7 +6755,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-26T04:08:16.864359+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "2804062d3081ee0f9d9c",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -6540,7 +6814,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-26T04:08:16.864359+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "8e2f43297fef49e4c917",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -6569,7 +6843,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-26T04:08:16.864359+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "67d73d9eeba50acc197c",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -8036,7 +8310,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-24T19:13:43.922032+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "97c06055604e20bd41dd",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -8103,7 +8377,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-24T19:13:43.922032+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "7b6115f8e21f6eecb0f9",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -8134,7 +8408,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-24T19:13:43.922032+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "3a8ad132bbb8c2a03e0e",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -8173,7 +8447,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-24T19:13:43.922032+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "3ed1970e74313c87defd",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -8202,7 +8476,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-25T03:06:14.683201+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "165729c3cbfbb2e3eb18",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -8318,7 +8592,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-24T19:13:43.922032+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "c39cb76d54051a56d078",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -8817,7 +9091,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-25T03:06:14.683201+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "a3c9028eefd69cfd15ff",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -9063,7 +9337,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-23T23:49:32.097363+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "b0689cf87ab570a441c8",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -9623,7 +9897,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-23T23:49:32.097363+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "6c9e35ea9179d576f37e",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -9768,7 +10042,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-23T23:49:32.097363+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "75ea09ea3e752e0248bf",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -10107,7 +10381,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-23T23:49:32.097363+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "10878202550bbbf922d1",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -12401,7 +12675,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-21T00:47:22.607715+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "c851a250df92def96949",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -12430,7 +12704,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-21T00:47:22.607715+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "dee94a929dea9fb9f0b9",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -12951,7 +13225,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-20T19:05:08.356384+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "b22eec5809ce5c9c44d6",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -13555,7 +13829,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-20T02:54:11.880371+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "17fab3637860c9a7ef34",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -13772,7 +14046,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-21T00:47:22.607715+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "c1a2af93db54bfcf7c21",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -13999,7 +14273,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-19T21:55:57.292566+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "4b4814a2002c45d7fe16",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -14470,7 +14744,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-19T21:55:57.292566+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "32c1e05692d04a88fbfb",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -14683,7 +14957,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-19T21:55:57.292566+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "31c4bb63cffd59f4c698",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -14715,7 +14989,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-19T21:55:57.292566+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "bf2611689a6fa7cb9958",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -14755,7 +15029,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-19T21:55:57.292566+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "ad267eaa2b1154828ea1",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -15211,7 +15485,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-19T21:55:57.292566+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "9342dbf934e428aa00c1",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -15733,7 +16007,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-19T00:14:56.641625+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "c9098ac47ad213215e81",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -16266,7 +16540,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-18T17:56:55.183161+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "a0792ea92321f1439be1",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -16542,7 +16816,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-19T00:14:56.641625+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "2bf6e3b53184cd104c37",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -16659,7 +16933,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-19T00:14:56.641625+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "184d931227f2504de1a3",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -16764,7 +17038,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-19T00:14:56.641625+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "58da586369f33999eb92",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -16793,7 +17067,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-19T00:14:56.641625+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "53d809d7420a3923e8ba",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -16860,7 +17134,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-19T00:14:56.641625+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "99be0c0a7e074380d1a5",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -17167,7 +17441,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-18T17:56:55.183161+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "a1de396d3910fa2e0f79",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -17196,7 +17470,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-18T17:56:55.183161+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "68ddb817fe4001c0fc7b",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18353,7 +18627,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-17T18:28:22.767917+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "f61efca8f592b87c7c09",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18383,7 +18657,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-17T18:28:22.767917+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "639fac0f8727e01aec6e",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18413,7 +18687,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-17T18:28:22.767917+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "fae4ec42780a6b53cc83",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18443,7 +18717,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-17T18:28:22.767917+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "1e3a8a0a7e3cd062f91c",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18473,7 +18747,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-17T18:28:22.767917+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "b408794a3196e1df425e",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18503,7 +18777,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-17T18:28:22.767917+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "986d782997068f3c61b8",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18534,7 +18808,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-17T18:28:22.767917+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "91475641f52fb30dbb22",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18565,7 +18839,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-17T18:28:22.767917+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "3b573666de1648f8a362",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18595,7 +18869,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-17T18:28:22.767917+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "5b5cf4f017dbab0ebb96",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18625,7 +18899,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-17T18:28:22.767917+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "4a756643b0596f8c2c40",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18655,7 +18929,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-17T18:28:22.767917+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "3989b95c68b62c6d091e",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18684,7 +18958,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-18T01:14:30.685160+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "2b90ef71fb0880376bf8",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18713,7 +18987,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-18T01:14:30.685160+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "37902359fb183e156991",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -19018,7 +19292,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-18T01:14:30.685160+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "3047d7657748ea760feb",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -19383,7 +19657,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-17T09:03:52.182620+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "0e7f690aa4ff229bd2e8",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -19412,7 +19686,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-17T18:28:22.767917+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "3b3be741a87f5e2153e6",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -20047,7 +20321,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-17T01:01:37.271227+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "2d7a5d6b20fff3cd431e",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -20457,7 +20731,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-17T01:01:37.271227+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "d91fd06de7b8771ee8ad",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -20629,7 +20903,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-16T17:22:53.141442+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "ff7833693fa2a06713dc",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -22760,7 +23034,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-13T21:55:15.798699+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "a009bbdbfbe6de47102d",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -23367,7 +23641,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-13T21:55:15.798699+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "7b5dacba886b8db54898",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -25079,7 +25353,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-12T18:48:55.334168+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "f45d3069b40c902e6997",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -25110,7 +25384,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-12T18:48:55.334168+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "057c02b04cc39ce1e69c",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -25141,7 +25415,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-12T18:48:55.334168+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "652c8f30b0994d6c4046",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -25172,7 +25446,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-12T18:48:55.334168+00:00",
-      "lastSeenAt": "2026-11-30T01:18:09.440848+00:00",
+      "lastSeenAt": "2026-11-30T10:06:35.329090+00:00",
       "id": "89146ff5418730c287f6",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -35606,254 +35880,6 @@
       "contentType": "news",
       "countries": [],
       "locations": []
-    },
-    {
-      "title": "Sudan, Ethiopia order tit-for-tat diplomatic expulsions",
-      "url": "https://www.aljazeera.com/news/2026/11/4/sudan-ethiopia-order-tit-for-tat-diplomatic-expulsions?traffic_source=rss",
-      "canonicalUrl": "https://www.aljazeera.com/news/2026/11/4/sudan-ethiopia-order-tit-for-tat-diplomatic-expulsions",
-      "source": "Al Jazeera",
-      "category": "Conflictos",
-      "published": "2026-11-04T23:43:26+00:00",
-      "summary": "Sudan accuses Ethiopia of aiding RSF attacks, while Ethiopia claims Sudan backs Tigray rebels.",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "diplomatic"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-11-05T00:18:22.753847+00:00",
-      "lastSeenAt": "2026-11-05T00:18:22.753847+00:00",
-      "id": "cefcc56d05c2fcbd8000",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "ET",
-          "label": "Etiopía",
-          "relation": "mentioned",
-          "matchedAlias": "Ethiopia",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.aljazeera.com/news/2026/11/4/sudan-ethiopia-order-tit-for-tat-diplomatic-expulsions?traffic_source=rss"
-        },
-        {
-          "countryCode": "SD",
-          "label": "Sudán",
-          "relation": "mentioned",
-          "matchedAlias": "Sudan",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.aljazeera.com/news/2026/11/4/sudan-ethiopia-order-tit-for-tat-diplomatic-expulsions?traffic_source=rss"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "Trump blames Iran war for midterms losses",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/4/trump-blames-iran-war-for-midterms-losses?traffic_source=rss",
-      "canonicalUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/4/trump-blames-iran-war-for-midterms-losses",
-      "source": "Al Jazeera",
-      "category": "Conflictos",
-      "published": "2026-11-04T23:30:01+00:00",
-      "summary": "President Donald Trump said the war in Iran likely contributed to Republican setbacks in the midterm elections",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "midterms",
-          "war"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-11-05T00:18:22.753847+00:00",
-      "lastSeenAt": "2026-11-05T07:18:40.922786+00:00",
-      "id": "e3c1ab9c5db2635b815c",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "IR",
-          "label": "Irán",
-          "relation": "mentioned",
-          "matchedAlias": "Iran",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/4/trump-blames-iran-war-for-midterms-losses?traffic_source=rss"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "La nueva IA de Tencent ha decidido hacer algo novedoso en el entrenamiento de modelos: ponerle límites",
-      "url": "https://www.xataka.com/robotica-e-ia/tencent-acaba-lanzar-nueva-ia-interesante-no-solo-que-sabe-hacer-sino-que-ha-decidido-no-ensenarle",
-      "canonicalUrl": "https://www.xataka.com/robotica-e-ia/tencent-acaba-lanzar-nueva-ia-interesante-no-solo-que-sabe-hacer-sino-que-ha-decidido-no-ensenarle",
-      "source": "Xataka IA",
-      "category": "IA",
-      "published": "2026-11-04T22:55:00+00:00",
-      "summary": "Hay conocimientos que pueden servir tanto para resolver un problema como para provocarlo. Todo depende de quién los utilice, con qué intención y en qué circunstancias. Esta distinción, que podemos reconocer fácilmente en ámbitos como la informática o la investigación científica, adquiere otra dimensión cuando hablamos de inteligencia artificial . Los modelos actuales pueden utilizar herramientas y abordar tareas cada vez más complejas, pero sus capacidades no dependen únicamente de las instrucciones que reciben. También están condicionadas por lo que han aprendido durante su desarrollo, y ahí aparece una decisión que merece atención. Tencent ",
-      "language": "es",
-      "languageMethod": "source_configuration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "ia"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-11-05T00:18:22.753847+00:00",
-      "lastSeenAt": "2026-11-07T09:10:45.423483+00:00",
-      "id": "6402ba3d0215ff0965da",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Democratic Socialists of America see record wins in US midterm elections",
-      "url": "https://www.aljazeera.com/news/2026/11/4/democratic-socialists-of-america-see-record-wins-in-us-midterm-elections?traffic_source=rss",
-      "canonicalUrl": "https://www.aljazeera.com/news/2026/11/4/democratic-socialists-of-america-see-record-wins-in-us-midterm-elections",
-      "source": "Al Jazeera",
-      "category": "Conflictos",
-      "published": "2026-11-04T22:45:24+00:00",
-      "summary": "The left-wing movement has won support for its views on issues like the war in Gaza and universal healthcare.",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "elections",
-          "midterm"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-11-05T00:18:22.753847+00:00",
-      "lastSeenAt": "2026-11-05T00:18:22.753847+00:00",
-      "id": "020e0e54b59a132fe489",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Vance atribuye la derrota republicana a la guerra contra Irán",
-      "url": "https://www.dw.com/es/vance-atribuye-la-derrota-republicana-a-la-guerra-contra-irán/a-79857934?maca=spa-rss-sp-all-1122-rdf",
-      "canonicalUrl": "https://www.dw.com/es/vance-atribuye-la-derrota-republicana-a-la-guerra-contra-irán/a-79857934?maca=spa-rss-sp-all-1122-rdf",
-      "source": "DW Español",
-      "category": "Conflictos",
-      "published": "2026-11-04T22:43:00+00:00",
-      "summary": "El vicepresidente de Estados Unidos dijo que si alguien cree que perder el Senado es un costo aceptable, debería decirlo. “Todo el mundo sabe por qué perdimos”, agregó.",
-      "language": "es",
-      "languageMethod": "entry_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "guerra"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-11-04T18:50:15.798787+00:00",
-      "lastSeenAt": "2026-11-05T15:45:34.888706+00:00",
-      "id": "1845b37d3e28644aa9df",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "US",
-          "label": "Estados Unidos",
-          "relation": "mentioned",
-          "matchedAlias": "Estados Unidos",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.dw.com/es/vance-atribuye-la-derrota-republicana-a-la-guerra-contra-irán/a-79857934?maca=spa-rss-sp-all-1122-rdf"
-        },
-        {
-          "countryCode": "IR",
-          "label": "Irán",
-          "relation": "mentioned",
-          "matchedAlias": "Iran",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.dw.com/es/vance-atribuye-la-derrota-republicana-a-la-guerra-contra-irán/a-79857934?maca=spa-rss-sp-all-1122-rdf"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "La Casa Blanca recuerda que Trump \"es todavía presidente\" pese a la derrota en las legislativas",
-      "url": "https://www.dw.com/es/la-casa-blanca-recuerda-que-trump-es-todavía-presidente-pese-a-la-derrota-en-las-legislativas/live-79845739?maca=spa-rss-sp-all-1122-rdf",
-      "canonicalUrl": "https://www.dw.com/es/la-casa-blanca-recuerda-que-trump-es-todavía-presidente-pese-a-la-derrota-en-las-legislativas/live-79845739?maca=spa-rss-sp-all-1122-rdf",
-      "source": "DW Español",
-      "category": "Conflictos",
-      "published": "2026-11-04T22:18:00+00:00",
-      "summary": "Las elecciones que definirán la segunda parte del mandato de Donald Trump son también relevantes para el resto del planeta. Acá les contamos todos los detalles de esta jornada.",
-      "language": "es",
-      "languageMethod": "entry_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "legislativas"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-11-04T18:50:15.798787+00:00",
-      "lastSeenAt": "2026-11-05T07:18:40.922786+00:00",
-      "id": "5b0d59809e05ab044d1d",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Palestinians, Israelis react after Democrats sweep US midterms",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/4/palestinians-israelis-react-after-democrats-sweep-us-midterms?traffic_source=rss",
-      "canonicalUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/4/palestinians-israelis-react-after-democrats-sweep-us-midterms",
-      "source": "Al Jazeera",
-      "category": "Conflictos",
-      "published": "2026-11-04T22:06:24+00:00",
-      "summary": "Palestinians and Israelis are divided in their opinion following the win by Democrats in the US midterm elections.",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "midterms"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-11-05T00:18:22.753847+00:00",
-      "lastSeenAt": "2026-11-05T00:18:22.753847+00:00",
-      "id": "305a13cfe497b3c4ba39",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
     }
   ],
   "sources": [
@@ -35863,12 +35889,12 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "language": "en",
       "status": "ok",
-      "count": 4,
-      "receivedCount": 27,
-      "excludedCount": 23,
+      "count": 0,
+      "receivedCount": 24,
+      "excludedCount": 24,
       "error": null,
-      "lastAttemptAt": "2026-11-30T01:18:09.440848+00:00",
-      "lastSuccessAt": "2026-11-30T01:18:09.440848+00:00"
+      "lastAttemptAt": "2026-11-30T10:06:35.329090+00:00",
+      "lastSuccessAt": "2026-11-30T10:06:35.329090+00:00"
     },
     {
       "name": "Al Jazeera",
@@ -35876,12 +35902,12 @@
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "language": "en",
       "status": "ok",
-      "count": 6,
+      "count": 2,
       "receivedCount": 25,
-      "excludedCount": 19,
+      "excludedCount": 23,
       "error": null,
-      "lastAttemptAt": "2026-11-30T01:18:09.440848+00:00",
-      "lastSuccessAt": "2026-11-30T01:18:09.440848+00:00"
+      "lastAttemptAt": "2026-11-30T10:06:35.329090+00:00",
+      "lastSuccessAt": "2026-11-30T10:06:35.329090+00:00"
     },
     {
       "name": "The Guardian World",
@@ -35889,12 +35915,12 @@
       "url": "https://www.theguardian.com/world/rss",
       "language": "en",
       "status": "ok",
-      "count": 6,
+      "count": 5,
       "receivedCount": 35,
-      "excludedCount": 29,
+      "excludedCount": 30,
       "error": null,
-      "lastAttemptAt": "2026-11-30T01:18:09.440848+00:00",
-      "lastSuccessAt": "2026-11-30T01:18:09.440848+00:00"
+      "lastAttemptAt": "2026-11-30T10:06:35.329090+00:00",
+      "lastSuccessAt": "2026-11-30T10:06:35.329090+00:00"
     },
     {
       "name": "CISA Alerts",
@@ -35906,8 +35932,8 @@
       "receivedCount": 30,
       "excludedCount": 0,
       "error": null,
-      "lastAttemptAt": "2026-11-30T01:18:09.440848+00:00",
-      "lastSuccessAt": "2026-11-30T01:18:09.440848+00:00"
+      "lastAttemptAt": "2026-11-30T10:06:35.329090+00:00",
+      "lastSuccessAt": "2026-11-30T10:06:35.329090+00:00"
     },
     {
       "name": "BleepingComputer",
@@ -35915,12 +35941,12 @@
       "url": "https://www.bleepingcomputer.com/feed/",
       "language": "en",
       "status": "ok",
-      "count": 3,
+      "count": 2,
       "receivedCount": 15,
-      "excludedCount": 12,
+      "excludedCount": 13,
       "error": null,
-      "lastAttemptAt": "2026-11-30T01:18:09.440848+00:00",
-      "lastSuccessAt": "2026-11-30T01:18:09.440848+00:00"
+      "lastAttemptAt": "2026-11-30T10:06:35.329090+00:00",
+      "lastSuccessAt": "2026-11-30T10:06:35.329090+00:00"
     },
     {
       "name": "Cloudflare Blog",
@@ -35932,8 +35958,8 @@
       "receivedCount": 20,
       "excludedCount": 10,
       "error": null,
-      "lastAttemptAt": "2026-11-30T01:18:09.440848+00:00",
-      "lastSuccessAt": "2026-11-30T01:18:09.440848+00:00"
+      "lastAttemptAt": "2026-11-30T10:06:35.329090+00:00",
+      "lastSuccessAt": "2026-11-30T10:06:35.329090+00:00"
     },
     {
       "name": "Internet Society",
@@ -35945,8 +35971,8 @@
       "receivedCount": 20,
       "excludedCount": 16,
       "error": null,
-      "lastAttemptAt": "2026-11-30T01:18:09.440848+00:00",
-      "lastSuccessAt": "2026-11-30T01:18:09.440848+00:00"
+      "lastAttemptAt": "2026-11-30T10:06:35.329090+00:00",
+      "lastSuccessAt": "2026-11-30T10:06:35.329090+00:00"
     },
     {
       "name": "Google Research",
@@ -35958,8 +35984,8 @@
       "receivedCount": 35,
       "excludedCount": 22,
       "error": null,
-      "lastAttemptAt": "2026-11-30T01:18:09.440848+00:00",
-      "lastSuccessAt": "2026-11-30T01:18:09.440848+00:00"
+      "lastAttemptAt": "2026-11-30T10:06:35.329090+00:00",
+      "lastSuccessAt": "2026-11-30T10:06:35.329090+00:00"
     },
     {
       "name": "OpenAI News",
@@ -35971,8 +35997,8 @@
       "receivedCount": 35,
       "excludedCount": 18,
       "error": null,
-      "lastAttemptAt": "2026-11-30T01:18:09.440848+00:00",
-      "lastSuccessAt": "2026-11-30T01:18:09.440848+00:00"
+      "lastAttemptAt": "2026-11-30T10:06:35.329090+00:00",
+      "lastSuccessAt": "2026-11-30T10:06:35.329090+00:00"
     },
     {
       "name": "MIT Technology Review",
@@ -35984,8 +36010,8 @@
       "receivedCount": 10,
       "excludedCount": 4,
       "error": null,
-      "lastAttemptAt": "2026-11-30T01:18:09.440848+00:00",
-      "lastSuccessAt": "2026-11-30T01:18:09.440848+00:00"
+      "lastAttemptAt": "2026-11-30T10:06:35.329090+00:00",
+      "lastSuccessAt": "2026-11-30T10:06:35.329090+00:00"
     },
     {
       "name": "BBC Mundo",
@@ -35997,8 +36023,8 @@
       "receivedCount": 34,
       "excludedCount": 27,
       "error": null,
-      "lastAttemptAt": "2026-11-30T01:18:09.440848+00:00",
-      "lastSuccessAt": "2026-11-30T01:18:09.440848+00:00"
+      "lastAttemptAt": "2026-11-30T10:06:35.329090+00:00",
+      "lastSuccessAt": "2026-11-30T10:06:35.329090+00:00"
     },
     {
       "name": "DW Español",
@@ -36006,12 +36032,12 @@
       "url": "https://rss.dw.com/rdf/rss-sp-all",
       "language": "es",
       "status": "ok",
-      "count": 3,
+      "count": 0,
       "receivedCount": 14,
-      "excludedCount": 11,
+      "excludedCount": 14,
       "error": null,
-      "lastAttemptAt": "2026-11-30T01:18:09.440848+00:00",
-      "lastSuccessAt": "2026-11-30T01:18:09.440848+00:00"
+      "lastAttemptAt": "2026-11-30T10:06:35.329090+00:00",
+      "lastSuccessAt": "2026-11-30T10:06:35.329090+00:00"
     },
     {
       "name": "INCIBE-CERT",
@@ -36023,8 +36049,8 @@
       "receivedCount": 10,
       "excludedCount": 2,
       "error": null,
-      "lastAttemptAt": "2026-11-30T01:18:09.440848+00:00",
-      "lastSuccessAt": "2026-11-30T01:18:09.440848+00:00"
+      "lastAttemptAt": "2026-11-30T10:06:35.329090+00:00",
+      "lastSuccessAt": "2026-11-30T10:06:35.329090+00:00"
     },
     {
       "name": "Xataka IA",
@@ -36036,8 +36062,8 @@
       "receivedCount": 10,
       "excludedCount": 0,
       "error": null,
-      "lastAttemptAt": "2026-11-30T01:18:09.440848+00:00",
-      "lastSuccessAt": "2026-11-30T01:18:09.440848+00:00"
+      "lastAttemptAt": "2026-11-30T10:06:35.329090+00:00",
+      "lastSuccessAt": "2026-11-30T10:06:35.329090+00:00"
     },
     {
       "name": "Xataka Internet",
@@ -36049,8 +36075,8 @@
       "receivedCount": 10,
       "excludedCount": 2,
       "error": null,
-      "lastAttemptAt": "2026-11-30T01:18:09.440848+00:00",
-      "lastSuccessAt": "2026-11-30T01:18:09.440848+00:00"
+      "lastAttemptAt": "2026-11-30T10:06:35.329090+00:00",
+      "lastSuccessAt": "2026-11-30T10:06:35.329090+00:00"
     }
   ],
   "relatedGroups": [
@@ -36073,13 +36099,13 @@
   ],
   "retentionDays": 30,
   "collection": {
-    "startedAt": "2026-11-30T01:18:09.440848+00:00",
-    "completedAt": "2026-11-30T01:18:16.514967+00:00",
+    "startedAt": "2026-11-30T10:06:35.329090+00:00",
+    "completedAt": "2026-11-30T10:07:01.982913+00:00",
     "outcome": "ok",
     "successfulSources": 15,
     "totalSources": 15,
     "trigger": "schedule",
-    "runId": "46334051369",
+    "runId": "46396840551",
     "requestId": null
   },
   "scopeFilter": {

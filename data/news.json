@@ -1,8 +1,241 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-17T15:38:38.903144+00:00",
-  "lastAttemptAt": "2026-12-17T15:38:38.903144+00:00",
+  "updatedAt": "2026-12-17T19:59:01.603655+00:00",
+  "lastAttemptAt": "2026-12-17T19:59:01.603655+00:00",
   "items": [
+    {
+      "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss",
+      "canonicalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria",
+      "source": "Al Jazeera",
+      "category": "Conflictos",
+      "published": "2026-12-17T17:37:09+00:00",
+      "summary": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "troops"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "id": "08b49375ded30511295d",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "SY",
+          "label": "Siria",
+          "relation": "mentioned",
+          "matchedAlias": "Syria",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Germany sends Android device alerts to Keenadu malware victims",
+      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "canonicalUrl": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "source": "BleepingComputer",
+      "category": "Ciberseguridad",
+      "published": "2026-12-17T17:32:37+00:00",
+      "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Ciberseguridad",
+        "reason": "title_topic",
+        "signals": [
+          "malware"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "id": "3ca778241461d5be6eb7",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "DE",
+          "label": "Alemania",
+          "relation": "mentioned",
+          "matchedAlias": "Germany",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Una vacuna de ARNm diseñada con IA promete revolucionar el cáncer de vejiga. El mercado ya lo ha celebrado",
+      "url": "https://www.xataka.com/medicina-y-salud/vacuna-arnm-disenada-ia-promete-revolucionar-cancer-vejiga-mercado-ha-celebrado",
+      "canonicalUrl": "https://www.xataka.com/medicina-y-salud/vacuna-arnm-disenada-ia-promete-revolucionar-cancer-vejiga-mercado-ha-celebrado",
+      "source": "Xataka IA",
+      "category": "IA",
+      "published": "2026-12-17T17:28:34+00:00",
+      "summary": "En los últimos años estamos viendo cómo el tratamiento contra el cáncer se está revolucionando con nuevas terapias completamente revolucionarias que ahora mismo se encuentran en investigación. Una de las últimas terapias que ha salido a la luz es la combinación de \"intismeran autogene\" con Keytruda , que es una terapia individualizada de ARN mensajero creada con ayuda de la IA para tratar el cáncer de vejiga de alto riesgo tras la cirugía. Lo que han anunciado. Pese a que estamos viendo una gran euforia en torno a esta noticia, la realidad es que las farmacéuticas Merck y Moderna lo que han anunciado son los resultados de un análisis intermed",
+      "language": "es",
+      "languageMethod": "source_configuration",
+      "relevance": {
+        "included": true,
+        "category": "IA",
+        "reason": "title_topic",
+        "signals": [
+          "ia"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "id": "2433f4122ad4c6cf81e9",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [],
+      "locations": []
+    },
+    {
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "canonicalUrl": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI News",
+      "category": "IA",
+      "published": "2026-12-17T17:00:00+00:00",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "IA",
+        "reason": "summary_context",
+        "signals": [
+          "ai",
+          "chatgpt",
+          "openai"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "id": "87588e29dd0215bb9508",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "publisher_post",
+      "countries": [],
+      "locations": []
+    },
+    {
+      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "canonicalUrl": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "source": "BleepingComputer",
+      "category": "Ciberseguridad",
+      "published": "2026-12-17T16:38:25+00:00",
+      "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Ciberseguridad",
+        "reason": "title_topic",
+        "signals": [
+          "software_security_context"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "id": "53ccede5130ce8b5de8e",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [],
+      "locations": []
+    },
+    {
+      "title": "\"Echo de menos a los desconocidos de internet\", la tira de xkcd que ha tocado la fibra a los lectores nostálgicos",
+      "url": "https://www.xataka.com/literatura-comics-y-juegos/echo-a-desconocidos-internet-tira-xkcd-que-ha-tocado-fibra-a-lectores-nostalgicos",
+      "canonicalUrl": "https://www.xataka.com/literatura-comics-y-juegos/echo-a-desconocidos-internet-tira-xkcd-que-ha-tocado-fibra-a-lectores-nostalgicos",
+      "source": "Xataka Internet",
+      "category": "IA",
+      "published": "2026-12-17T15:32:05+00:00",
+      "summary": "En la tira, una amiga de internet del protagonista propone cocinar juntos delicias turcas si algún día se conocen en persona. Muchas viñetas después, quien insiste al protagonista con cocinarlas es una inteligencia artificial. Hay un significado oculto en esta elección: es el dulce por el que Edmund traiciona a sus hermanos en 'Narnia'. Cuando la IA oye al protagonista confesar que se siente solo e insiste en que pruebe sus delicias turcas, cuesta no ver ahí a la Bruja Blanca de la saga de fantasía. Un perfecto resumen de 'Internet Friends' , una página descomunal del maestro del webcomic xkcd , en el que un chaval ve evolucionar las redes de",
+      "language": "es",
+      "languageMethod": "source_configuration",
+      "relevance": {
+        "included": true,
+        "category": "IA",
+        "reason": "summary_context",
+        "signals": [
+          "ia",
+          "inteligencia artificial"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "id": "c82f978b96ca7d1e74e4",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [],
+      "locations": []
+    },
+    {
+      "title": "Lutnick says indictment of Alice Huang ‘very soon’ amid Nvidia chip scandal",
+      "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss",
+      "canonicalUrl": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal",
+      "source": "Al Jazeera",
+      "category": "IA",
+      "published": "2026-12-17T15:30:49+00:00",
+      "summary": "Alice Huang and Kang Wei face potential indictment over billions of dollars worth of Nvidia AI chips smuggled to China.",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "IA",
+        "reason": "summary_context",
+        "signals": [
+          "ai"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "id": "511dc162d76753c3c6a8",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "CN",
+          "label": "China",
+          "relation": "mentioned",
+          "matchedAlias": "China",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss"
+        }
+      ],
+      "locations": []
+    },
     {
       "title": "NemesIIS exploitation: From reconnaissance to ransomware",
       "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
@@ -24,7 +257,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "ca265c59c926456fa022",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -53,7 +286,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "0f0eb1532d2c25e5f242",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -99,7 +332,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "4459ebc0fb9458f3286a",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -137,7 +370,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "3266f6d27b6a1e011509",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -183,7 +416,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "18c01ca0d97ebde701fd",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -251,7 +484,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "9bbad7c0f8840e97f097",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -289,7 +522,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "47d5ed0fe3910a7ba4ca",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -382,6 +615,405 @@
       "locations": []
     },
     {
+      "title": "Inductive Automation Ignition",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+      "canonicalUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+      "source": "CISA Alerts",
+      "category": "Ciberseguridad",
+      "published": "2026-12-17T12:00:00+00:00",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway >=8.3.0|<=8.3.10, 8.1 (CVE-2026-146833) CVSS Vendor Equipment v3 6.5 Inductive Automation Ignition Gateway 1 Vulnerability Incorrect Authorization Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: United States Vulnerabilities CVE-2026-146833 Ignition does not correctly enforce the Legacy Datab",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Ciberseguridad",
+        "reason": "summary_context",
+        "signals": [
+          "cve-2026",
+          "vulnerabilities",
+          "vulnerability"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "id": "684789a173366d8b826c",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "official_advisory",
+      "countries": [
+        {
+          "countryCode": "US",
+          "label": "Estados Unidos",
+          "relation": "mentioned",
+          "matchedAlias": "United States",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Lantronix Inc. EDS5000",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+      "canonicalUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+      "source": "CISA Alerts",
+      "category": "Ciberseguridad",
+      "published": "2026-12-17T12:00:00+00:00",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected: EDS5000 Device Server Firmware <2.3.0.1R1 (CVE-2026-147700) CVSS Vendor Equipment v3 7.4 Lantronix Inc. EDS5000 Device Server Firmware 1 Vulnerability Improper Link Resolution Before File Access ('Link Following') Background Critical Infrastructure Sectors: Communications, Critical Manufacturing, Information Technology Countries/Areas Deployed: Worldwide Company Headquarter",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Ciberseguridad",
+        "reason": "summary_context",
+        "signals": [
+          "cve-2026",
+          "vulnerability"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "id": "e46525365e0547b75cf0",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "official_advisory",
+      "countries": [],
+      "locations": []
+    },
+    {
+      "title": "DPS Telecom NetGuardian832-G5",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+      "canonicalUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+      "source": "CISA Alerts",
+      "category": "Ciberseguridad",
+      "published": "2026-12-17T12:00:00+00:00",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B|<=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328, CVE-2026-140438, CVE-2026-140439, CVE-2026-141678, CVE-2026-144494, CVE-2026-144495, CVE-2026-146742, CVE-2026-146745, CVE-2026-146852, CVE-2026-147462, CVE-2026-147468, CVE-2026-147469, CVE-2026-149190) CVSS Vendor Equipment v3 9.8 DPS Telecom NetGuardian832-G5 12 Vulnerabilities Stack-based Buffer Overflow, Plaintext Storage of a Password, A",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Ciberseguridad",
+        "reason": "summary_context",
+        "signals": [
+          "cve-2026",
+          "vulnerabilities"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "id": "0ff84fed05edda263db4",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "official_advisory",
+      "countries": [],
+      "locations": []
+    },
+    {
+      "title": "Crebri Technologies ERP",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+      "canonicalUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+      "source": "CISA Alerts",
+      "category": "Ciberseguridad",
+      "published": "2026-12-17T12:00:00+00:00",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Vendor Equipment v3 9.8 Crebri Technologies ERP 1 Vulnerability Weak Password Recovery Mechanism for Forgotten Password Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: India Vulnerabilities CVE-2026-147536 In all versions of Crebri ERP, an unauthenticated attacker can access the password reset token for any user allowing them to",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Ciberseguridad",
+        "reason": "summary_context",
+        "signals": [
+          "cve-2026",
+          "vulnerabilities",
+          "vulnerability"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "id": "43ec21d9b86599ffc170",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "official_advisory",
+      "countries": [
+        {
+          "countryCode": "IN",
+          "label": "India",
+          "relation": "mentioned",
+          "matchedAlias": "India",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Tenda Technology Co. HG15",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+      "canonicalUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+      "source": "CISA Alerts",
+      "category": "Ciberseguridad",
+      "published": "2026-12-17T12:00:00+00:00",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda Technology Co. HG15 are affected: Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT <=4.0.0-260302 (CVE-2026-134905, CVE-2026-146410) CVSS Vendor Equipment v3 9.8 Tenda Technology Co. Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT 2 Vulnerabilities Use of Hard-coded Credentials, Hidden Functionality Background Critical Infrastructure Sectors: Communications, Information Technology Countries/Areas Deployed: Worldwide Company Headquar",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Ciberseguridad",
+        "reason": "summary_context",
+        "signals": [
+          "cve-2026",
+          "vulnerabilities"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "id": "43d9ac88f64477e7bf86",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "official_advisory",
+      "countries": [],
+      "locations": []
+    },
+    {
+      "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+      "canonicalUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+      "source": "CISA Alerts",
+      "category": "Ciberseguridad",
+      "published": "2026-12-17T12:00:00+00:00",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router <=V7.0.0.0 (CVE-2026-147761) CVSS Vendor Equipment v3 8.8 Tozed Kangwei ZLT X300 / X300A 5G CPE Router 1 Vulnerability Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') Background Critical Infrastructure Sectors: Communications, Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: China Vulnerabilities CVE-",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Ciberseguridad",
+        "reason": "summary_context",
+        "signals": [
+          "cve-2026",
+          "vulnerabilities",
+          "vulnerability"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "id": "c308a03cc405f4b4df22",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "official_advisory",
+      "countries": [
+        {
+          "countryCode": "CN",
+          "label": "China",
+          "relation": "mentioned",
+          "matchedAlias": "China",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Tycon Systems TPDIN-SC48-20",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+      "canonicalUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+      "source": "CISA Alerts",
+      "category": "Ciberseguridad",
+      "published": "2026-12-17T12:00:00+00:00",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected: TPDIN-SC48-20 V3 (switch board firmware) >=All versions|<3.2.0 () CVSS Vendor Equipment v3 10 Tycon Systems TPDIN-SC48-20 V3 (switch board firmware) 5 Vulnerabilities Missing Authentication for Critical Function, Improper Verification of Cryptographic Signature, Use of Hard-coded Credentials, Cross-Site Request Forgery (CSRF), Use of Hard-",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Ciberseguridad",
+        "reason": "summary_context",
+        "signals": [
+          "denial-of-service",
+          "vulnerabilities"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "id": "0b800e6a66f8298d605d",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "official_advisory",
+      "countries": [],
+      "locations": []
+    },
+    {
+      "title": "OFFIS DCMTK",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+      "canonicalUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+      "source": "CISA Alerts",
+      "category": "Ciberseguridad",
+      "published": "2026-12-17T12:00:00+00:00",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit <3.6.9, <3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-44031) CVSS Vendor Equipment v3 7.5 OFFIS DCMTK Toolkit 2 Vulnerabilities Out-of-bounds Read, Allocation of Resources Without Limits or Throttling Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-125131 Affected versions o",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Ciberseguridad",
+        "reason": "summary_context",
+        "signals": [
+          "cve-2026",
+          "denial-of-service",
+          "vulnerabilities"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "id": "2996e85fd09019d5c691",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "official_advisory",
+      "countries": [
+        {
+          "countryCode": "DE",
+          "label": "Alemania",
+          "relation": "mentioned",
+          "matchedAlias": "Germany",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Netis Systems MW5360",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+      "canonicalUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+      "source": "CISA Alerts",
+      "category": "Ciberseguridad",
+      "published": "2026-12-17T12:00:00+00:00",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Router <=V1.0.1.7563 (CVE-2026-144285) CVSS Vendor Equipment v3 10 Netis Systems MW5360 Router 1 Vulnerability Hidden Functionality Background Critical Infrastructure Sectors: Commercial Facilities, Information Technology Countries/Areas Deployed: Worldwide Company Headquarters Location: China Vulnerabilities CVE-2026-144285 The affected product contains a hidden, undocume",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Ciberseguridad",
+        "reason": "summary_context",
+        "signals": [
+          "cve-2026",
+          "vulnerabilities",
+          "vulnerability"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "id": "e41b7aeb875617fc233b",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "official_advisory",
+      "countries": [
+        {
+          "countryCode": "CN",
+          "label": "China",
+          "relation": "mentioned",
+          "matchedAlias": "China",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Oxford Instruments Imaris Viewer",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+      "canonicalUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+      "source": "CISA Alerts",
+      "category": "Ciberseguridad",
+      "published": "2026-12-17T12:00:00+00:00",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-1234, CVE-2026-12345) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-bounds Read Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: United Kingdom Vulnerabilities Expand All + CVE-2026-1234 A security issue exists within Oxford Instrument",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Ciberseguridad",
+        "reason": "summary_context",
+        "signals": [
+          "cve-2026",
+          "vulnerabilities"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "id": "5ec19ba68117c97ee301",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "official_advisory",
+      "countries": [
+        {
+          "countryCode": "GB",
+          "label": "Reino Unido",
+          "relation": "mentioned",
+          "matchedAlias": "United Kingdom",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "LPD-MAX LPD-503",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+      "canonicalUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+      "source": "CISA Alerts",
+      "category": "Ciberseguridad",
+      "published": "2026-12-17T12:00:00+00:00",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equipment v3 9.8 LPD-MAX LPD-503 1 Vulnerability Exposed Dangerous Method or Function Background Critical Infrastructure Sectors: Critical Manufacturing, Chemical Countries/Areas Deployed: Worldwide Company Headquarters Location: Australia Vulnerabilities CVE-2026-123793 An unauthenticated attacker can fully view and modify the device's network and Modbus configuration thr",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Ciberseguridad",
+        "reason": "summary_context",
+        "signals": [
+          "cve-2026",
+          "vulnerabilities",
+          "vulnerability"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
+      "id": "652047ddf3530335dd07",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "official_advisory",
+      "countries": [
+        {
+          "countryCode": "AU",
+          "label": "Australia",
+          "relation": "mentioned",
+          "matchedAlias": "Australia",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04"
+        }
+      ],
+      "locations": []
+    },
+    {
       "title": "“Nos pasábamos días procesando información”: dos de cada tres grupos de hackers entrevistados por NYT ya usan IA para atacar",
       "url": "https://www.xataka.com/seguridad/nos-pasabamos-dias-procesando-informacion-dos-cada-tres-grupos-hackers-entrevistados-nyt-usan-ia-para-atacar",
       "canonicalUrl": "https://www.xataka.com/seguridad/nos-pasabamos-dias-procesando-informacion-dos-cada-tres-grupos-hackers-entrevistados-nyt-usan-ia-para-atacar",
@@ -402,7 +1034,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "e3c0685309ebe5e2456f",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -432,7 +1064,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "32534dffa407f9943488",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -532,7 +1164,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "273b9fb312737d676d54",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -629,7 +1261,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "e903d325bb462524cbe0",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -675,7 +1307,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "e49371dcb3dae8baca5b",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -704,7 +1336,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "ae3d9de5f0b57572b28f",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -908,7 +1540,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T08:54:30.001801+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "c2ad00d62cdb5147d8e6",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -939,7 +1571,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "d0ecc2c8f228fc2d54d5",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -977,7 +1609,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T08:54:30.001801+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "a4386a3c8b6e9abd791f",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -1168,7 +1800,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T02:39:32.917161+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "9fa8a75a384ef94d8e8a",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -1365,7 +1997,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "a9e79e8ade0e86345d99",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -1491,7 +2123,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T22:23:10.665027+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "8b8209a52309d59dfbe8",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -1530,7 +2162,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T22:23:10.665027+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "b3b62c33a921bc797a69",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -1865,7 +2497,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T22:23:10.665027+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "ed6f2b32baa820d2fcfd",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -2130,7 +2762,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T14:41:08.972646+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "ea44013a5cdd9039471e",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -2205,7 +2837,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T14:41:08.972646+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "c53bd663f882149e5ced",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -2234,7 +2866,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T08:54:30.001801+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "8e623bfeb5022f4a006a",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -2263,7 +2895,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T14:41:08.972646+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "b252a38a2ae5174ed055",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -2292,7 +2924,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T22:23:10.665027+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "5d490b5b0726077fa822",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -2368,7 +3000,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T14:41:08.972646+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "7d355cb6eae89f9f1988",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -2444,7 +3076,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T14:41:08.972646+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "5399026f9fa22b1c92c0",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -2565,7 +3197,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T14:41:08.972646+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "7368f3e3be9959c53cd0",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -3144,7 +3776,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-15T07:37:27.872224+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "44b717f00f219cd25c47",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -3236,7 +3868,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "2186d160e5c365505fb8",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -3471,7 +4103,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T14:41:08.972646+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "b9e09e746230010f2793",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -3567,7 +4199,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "97b2c4f019c0df7c01e0",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -4002,7 +4634,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "e78282ddcb6f4a8ca330",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -4484,7 +5116,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "9e10593572c267f35dd4",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -4583,7 +5215,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "81575871d4695b36fb42",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -4644,7 +5276,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "aa5e65d6468daaa04d9a",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -4704,7 +5336,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "4c54a2c7e8508ba133b5",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -4733,7 +5365,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "8c92ee27ddf085f6cd82",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -4764,7 +5396,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "0e57901bc8fe5af77c42",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -4794,7 +5426,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "5fe26e5e9285c84f8959",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -4825,7 +5457,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "fbbeedaaf4bb02f59a5a",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -4855,7 +5487,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "65a4b832b6a1c93842e2",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -4885,7 +5517,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "98c33e08f7754277c069",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -4915,7 +5547,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "9e63f7f03d483c7413b2",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -4946,7 +5578,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "786db45c3f33c3858994",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -5000,7 +5632,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "6825fd9bf9c77a4c5330",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -5031,7 +5663,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "bbbd8e791a18819a4627",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -5061,7 +5693,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "c42b52eaaadd27d19c09",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -5091,7 +5723,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "05f7bb79e195b8f41e9c",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -5122,7 +5754,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "ed1092dd511a2f6c1a16",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -5152,7 +5784,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "a8971dc375bcd8a26a94",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -5426,7 +6058,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "4e8d7ac29fe69b03c9dc",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -5654,7 +6286,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "297804c941d40c1c012f",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -6133,7 +6765,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-15T07:37:27.872224+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "974ad9b2839a5e5f6e74",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -6499,7 +7131,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-15T07:37:27.872224+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "062ab09e0119b326dbd6",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -7305,7 +7937,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-15T07:37:27.872224+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "cf43bdf1328935a67eb6",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -7501,7 +8133,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-13T22:04:21.558500+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "3768cf361532f0accce5",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -8731,7 +9363,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-12T01:28:36.391242+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "0ccddec4cba8231cf3ea",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -9086,7 +9718,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-12T01:28:36.391242+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "3366a48c7b60865345e1",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -10384,7 +11016,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-10T15:58:59.947733+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "cf030aa2cfc262793e89",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -11205,7 +11837,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-11T08:02:39.996423+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "4009cd96dd7293702503",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -11839,7 +12471,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-10T01:37:59.923114+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "9aaa3714ce73d7126d38",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -11868,7 +12500,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-10T01:37:59.923114+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "8e6b1c07d0ac437b5810",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -12764,7 +13396,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-10T01:37:59.923114+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "d07834eb3d561c9210d3",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -13446,7 +14078,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-08T23:57:45.411620+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "ed1489c8631c87b39cf4",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -14281,7 +14913,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-08T23:57:45.411620+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "6e720a665ec56d087e1e",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -14516,7 +15148,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-08T23:57:45.411620+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "9d9823e93f22dcd61429",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -17603,7 +18235,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-05T22:50:08.037611+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "4f74d0be62886077cb1d",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18297,7 +18929,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-04T17:12:50.832507+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "7dd96501f27b5a89d487",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -19181,7 +19813,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-04T08:17:32.714166+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "22baa50f955c7a086247",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -19336,7 +19968,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-04T08:17:32.714166+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "4cb875fa8c036c79f5f0",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -29268,7 +29900,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-25T22:04:04.559585+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "c232ab95006f02e0b53c",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -33150,7 +33782,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-11-23T23:49:32.097363+00:00",
-      "lastSeenAt": "2026-12-17T15:38:38.903144+00:00",
+      "lastSeenAt": "2026-12-17T19:59:01.603655+00:00",
       "id": "6c9e35ea9179d576f37e",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -34933,655 +35565,6 @@
       "contentType": "news",
       "countries": [],
       "locations": []
-    },
-    {
-      "title": "BADBOX botnet returns with record-breaking 40 billion daily ad requests",
-      "url": "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
-      "canonicalUrl": "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
-      "source": "BleepingComputer",
-      "category": "Ciberseguridad",
-      "published": "2026-11-21T15:17:27+00:00",
-      "summary": "The BADBOX malware found in a broad range of generic Android TV boxes has returned to large-scale ad-fraud operations following last year's disruptions. [...]",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Ciberseguridad",
-        "reason": "title_topic",
-        "signals": [
-          "botnet"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-11-21T15:54:27.425355+00:00",
-      "lastSeenAt": "2026-11-23T12:02:10.582986+00:00",
-      "id": "9c3f2473640f00b5e047",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Mexico captures FBI-wanted cartel boss in military raid",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/21/mexico-captures-fbi-wanted-cartel-boss-in-military-raid?traffic_source=rss",
-      "canonicalUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/21/mexico-captures-fbi-wanted-cartel-boss-in-military-raid",
-      "source": "Al Jazeera",
-      "category": "Conflictos",
-      "published": "2026-11-21T11:53:56+00:00",
-      "summary": "Mexico’s military captured FBI-wanted cartel leader ‘El Chapo Isidro’ in Guasave, Sinaloa.",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "military"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-11-21T15:54:27.425355+00:00",
-      "lastSeenAt": "2026-11-21T15:54:27.425355+00:00",
-      "id": "1b6e22f84ea9574dd5e5",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "MX",
-          "label": "México",
-          "relation": "mentioned",
-          "matchedAlias": "Mexico",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/21/mexico-captures-fbi-wanted-cartel-boss-in-military-raid?traffic_source=rss"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "Russian missiles hit Poland: What happened, and could NATO respond?",
-      "url": "https://www.aljazeera.com/news/2026/11/21/russian-missiles-hit-poland-what-happened-and-could-nato-respond?traffic_source=rss",
-      "canonicalUrl": "https://www.aljazeera.com/news/2026/11/21/russian-missiles-hit-poland-what-happened-and-could-nato-respond",
-      "source": "Al Jazeera",
-      "category": "Conflictos",
-      "published": "2026-11-21T11:02:49+00:00",
-      "summary": "Warsaw accuses Moscow of intentional provocation, but bar for triggering NATO's collective defence clause remains high.",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "missiles",
-          "nato"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-11-21T15:54:27.425355+00:00",
-      "lastSeenAt": "2026-11-21T15:54:27.425355+00:00",
-      "id": "95de700ce089a0704569",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "PL",
-          "label": "Polonia",
-          "relation": "mentioned",
-          "matchedAlias": "Poland",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.aljazeera.com/news/2026/11/21/russian-missiles-hit-poland-what-happened-and-could-nato-respond?traffic_source=rss"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "Haitians excited but uneasy as El Salvador troops fight gangs",
-      "url": "https://www.theguardian.com/world/2026/nov/21/excitement-unease-haiti-el-salvador-troops-gangs-war-bukele",
-      "canonicalUrl": "https://www.theguardian.com/world/2026/nov/21/excitement-unease-haiti-el-salvador-troops-gangs-war-bukele",
-      "source": "The Guardian World",
-      "category": "Conflictos",
-      "published": "2026-11-21T11:00:57+00:00",
-      "summary": "Foreign combatants in Port-au-Prince welcomed by many after years of gang control but some fear offensive could exacerbate volatile situation A bullet-peppered mural of the Haitian striker Emmanuel Sanon covers the facade of Port-au-Prince’s main football ground. But more than two years have passed since any sports stars graced the pitch. In 2024, as the surrounding city was almost entirely captured by heavily armed gangs , Sylvio Cator stadium – where football greats including Brazil’s Ronaldo and Roberto Carlos once played – also fell under criminal control, its dilapidated red and blue stands used as an outpost by fighters working for a ga",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "troops"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-11-21T15:54:27.425355+00:00",
-      "lastSeenAt": "2026-11-23T12:02:10.582986+00:00",
-      "id": "bdbb801d5b8cbaebc512",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "SV",
-          "label": "El Salvador",
-          "relation": "mentioned",
-          "matchedAlias": "El Salvador",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.theguardian.com/world/2026/nov/21/excitement-unease-haiti-el-salvador-troops-gangs-war-bukele"
-        },
-        {
-          "countryCode": "BR",
-          "label": "Brasil",
-          "relation": "mentioned",
-          "matchedAlias": "Brazil",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.theguardian.com/world/2026/nov/21/excitement-unease-haiti-el-salvador-troops-gangs-war-bukele"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "Sin cabeza y con 500 millones más: el robot de Genesis AI con el que Europa quiere dar un puñetazo en la robótica",
-      "url": "https://www.xataka.com/robotica-e-ia/cabeza-500-millones-robot-genesis-ai-que-europa-quiere-dar-punetazo-robotica",
-      "canonicalUrl": "https://www.xataka.com/robotica-e-ia/cabeza-500-millones-robot-genesis-ai-que-europa-quiere-dar-punetazo-robotica",
-      "source": "Xataka IA",
-      "category": "IA",
-      "published": "2026-11-21T11:00:25+00:00",
-      "summary": "No es la primera vez que hablamos de Genesis AI , la startup de robótica creada en 2024 por Zhou Xian y Théophile Gervet, pero el pasado martes 17 de noviembre dio un paso de gigante cerrando una ronda de financiación de 500 millones de dólares con la que desde ya, su empresa vale 3.500 millones. Que una startup consiga dinero no es noticia, que haya una empresa europea, tampoco (aunque seamos sinceras, es rara avis y es a medias), lo verdaderamente llamativo es su planteamiento: cuando todo el sector apuesta por lo humanoide, aparece un robot sin silueta humana, ni piernas ni cabeza. Se lo juega todo a las manos. En el horno . La ronda la li",
-      "language": "es",
-      "languageMethod": "source_configuration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "ai"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-11-21T15:54:27.425355+00:00",
-      "lastSeenAt": "2026-11-22T08:49:18.080859+00:00",
-      "id": "1dc6bd4bbb3d621f7eaf",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Nations agree to ‘elaborate’ on rules for AI-run ‘killer robots’ by 2028",
-      "url": "https://www.aljazeera.com/news/2026/11/21/nations-agree-to-draft-rules-for-killer-robots-at-arms-control-summit?traffic_source=rss",
-      "canonicalUrl": "https://www.aljazeera.com/news/2026/11/21/nations-agree-to-draft-rules-for-killer-robots-at-arms-control-summit",
-      "source": "Al Jazeera",
-      "category": "IA",
-      "published": "2026-11-21T10:25:29+00:00",
-      "summary": "Members of the UN's Convention on Certain Conventional Weapons fail to agree on swift adoption of legally binding rules.",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "ai"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-11-21T15:54:27.425355+00:00",
-      "lastSeenAt": "2026-11-21T15:54:27.425355+00:00",
-      "id": "a287abc82724676b2668",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Iran says it downed US drones over Hormuz as bid to end war remains stalled",
-      "url": "https://www.aljazeera.com/news/2026/11/21/irans-irgc-downs-us-drone-over-hormuz-as-efforts-to-end-war-remain-stalled?traffic_source=rss",
-      "canonicalUrl": "https://www.aljazeera.com/news/2026/11/21/irans-irgc-downs-us-drone-over-hormuz-as-efforts-to-end-war-remain-stalled",
-      "source": "Al Jazeera",
-      "category": "Conflictos",
-      "published": "2026-11-21T09:30:24+00:00",
-      "summary": "Iran reiterates conditions for Hormuz reopening as US slaps sanctions on four Iranians it says acted as 'oil trustees'.",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "war"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-11-21T15:54:27.425355+00:00",
-      "lastSeenAt": "2026-11-21T15:54:27.425355+00:00",
-      "id": "409acad4bae0875e708e",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "IR",
-          "label": "Irán",
-          "relation": "mentioned",
-          "matchedAlias": "Iran",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.aljazeera.com/news/2026/11/21/irans-irgc-downs-us-drone-over-hormuz-as-efforts-to-end-war-remain-stalled?traffic_source=rss"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "Can mediation succeed in a war-torn world? | Episode 1",
-      "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/11/21/can-mediation-succeed-in-a-war-torn-world-episode-1?traffic_source=rss",
-      "canonicalUrl": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/11/21/can-mediation-succeed-in-a-war-torn-world-episode-1",
-      "source": "Al Jazeera",
-      "category": "Conflictos",
-      "published": "2026-11-21T07:38:38+00:00",
-      "summary": "With more than 65 armed conflicts raging worldwide, top mediators reveal why peace has never been harder to achieve.",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "war"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-11-21T07:53:37.191233+00:00",
-      "lastSeenAt": "2026-11-21T07:53:37.191233+00:00",
-      "id": "3b6470a4bd9edeb5cfee",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "¿Quién habla por Europa en la guerra de Ucrania... y quién no?",
-      "url": "https://www.dw.com/es/¿quién-habla-por-europa-en-la-guerra-de-ucrania-y-quién-no/a-80007113?maca=spa-rss-sp-all-1122-rdf",
-      "canonicalUrl": "https://www.dw.com/es/¿quién-habla-por-europa-en-la-guerra-de-ucrania-y-quién-no/a-80007113?maca=spa-rss-sp-all-1122-rdf",
-      "source": "DW Español",
-      "category": "Conflictos",
-      "published": "2026-11-21T07:25:00+00:00",
-      "summary": "Un equipo negociador europeo participará en futuras conversaciones entre Ucrania y Rusia. Pero ¿hasta qué punto es sólido el acuerdo alcanzado la semana pasada y qué revela sobre la situación de Europa?",
-      "language": "es",
-      "languageMethod": "entry_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "guerra"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-11-21T07:53:37.191233+00:00",
-      "lastSeenAt": "2026-11-22T01:34:22.532044+00:00",
-      "id": "a190f8f74403686e9378",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "UA",
-          "label": "Ucrania",
-          "relation": "mentioned",
-          "matchedAlias": "Ucrania",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.dw.com/es/¿quién-habla-por-europa-en-la-guerra-de-ucrania-y-quién-no/a-80007113?maca=spa-rss-sp-all-1122-rdf"
-        },
-        {
-          "countryCode": "RU",
-          "label": "Rusia",
-          "relation": "mentioned",
-          "matchedAlias": "Rusia",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.dw.com/es/¿quién-habla-por-europa-en-la-guerra-de-ucrania-y-quién-no/a-80007113?maca=spa-rss-sp-all-1122-rdf"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "Sudan’s war will end, but will it be too late?",
-      "url": "https://www.aljazeera.com/opinions/2026/11/21/sudans-war-will-end-but-will-it-be-too-late?traffic_source=rss",
-      "canonicalUrl": "https://www.aljazeera.com/opinions/2026/11/21/sudans-war-will-end-but-will-it-be-too-late",
-      "source": "Al Jazeera",
-      "category": "Conflictos",
-      "published": "2026-11-21T06:32:04+00:00",
-      "summary": "Pressure from within Sudan may achieve what international diplomacy has not.",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "war"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-11-21T07:53:37.191233+00:00",
-      "lastSeenAt": "2026-11-21T07:53:37.191233+00:00",
-      "id": "f3a03b19c4aea7bd92eb",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "SD",
-          "label": "Sudán",
-          "relation": "mentioned",
-          "matchedAlias": "Sudan",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.aljazeera.com/opinions/2026/11/21/sudans-war-will-end-but-will-it-be-too-late?traffic_source=rss"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "Hutíes proiraníes de Yemen lanzan ataque de misiles contra Riad tras \"operación especial\" saudita",
-      "url": "https://www.dw.com/es/hutíes-proiraníes-de-yemen-lanzan-ataque-de-misiles-contra-riad-tras-operación-especial-saudita/a-80007914?maca=spa-rss-sp-all-1122-rdf",
-      "canonicalUrl": "https://www.dw.com/es/hutíes-proiraníes-de-yemen-lanzan-ataque-de-misiles-contra-riad-tras-operación-especial-saudita/a-80007914?maca=spa-rss-sp-all-1122-rdf",
-      "source": "DW Español",
-      "category": "Conflictos",
-      "published": "2026-11-21T05:18:00+00:00",
-      "summary": "Las defensas antiaéreas interceptaron tres misiles lanzados por la milicia proiraní en dirección a Riad.",
-      "language": "es",
-      "languageMethod": "entry_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "misiles"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-11-21T07:53:37.191233+00:00",
-      "lastSeenAt": "2026-11-21T21:28:24.426789+00:00",
-      "id": "5fdd3e46f0ef5f2681ac",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "YE",
-          "label": "Yemen",
-          "relation": "mentioned",
-          "matchedAlias": "Yemen",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.dw.com/es/hutíes-proiraníes-de-yemen-lanzan-ataque-de-misiles-contra-riad-tras-operación-especial-saudita/a-80007914?maca=spa-rss-sp-all-1122-rdf"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "Al Jazeera explains: The US-China AI race is entering a new phase",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/21/al-jazeera-explains-the-us-china-ai-race-is-entering-a-new-phase?traffic_source=rss",
-      "canonicalUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/21/al-jazeera-explains-the-us-china-ai-race-is-entering-a-new-phase",
-      "source": "Al Jazeera",
-      "category": "IA",
-      "published": "2026-11-21T05:08:40+00:00",
-      "summary": "Al Jazeera’s Matthew Torres unpacks the latest from the world of artificial intelligence.",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "ai"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-11-21T07:53:37.191233+00:00",
-      "lastSeenAt": "2026-11-21T07:53:37.191233+00:00",
-      "id": "649401046ec853cf4a8a",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "CN",
-          "label": "China",
-          "relation": "mentioned",
-          "matchedAlias": "China",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/21/al-jazeera-explains-the-us-china-ai-race-is-entering-a-new-phase?traffic_source=rss"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "Teenager allegedly organised arsons and kidnapping on Signal during Melbourne hospitality wars",
-      "url": "https://www.theguardian.com/australia-news/2026/nov/21/teenager-allegedly-organised-arsons-and-kidnapping-on-signal-during-melbourne-hospitality-wars-ntwnfb",
-      "canonicalUrl": "https://www.theguardian.com/australia-news/2026/nov/21/teenager-allegedly-organised-arsons-and-kidnapping-on-signal-during-melbourne-hospitality-wars-ntwnfb",
-      "source": "The Guardian World",
-      "category": "Conflictos",
-      "published": "2026-11-21T04:44:00+00:00",
-      "summary": "Victoria police say boy, 17, communicated with offenders under username ‘Onepercent’ Get our breaking news email , free app or daily news podcast Victorian police allege a 17-year-old boy tasked others to carry out a series of arsons, home invasions and a mistaken identity kidnapping that resulted in the partial amputation of a victim’s finger during Melbourne’s hospitality wars. The boy, who was arrested on Friday afternoon, allegedly communicated with the offenders under the username “Onepercent” on the encrypted communications app Signal. Continue reading...",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "wars"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-11-21T07:53:37.191233+00:00",
-      "lastSeenAt": "2026-11-21T21:28:24.426789+00:00",
-      "id": "ef990386d9a8051897e4",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Saudi-led coalition intercepts three Houthi missiles headed for Riyadh",
-      "url": "https://www.aljazeera.com/news/2026/11/21/saudi-led-coalition-intercepts-three-houthi-missiles-headed-for-riyadh?traffic_source=rss",
-      "canonicalUrl": "https://www.aljazeera.com/news/2026/11/21/saudi-led-coalition-intercepts-three-houthi-missiles-headed-for-riyadh",
-      "source": "Al Jazeera",
-      "category": "Conflictos",
-      "published": "2026-11-21T04:32:07+00:00",
-      "summary": "Saudi Arabia issues emergency alerts in Riyadh for third night in row, as the Houthis threaten ports and power station.",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "coalition",
-          "missiles"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-11-21T07:53:37.191233+00:00",
-      "lastSeenAt": "2026-11-21T07:53:37.191233+00:00",
-      "id": "cb465bd8566bc1afddb6",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "SA",
-          "label": "Arabia Saudita",
-          "relation": "mentioned",
-          "matchedAlias": "Saudi Arabia",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.aljazeera.com/news/2026/11/21/saudi-led-coalition-intercepts-three-houthi-missiles-headed-for-riyadh?traffic_source=rss"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "ONU prolonga complejas negociaciones sobre regulación de \"robots asesinos\" controlados por la Inteligencia Artificial.",
-      "url": "https://www.dw.com/es/onu-prolonga-complejas-negociaciones-sobre-regulación-de-robots-asesinos-controlados-por-la-inteligencia-artificial/a-80007658?maca=spa-rss-sp-all-1122-rdf",
-      "canonicalUrl": "https://www.dw.com/es/onu-prolonga-complejas-negociaciones-sobre-regulación-de-robots-asesinos-controlados-por-la-inteligencia-artificial/a-80007658?maca=spa-rss-sp-all-1122-rdf",
-      "source": "DW Español",
-      "category": "IA",
-      "published": "2026-11-21T03:28:00+00:00",
-      "summary": "Cinco días de conversaciones que debían concluir este viernes, se extendieron mientras 128 países intentan alcanzar un consenso para iniciar negociaciones para regular el uso de armas letales autónomas.",
-      "language": "es",
-      "languageMethod": "entry_declaration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "inteligencia artificial"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-11-21T07:53:37.191233+00:00",
-      "lastSeenAt": "2026-11-21T21:28:24.426789+00:00",
-      "id": "d1e4abadfab57f1d7bc0",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Gen Z protests sweep Europe over wars, rising costs and climate",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/21/gen-z-protests-sweep-europe-over-wars-rising-costs-and-climate?traffic_source=rss",
-      "canonicalUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/21/gen-z-protests-sweep-europe-over-wars-rising-costs-and-climate",
-      "source": "Al Jazeera",
-      "category": "Conflictos",
-      "published": "2026-11-21T02:49:16+00:00",
-      "summary": "Thousands of Gen Z protesters rallied across 25 European countries over living costs, military spending and climate.",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "wars"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-11-21T07:53:37.191233+00:00",
-      "lastSeenAt": "2026-11-21T07:53:37.191233+00:00",
-      "id": "efbac095f86fef08b0fa",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Iran war live: Saudi-led coalition downs Houthi missiles",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/11/21/iran-war-live-saudi-led-coalition-repels-houthi-missiles?traffic_source=rss",
-      "canonicalUrl": "https://www.aljazeera.com/news/liveblog/2026/11/21/iran-war-live-saudi-led-coalition-repels-houthi-missiles",
-      "source": "Al Jazeera",
-      "category": "Conflictos",
-      "published": "2026-11-21T00:00:06+00:00",
-      "summary": "Saudi-led coalition says it intercepted three missiles, as IRGC claims it downed US MQ-9 drone over Strait of Hormuz.",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "coalition",
-          "missiles",
-          "war"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-11-21T00:47:22.607715+00:00",
-      "lastSeenAt": "2026-11-21T07:53:37.191233+00:00",
-      "id": "ea106474e4833d716c92",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "IR",
-          "label": "Irán",
-          "relation": "mentioned",
-          "matchedAlias": "Iran",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.aljazeera.com/news/liveblog/2026/11/21/iran-war-live-saudi-led-coalition-repels-houthi-missiles?traffic_source=rss"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "Rahul Gandhi backs strong India-Israel ties despite Gaza war",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/20/rahul-gandhi-backs-strong-india-israel-ties-despite-gaza-war?traffic_source=rss",
-      "canonicalUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/20/rahul-gandhi-backs-strong-india-israel-ties-despite-gaza-war",
-      "source": "Al Jazeera",
-      "category": "Conflictos",
-      "published": "2026-11-20T23:20:50+00:00",
-      "summary": "India’s opposition leader Rahul Gandhi, says New Delhi should continue to maintain strong ties with Israel.",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "war"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-11-21T00:47:22.607715+00:00",
-      "lastSeenAt": "2026-11-21T07:53:37.191233+00:00",
-      "id": "d20bbfb8e85f67ec8100",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "IL",
-          "label": "Israel",
-          "relation": "mentioned",
-          "matchedAlias": "Israel",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/20/rahul-gandhi-backs-strong-india-israel-ties-despite-gaza-war?traffic_source=rss"
-        },
-        {
-          "countryCode": "IN",
-          "label": "India",
-          "relation": "mentioned",
-          "matchedAlias": "India",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.aljazeera.com/video/newsfeed/2026/11/20/rahul-gandhi-backs-strong-india-israel-ties-despite-gaza-war?traffic_source=rss"
-        }
-      ],
-      "locations": []
     }
   ],
   "sources": [
@@ -35591,12 +35574,12 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "language": "en",
       "status": "ok",
-      "count": 3,
+      "count": 2,
       "receivedCount": 26,
-      "excludedCount": 23,
+      "excludedCount": 24,
       "error": null,
-      "lastAttemptAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSuccessAt": "2026-12-17T15:38:38.903144+00:00"
+      "lastAttemptAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSuccessAt": "2026-12-17T19:59:01.603655+00:00"
     },
     {
       "name": "Al Jazeera",
@@ -35604,12 +35587,12 @@
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "language": "en",
       "status": "ok",
-      "count": 5,
+      "count": 3,
       "receivedCount": 25,
-      "excludedCount": 20,
+      "excludedCount": 22,
       "error": null,
-      "lastAttemptAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSuccessAt": "2026-12-17T15:38:38.903144+00:00"
+      "lastAttemptAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSuccessAt": "2026-12-17T19:59:01.603655+00:00"
     },
     {
       "name": "The Guardian World",
@@ -35617,12 +35600,12 @@
       "url": "https://www.theguardian.com/world/rss",
       "language": "en",
       "status": "ok",
-      "count": 8,
+      "count": 6,
       "receivedCount": 35,
-      "excludedCount": 27,
+      "excludedCount": 29,
       "error": null,
-      "lastAttemptAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSuccessAt": "2026-12-17T15:38:38.903144+00:00"
+      "lastAttemptAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSuccessAt": "2026-12-17T19:59:01.603655+00:00"
     },
     {
       "name": "CISA Alerts",
@@ -35634,8 +35617,8 @@
       "receivedCount": 30,
       "excludedCount": 1,
       "error": null,
-      "lastAttemptAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSuccessAt": "2026-12-17T15:38:38.903144+00:00"
+      "lastAttemptAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSuccessAt": "2026-12-17T19:59:01.603655+00:00"
     },
     {
       "name": "BleepingComputer",
@@ -35647,8 +35630,8 @@
       "receivedCount": 15,
       "excludedCount": 10,
       "error": null,
-      "lastAttemptAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSuccessAt": "2026-12-17T15:38:38.903144+00:00"
+      "lastAttemptAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSuccessAt": "2026-12-17T19:59:01.603655+00:00"
     },
     {
       "name": "Cloudflare Blog",
@@ -35660,8 +35643,8 @@
       "receivedCount": 20,
       "excludedCount": 18,
       "error": null,
-      "lastAttemptAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSuccessAt": "2026-12-17T15:38:38.903144+00:00"
+      "lastAttemptAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSuccessAt": "2026-12-17T19:59:01.603655+00:00"
     },
     {
       "name": "Internet Society",
@@ -35673,8 +35656,8 @@
       "receivedCount": 20,
       "excludedCount": 18,
       "error": null,
-      "lastAttemptAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSuccessAt": "2026-12-17T15:38:38.903144+00:00"
+      "lastAttemptAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSuccessAt": "2026-12-17T19:59:01.603655+00:00"
     },
     {
       "name": "Google Research",
@@ -35686,8 +35669,8 @@
       "receivedCount": 35,
       "excludedCount": 23,
       "error": null,
-      "lastAttemptAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSuccessAt": "2026-12-17T15:38:38.903144+00:00"
+      "lastAttemptAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSuccessAt": "2026-12-17T19:59:01.603655+00:00"
     },
     {
       "name": "OpenAI News",
@@ -35699,8 +35682,8 @@
       "receivedCount": 35,
       "excludedCount": 16,
       "error": null,
-      "lastAttemptAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSuccessAt": "2026-12-17T15:38:38.903144+00:00"
+      "lastAttemptAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSuccessAt": "2026-12-17T19:59:01.603655+00:00"
     },
     {
       "name": "MIT Technology Review",
@@ -35708,12 +35691,12 @@
       "url": "https://www.technologyreview.com/feed/",
       "language": "en",
       "status": "ok",
-      "count": 9,
+      "count": 8,
       "receivedCount": 10,
-      "excludedCount": 1,
+      "excludedCount": 2,
       "error": null,
-      "lastAttemptAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSuccessAt": "2026-12-17T15:38:38.903144+00:00"
+      "lastAttemptAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSuccessAt": "2026-12-17T19:59:01.603655+00:00"
     },
     {
       "name": "BBC Mundo",
@@ -35721,12 +35704,12 @@
       "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
       "language": "es",
       "status": "ok",
-      "count": 6,
+      "count": 5,
       "receivedCount": 34,
-      "excludedCount": 28,
+      "excludedCount": 29,
       "error": null,
-      "lastAttemptAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSuccessAt": "2026-12-17T15:38:38.903144+00:00"
+      "lastAttemptAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSuccessAt": "2026-12-17T19:59:01.603655+00:00"
     },
     {
       "name": "DW Español",
@@ -35735,23 +35718,21 @@
       "language": "es",
       "status": "ok",
       "count": 2,
-      "receivedCount": 21,
-      "excludedCount": 19,
+      "receivedCount": 27,
+      "excludedCount": 25,
       "error": null,
-      "lastAttemptAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSuccessAt": "2026-12-17T15:38:38.903144+00:00"
+      "lastAttemptAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSuccessAt": "2026-12-17T19:59:01.603655+00:00"
     },
     {
       "name": "INCIBE-CERT",
       "category": "Ciberseguridad",
       "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/feed",
       "language": "es",
-      "status": "ok",
-      "count": 6,
-      "receivedCount": 10,
-      "excludedCount": 4,
-      "error": null,
-      "lastAttemptAt": "2026-12-17T15:38:38.903144+00:00",
+      "status": "error",
+      "count": 0,
+      "error": "The read operation timed out",
+      "lastAttemptAt": "2026-12-17T19:59:01.603655+00:00",
       "lastSuccessAt": "2026-12-17T15:38:38.903144+00:00"
     },
     {
@@ -35764,8 +35745,8 @@
       "receivedCount": 10,
       "excludedCount": 3,
       "error": null,
-      "lastAttemptAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSuccessAt": "2026-12-17T15:38:38.903144+00:00"
+      "lastAttemptAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSuccessAt": "2026-12-17T19:59:01.603655+00:00"
     },
     {
       "name": "Xataka Internet",
@@ -35777,8 +35758,8 @@
       "receivedCount": 10,
       "excludedCount": 3,
       "error": null,
-      "lastAttemptAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSuccessAt": "2026-12-17T15:38:38.903144+00:00"
+      "lastAttemptAt": "2026-12-17T19:59:01.603655+00:00",
+      "lastSuccessAt": "2026-12-17T19:59:01.603655+00:00"
     }
   ],
   "relatedGroups": [
@@ -35809,13 +35790,13 @@
   ],
   "retentionDays": 30,
   "collection": {
-    "startedAt": "2026-12-17T15:38:38.903144+00:00",
-    "completedAt": "2026-12-17T15:38:49.361276+00:00",
-    "outcome": "ok",
-    "successfulSources": 15,
+    "startedAt": "2026-12-17T19:59:01.603655+00:00",
+    "completedAt": "2026-12-17T19:59:36.524205+00:00",
+    "outcome": "partial",
+    "successfulSources": 14,
     "totalSources": 15,
     "trigger": "schedule",
-    "runId": "50090904631",
+    "runId": "50144488748",
     "requestId": null
   },
   "scopeFilter": {

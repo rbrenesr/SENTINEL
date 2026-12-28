@@ -1,8 +1,853 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-28T12:58:45.685458+00:00",
-  "lastAttemptAt": "2026-12-28T12:58:45.685458+00:00",
+  "updatedAt": "2026-12-28T23:20:13.836194+00:00",
+  "lastAttemptAt": "2026-12-28T23:20:13.836194+00:00",
   "items": [
+    {
+      "title": "Qué dicen los expertos sobre la supuesta amenaza de los drones de Cuba a EE.UU. (y cuál es la capacidad militar de la isla)",
+      "url": "https://www.bbc.com/mundo/articles/c65yyv12n15no?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.com/mundo/articles/c65yyv12n15no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Mundo",
+      "category": "Conflictos",
+      "published": "2026-12-28T22:58:02+00:00",
+      "summary": "Estados Unidos asegura haber destruido un programa de armamento ofensivo cubano, pero los expertos cuestionan el alcance de la amenaza y destacan el deterioro de las Fuerzas Armadas de la isla.",
+      "language": "es",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "militar"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "id": "dd7681f3ea6b36d3ad28",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "US",
+          "label": "Estados Unidos",
+          "relation": "mentioned",
+          "matchedAlias": "Estados Unidos",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.bbc.com/mundo/articles/c65yyv12n15no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "countryCode": "CU",
+          "label": "Cuba",
+          "relation": "mentioned",
+          "matchedAlias": "Cuba",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.bbc.com/mundo/articles/c65yyv12n15no?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
+      "canonicalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza",
+      "source": "Al Jazeera",
+      "category": "Conflictos",
+      "published": "2026-12-28T21:59:32+00:00",
+      "summary": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "war"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "id": "6e7ca21babb9eae59029",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "IL",
+          "label": "Israel",
+          "relation": "mentioned",
+          "matchedAlias": "Israel",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+      "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "canonicalUrl": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "source": "The Guardian World",
+      "category": "Conflictos",
+      "published": "2026-12-28T21:19:24+00:00",
+      "summary": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has warned the US “may go all the way” after Monday’s airstrikes on Cuba, signalling a possible push to topple the island’s communist government despite furious global criticism of the US president’s latest unilateral military action. Although Trump had claimed that the “precision strike” , launched in the early hours of Monday morning, had been intended to eliminate what he said was Cuba’s “significant” offensive drone and missile programme, he refused to rule out furth",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "summary_context",
+        "signals": [
+          "airstrikes",
+          "military",
+          "missile"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "id": "c513b68a37b1bae2a8aa",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "CU",
+          "label": "Cuba",
+          "relation": "mentioned",
+          "matchedAlias": "Cuba",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Por qué EE.UU atacó a Cuba y otras preguntas sobre la operación militar contra la isla",
+      "url": "https://www.bbc.com/mundo/watch/cv988380jre2o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.com/mundo/watch/cv988380jre2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Mundo",
+      "category": "Conflictos",
+      "published": "2026-12-28T20:34:59+00:00",
+      "summary": "Tras meses de creciente tensión, Estados Unidos lanzó una operación militar contra instalaciones militares en La Habana. Pero ¿qué llevó a Washington a dar este paso y qué puede pasar ahora?",
+      "language": "es",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "militar"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "id": "fd00b2620fcf4563953f",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "US",
+          "label": "Estados Unidos",
+          "relation": "mentioned",
+          "matchedAlias": "Estados Unidos",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.bbc.com/mundo/watch/cv988380jre2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "countryCode": "CU",
+          "label": "Cuba",
+          "relation": "mentioned",
+          "matchedAlias": "Cuba",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.bbc.com/mundo/watch/cv988380jre2o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Yemeni army commander leading troops against Houthis killed in Taiz",
+      "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz?traffic_source=rss",
+      "canonicalUrl": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz",
+      "source": "Al Jazeera",
+      "category": "Conflictos",
+      "published": "2026-12-28T20:23:58+00:00",
+      "summary": "Major-General Hamdi Shukri was described as 'leading the battle to break the siege of Taiz' by the Yemeni presidency.",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "troops"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "id": "2777a5f77f66108a3ee4",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [],
+      "locations": []
+    },
+    {
+      "title": "Protest rallies planned across Australia and calls to end Aukus after US strikes on Cuba",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+      "canonicalUrl": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+      "source": "The Guardian World",
+      "category": "Conflictos",
+      "published": "2026-12-28T20:02:43+00:00",
+      "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth US attacks Cuba – live updates Why has the US attacked Cuba? Get our breaking news email , free app or daily news podcast Protest rallies are planned in several Australian cities after the US president, Donald Trump, celebrated “precision strikes” on Havana to “eliminate” Cuba’s drone and missile program. Federal politicians warned about the dangers of Australia’s US alliance, with the Greens leader, David Shoebridge, describing the strikes as “another criminal act” by the US military following its protracted campaign with Iran.",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "summary_context",
+        "signals": [
+          "military",
+          "missile"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "id": "18dd5dc835cb6a18ca76",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "AU",
+          "label": "Australia",
+          "relation": "mentioned",
+          "matchedAlias": "Australia",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation"
+        },
+        {
+          "countryCode": "CU",
+          "label": "Cuba",
+          "relation": "mentioned",
+          "matchedAlias": "Cuba",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation"
+        },
+        {
+          "countryCode": "IR",
+          "label": "Irán",
+          "relation": "mentioned",
+          "matchedAlias": "Iran",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "canonicalUrl": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "category": "Ciberseguridad",
+      "published": "2026-12-28T19:59:35+00:00",
+      "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Ciberseguridad",
+        "reason": "title_topic",
+        "signals": [
+          "zero-day"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "id": "88d1867898fb0b68bf27",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [],
+      "locations": []
+    },
+    {
+      "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+      "canonicalUrl": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+      "source": "The Guardian World",
+      "category": "Conflictos",
+      "published": "2026-12-28T19:50:09+00:00",
+      "summary": "US president says ‘all options’ are on the table after he launched military attacks on naval shipyard in Havana Why has the US attacked Cuba, and what might happen next? US attacks Cuba - live updates Donald Trump defended strikes on Cuba by claiming it had posed a “direct threat” to the US as he declared “all options” to be on the table. In a press conference at his Mar-a-Lago resort in Florida on Monday morning, the US president warned his officials were only prepared to talk to the regime in Havana for a short period of time. Continue reading...",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "airstrikes"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "id": "2201e25c8141e1ffaa93",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "CU",
+          "label": "Cuba",
+          "relation": "mentioned",
+          "matchedAlias": "Cuba",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
+      "url": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+      "canonicalUrl": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+      "source": "The Guardian World",
+      "category": "Conflictos",
+      "published": "2026-12-28T19:30:29+00:00",
+      "summary": "There is little to suggest Havana poses an imminent danger to the US, the argument behind pre-emptive attack US attacks Cuba - live updates Why has the US attacked Cuba, and what might happen next? Donald Trump’s justification for the overnight bombing of a naval shipyard in Cuba was, he posted, Havana’s “offensive drone and missile program”, which he described as posing a potential maritime and aerial threat to the US. A series of less than convincing images followed: a couple of missiles, a few dozen small sea drones of uncertain viability, and a handful of small, flimsy delta-winged drones that would do minimal damage on the battlefields o",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "summary_context",
+        "signals": [
+          "missile",
+          "missiles"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "id": "503b1f46462147eb7074",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "CU",
+          "label": "Cuba",
+          "relation": "mentioned",
+          "matchedAlias": "Cuba",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "El balance de palestinos muertos en la guerra en Gaza sube a 75.000",
+      "url": "https://www.dw.com/es/el-balance-de-palestinos-muertos-en-la-guerra-en-gaza-sube-a-75-000/a-80309734?maca=spa-rss-sp-all-1122-rdf",
+      "canonicalUrl": "https://www.dw.com/es/el-balance-de-palestinos-muertos-en-la-guerra-en-gaza-sube-a-75-000/a-80309734?maca=spa-rss-sp-all-1122-rdf",
+      "source": "DW Español",
+      "category": "Conflictos",
+      "published": "2026-12-28T19:14:00+00:00",
+      "summary": "La muerte de un enfermero a disparos de las tropas israelíes eleva la cifra de víctimas mortales palestinas en la Franja de Gaza desde los ataques terroristas del 7 de octubre de 2023.",
+      "language": "es",
+      "languageMethod": "entry_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "guerra"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "id": "2b96fd9be07e1a705748",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [],
+      "locations": []
+    },
+    {
+      "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
+      "canonicalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us",
+      "source": "Al Jazeera",
+      "category": "Conflictos",
+      "published": "2026-12-28T18:40:56+00:00",
+      "summary": "Cuba’s foreign minister Bruno Rodriguez says the country’s leaders will not leave the island after a US air strike.",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "diplomatic"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "id": "05399f0b60aafb9ac394",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "CU",
+          "label": "Cuba",
+          "relation": "mentioned",
+          "matchedAlias": "Cuba",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+      "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+      "canonicalUrl": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland",
+      "source": "Al Jazeera",
+      "category": "Conflictos",
+      "published": "2026-12-28T18:15:48+00:00",
+      "summary": "Russian president tells Finnish counterpart a cruise missile crossed into Finland last week in 'unintentional' incident.",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "missile"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "id": "bce09c59cbf6c607094c",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "UA",
+          "label": "Ucrania",
+          "relation": "mentioned",
+          "matchedAlias": "Ukraine",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
+        },
+        {
+          "countryCode": "FI",
+          "label": "Finlandia",
+          "relation": "mentioned",
+          "matchedAlias": "Finland",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Por qué es tan significativo el ataque de EE.UU. a Cuba más allá de los objetivos militares",
+      "url": "https://www.bbc.com/mundo/articles/c8r446ynxgnxo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.com/mundo/articles/c8r446ynxgnxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Mundo",
+      "category": "Conflictos",
+      "published": "2026-12-28T18:14:21+00:00",
+      "summary": "La acción anunciada por Trump es trascendente desde el punto de vista político e histórico, aunque sus consecuencias son inciertas.",
+      "language": "es",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "militares"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "id": "55b0d53f3c1d60fb146a",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "CU",
+          "label": "Cuba",
+          "relation": "mentioned",
+          "matchedAlias": "Cuba",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.bbc.com/mundo/articles/c8r446ynxgnxo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Satya Nadella, CEO de Microsoft, sobre la IA: \"A veces me sorprendo preguntándome si algo de todo esto hará realmente que la gente viva mejor\"",
+      "url": "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor",
+      "canonicalUrl": "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor",
+      "source": "Xataka IA",
+      "category": "IA",
+      "published": "2026-12-28T17:00:47+00:00",
+      "summary": "Satya Nadella, CEO de Microsoft, lleva unas semanas un tanto activo en redes y ha tenido tiempo para filosofar acerca de la IA. Hace tan solo unos días destacábamos sus palabras acerca de la proliferación de ciberataques por medio de IA , asegurando que “la barrera para lanzar ciberataques se ha desplomado”. El domingo, Nadella se puso más reflexivo, comparando a la IA con el Renacimiento, dejando hasta hueco para las dudas: \"A veces me sorprendo preguntándome si algo de todo esto hará realmente que la gente viva mejor\", escribía en un ensayo publicado en su cuenta de X . Dualidad . Microsoft es una de las empresas que más han apostado por in",
+      "language": "es",
+      "languageMethod": "source_configuration",
+      "relevance": {
+        "included": true,
+        "category": "IA",
+        "reason": "title_topic",
+        "signals": [
+          "ia"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "id": "db0cfd762610c39c4cc1",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [],
+      "locations": []
+    },
+    {
+      "title": "Greek Migration Minister makes no apologies for ‘protecting its borders’",
+      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss",
+      "canonicalUrl": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its",
+      "source": "Al Jazeera",
+      "category": "Conflictos",
+      "published": "2026-12-28T17:00:00+00:00",
+      "summary": "Greece's migration minister defends his country’s policy to crackdown on asylum seekers and undocumented migrants.",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "migration"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "id": "785bf33d20095c4e6e46",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "GR",
+          "label": "Grecia",
+          "relation": "mentioned",
+          "matchedAlias": "Greece",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "US Congress reacts to Trump’s military attack on Cuba",
+      "url": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss",
+      "canonicalUrl": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba",
+      "source": "Al Jazeera",
+      "category": "Conflictos",
+      "published": "2026-12-28T16:39:37+00:00",
+      "summary": "Democratic lawmakers accuse president of bypassing Congress, escalating tensions and dragging US into another conflict.",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "military"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "id": "96cd08fadb58371cf0a0",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "CU",
+          "label": "Cuba",
+          "relation": "mentioned",
+          "matchedAlias": "Cuba",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "US markets dip amid geopolitical tensions and Cuba military strike",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss",
+      "canonicalUrl": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike",
+      "source": "Al Jazeera",
+      "category": "Conflictos",
+      "published": "2026-12-28T16:35:06+00:00",
+      "summary": "Defence stocks outperform as broader market drops; Lockheed Martin, Northrop Grumman, and RTX see slight gains.",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "geopolitical",
+          "military"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "id": "ab49f833566798fb4bf9",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "CU",
+          "label": "Cuba",
+          "relation": "mentioned",
+          "matchedAlias": "Cuba",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.aljazeera.com/economy/2026/12/28/us-markets-dip-amid-geopolitical-tensions-and-cuba-military-strike?traffic_source=rss"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Las exportaciones de armas terminan 2026 en nivel récord en Alemania",
+      "url": "https://www.dw.com/es/las-exportaciones-de-armas-terminan-2026-en-nivel-récord-en-alemania/a-80309506?maca=spa-rss-sp-all-1122-rdf",
+      "canonicalUrl": "https://www.dw.com/es/las-exportaciones-de-armas-terminan-2026-en-nivel-récord-en-alemania/a-80309506?maca=spa-rss-sp-all-1122-rdf",
+      "source": "DW Español",
+      "category": "Conflictos",
+      "published": "2026-12-28T16:28:00+00:00",
+      "summary": "El país vendió más de 20.000 millones de euros en armamento en lo que el ministro de Exteriores, Johann Wadephul, considera parte de una política exterior bien concebida.",
+      "language": "es",
+      "languageMethod": "entry_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "summary_context",
+        "signals": [
+          "ministro de exteriores",
+          "politica exterior"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "id": "e9ad21c4ce4366629c2a",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "DE",
+          "label": "Alemania",
+          "relation": "mentioned",
+          "matchedAlias": "Alemania",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.dw.com/es/las-exportaciones-de-armas-terminan-2026-en-nivel-récord-en-alemania/a-80309506?maca=spa-rss-sp-all-1122-rdf"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Did Cuba’s missiles, drones really pose a threat to the US?",
+      "url": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss",
+      "canonicalUrl": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us",
+      "source": "Al Jazeera",
+      "category": "Conflictos",
+      "published": "2026-12-28T16:06:56+00:00",
+      "summary": "Experts note no evidence has been presented to back up US claims that Havana possesses offensive drone capabilities.",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "missiles"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "id": "1f064aaf1e9ab83f0e0a",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "CU",
+          "label": "Cuba",
+          "relation": "mentioned",
+          "matchedAlias": "Cuba",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.aljazeera.com/news/2026/12/28/did-cubas-missiles-drones-really-pose-a-threat-to-the-us?traffic_source=rss"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "canonicalUrl": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "source": "BleepingComputer",
+      "category": "IA",
+      "published": "2026-12-28T15:45:22+00:00",
+      "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "IA",
+        "reason": "title_topic",
+        "signals": [
+          "ai"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "id": "253a7835f2b990457fa3",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [],
+      "locations": []
+    },
+    {
+      "title": "Las imágenes de la destrucción causada por el bombardeo de EE.UU. en Cuba",
+      "url": "https://www.bbc.com/mundo/articles/cwx22k9xy1nro?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.com/mundo/articles/cwx22k9xy1nro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Mundo",
+      "category": "Conflictos",
+      "published": "2026-12-28T15:40:58+00:00",
+      "summary": "Trump alega que su gobierno buscaba destruir un arsenal de drones y misiles cubanos que podía ser usado en su contra, algo que la isla niega.",
+      "language": "es",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "bombardeo"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "id": "a6fa25795b48acfc12e3",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "CU",
+          "label": "Cuba",
+          "relation": "mentioned",
+          "matchedAlias": "Cuba",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.bbc.com/mundo/articles/cwx22k9xy1nro?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Cuba rompe relaciones diplomáticas con EE.UU. luego del ataque \"limitado\" que causó un herido",
+      "url": "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Mundo",
+      "category": "Conflictos",
+      "published": "2026-12-28T14:04:28+00:00",
+      "summary": "El presidente de Estados Unidos, Donald Trump, afirmó que el \"ataque de precisión\" destruyó \"la instalación militar y el astillero naval en el puerto de La Habana\".",
+      "language": "es",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "diplomaticas"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "id": "5d9a3fe08c304e234b73",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "US",
+          "label": "Estados Unidos",
+          "relation": "mentioned",
+          "matchedAlias": "Estados Unidos",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "countryCode": "CU",
+          "label": "Cuba",
+          "relation": "mentioned",
+          "matchedAlias": "Cuba",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "locations": []
+    },
     {
       "title": "EE.UU. lanza un \"ataque de precisión\" contra Cuba y destruye una instalación militar en La Habana; hay 1 herido",
       "url": "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss",
@@ -62,67 +907,12 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-28T12:58:45.685458+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "017f14f3972ee8ebbda9",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
       "contentType": "news",
       "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
-      "canonicalUrl": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
-      "source": "The Guardian World",
-      "category": "Conflictos",
-      "published": "2026-12-28T12:18:18+00:00",
-      "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth Get our breaking news email , free app or daily news podcast Rallies in support of Cuba are planned in several Australian cities after US president Donald Trump celebrated “precision strikes” on Havana to “eliminate” the country’s drone and missile program. Federal politicians warned about the dangers of Australia’s US alliance, with the Greens leader, David Shoebridge, describing the strikes as “another criminal act” by the US military following its protracted campaign with Iran. Continue reading...",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "summary_context",
-        "signals": [
-          "military",
-          "missile"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-28T12:58:45.685458+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
-      "id": "18dd5dc835cb6a18ca76",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "AU",
-          "label": "Australia",
-          "relation": "mentioned",
-          "matchedAlias": "Australia",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation"
-        },
-        {
-          "countryCode": "CU",
-          "label": "Cuba",
-          "relation": "mentioned",
-          "matchedAlias": "Cuba",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation"
-        },
-        {
-          "countryCode": "IR",
-          "label": "Irán",
-          "relation": "mentioned",
-          "matchedAlias": "Iran",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation"
-        }
-      ],
       "locations": []
     },
     {
@@ -155,6 +945,35 @@
       "locations": []
     },
     {
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "canonicalUrl": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Alerts",
+      "category": "Ciberseguridad",
+      "published": "2026-12-28T12:00:00+00:00",
+      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Update",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Ciberseguridad",
+        "reason": "title_topic",
+        "signals": [
+          "vulnerabilities"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
+      "id": "253932536ab08d3385e1",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "official_advisory",
+      "countries": [],
+      "locations": []
+    },
+    {
       "title": "Por qué EE.UU. atacó a Cuba ahora y otras 3 preguntas clave sobre la operación militar contra la isla",
       "url": "https://www.bbc.com/mundo/articles/cmdxxn7lp7wno?at_medium=RSS&at_campaign=rss",
       "canonicalUrl": "https://www.bbc.com/mundo/articles/cmdxxn7lp7wno?at_medium=RSS&at_campaign=rss",
@@ -175,7 +994,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-28T12:58:45.685458+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "7c5d32a18274dfa0b9e1",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -404,7 +1223,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-28T12:58:45.685458+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "c2a627c80f7c84660e0a",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -442,7 +1261,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-28T03:58:39.498912+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "6263e927d1d273a53b76",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -480,7 +1299,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-28T12:58:45.685458+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "2ed42fcf413146e0f6da",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -518,7 +1337,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-27T23:46:52.933723+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "3f73da3aab01ebd2a4c3",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -623,7 +1442,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-28T03:58:39.498912+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "aa1b5f8143bb5033050d",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -670,7 +1489,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-27T23:46:52.933723+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "0dfc5c4ec5ef474b869a",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -708,7 +1527,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-27T23:46:52.933723+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "b33b5d6d167b9ad1d916",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -823,7 +1642,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-27T19:59:53.740662+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "a9d160bfcb3088cddf4d",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -869,7 +1688,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-27T19:59:53.740662+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "9427d71f6744b4f6caa8",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -1022,7 +1841,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-27T15:30:10.767015+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "3a769b41a85dc35c5661",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -1060,7 +1879,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-27T15:30:10.767015+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "4a0095544ef7f4063eea",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -1144,7 +1963,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-27T08:17:35.052584+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "bb28e622952efd44ad8f",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -1683,7 +2502,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-26T18:49:37.226066+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "d83bcec0872da0222a12",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -4152,7 +4971,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-24T15:23:41.338895+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "aacc14d8104b77ee54e6",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -4804,7 +5623,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-23T21:19:26.404666+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "4c94ebec3870de97cbe5",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -4986,7 +5805,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-23T21:19:26.404666+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "6c09c72e4f1dcad436a1",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -5071,7 +5890,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-23T16:08:56.160457+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "1c27be735308a14caec1",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -5281,7 +6100,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-23T16:08:56.160457+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "9f98bff5fdfbd367e61d",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -5407,7 +6226,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-23T16:08:56.160457+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "7053f9c6073a4af61c27",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -5436,7 +6255,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-23T16:08:56.160457+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "74e6608c5181d998d006",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -5503,7 +6322,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-23T16:08:56.160457+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "556a02b1f4991156e6a8",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -5532,7 +6351,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-23T21:19:26.404666+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "c231f62fa3408ae2ca4c",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -5691,7 +6510,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-23T16:08:56.160457+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "48c1113215702c8ff83f",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -5720,7 +6539,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-23T08:43:33.223076+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "1d212e889dd341b5d984",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -6226,7 +7045,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-24T07:53:10.561945+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "4fab33da78714cc20d4d",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -6549,7 +7368,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-22T21:55:37.392324+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "485b3725f878d0a2ea3e",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -6674,7 +7493,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-22T21:55:37.392324+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "40ea45fe38be8fd58502",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -6703,7 +7522,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-22T21:55:37.392324+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "4d01301b1d80e278d57a",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -7013,7 +7832,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-22T17:01:44.668391+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "0694f395fcb90d8fd654",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -7149,7 +7968,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-22T21:55:37.392324+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "a05aa314a345085b0625",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -7178,7 +7997,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-22T21:55:37.392324+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "bcb138e2775990be6991",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -7467,7 +8286,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-23T08:43:33.223076+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "bbe8dea14490baaad45e",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -8042,7 +8861,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-22T17:01:44.668391+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "f0d10c2831494cc6f6ac",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -8591,7 +9410,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-21T20:12:44.520224+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "9935b53850acd7226995",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -9015,7 +9834,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-21T10:58:24.959912+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "d294495880cbc598096e",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -9440,7 +10259,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-22T02:16:37.114359+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "7bcfd617ed679f324479",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -10918,7 +11737,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-19T15:10:43.837543+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "2c1c0ba26037f36a4af0",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -10956,7 +11775,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-19T15:10:43.837543+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "ada2d2bd2c47f15f3399",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -11704,7 +12523,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-18T20:14:26.404167+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "8581291c60b6bb203221",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -11733,7 +12552,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-18T20:14:26.404167+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "60f468f820b84ff8a677",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -11934,7 +12753,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-18T23:47:16.641243+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "74d895ac5f3515e825d3",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -11963,7 +12782,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-18T20:14:26.404167+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "88f5bfc0a828ea1a25fb",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -12211,7 +13030,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-18T15:43:38.327922+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "7b8e3adde0e882754ead",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -12415,7 +13234,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-18T20:14:26.404167+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "88243b2551bd3a7bd598",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -12445,7 +13264,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-18T20:14:26.404167+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "59a3bc9939b05d6be576",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -12768,7 +13587,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-18T23:47:16.641243+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "30bc467cf00aa22895aa",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -12797,7 +13616,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-19T03:13:42.738711+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "5bd559d3620895a8d14f",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -13248,7 +14067,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "87588e29dd0215bb9508",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -13344,7 +14163,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "c82f978b96ca7d1e74e4",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -13753,7 +14572,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "684789a173366d8b826c",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -13792,7 +14611,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "e46525365e0547b75cf0",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -13822,7 +14641,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "0ff84fed05edda263db4",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -13853,7 +14672,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "43ec21d9b86599ffc170",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -13892,7 +14711,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "43d9ac88f64477e7bf86",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -13923,7 +14742,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "c308a03cc405f4b4df22",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -13963,7 +14782,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "0b800e6a66f8298d605d",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -13994,7 +14813,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "2996e85fd09019d5c691",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -14034,7 +14853,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "e41b7aeb875617fc233b",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -14073,7 +14892,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "5ec19ba68117c97ee301",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -14113,7 +14932,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "652047ddf3530335dd07",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -14151,7 +14970,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T23:35:58.481264+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "00298a31d02f46a7d75f",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -15143,7 +15962,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "a9e79e8ade0e86345d99",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -16070,7 +16889,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T22:23:10.665027+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "5d490b5b0726077fa822",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -17249,7 +18068,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T14:41:08.972646+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "b9e09e746230010f2793",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18422,7 +19241,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "aa5e65d6468daaa04d9a",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18482,7 +19301,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "4c54a2c7e8508ba133b5",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18511,7 +19330,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "8c92ee27ddf085f6cd82",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18542,7 +19361,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "0e57901bc8fe5af77c42",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18572,7 +19391,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "5fe26e5e9285c84f8959",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18633,7 +19452,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "65a4b832b6a1c93842e2",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18663,7 +19482,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "98c33e08f7754277c069",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18693,7 +19512,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "9e63f7f03d483c7413b2",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18724,7 +19543,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "786db45c3f33c3858994",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18778,7 +19597,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "6825fd9bf9c77a4c5330",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18839,7 +19658,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "c42b52eaaadd27d19c09",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18869,7 +19688,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "05f7bb79e195b8f41e9c",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -19204,7 +20023,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "4e8d7ac29fe69b03c9dc",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -19432,7 +20251,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "297804c941d40c1c012f",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -19911,7 +20730,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-15T07:37:27.872224+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "974ad9b2839a5e5f6e74",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -20277,7 +21096,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-15T07:37:27.872224+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "062ab09e0119b326dbd6",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -21083,7 +21902,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-15T07:37:27.872224+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "cf43bdf1328935a67eb6",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -22509,7 +23328,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-12T01:28:36.391242+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "0ccddec4cba8231cf3ea",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -32988,7 +33807,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-04T08:17:32.714166+00:00",
-      "lastSeenAt": "2026-12-28T12:58:45.685458+00:00",
+      "lastSeenAt": "2026-12-28T23:20:13.836194+00:00",
       "id": "22baa50f955c7a086247",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -34934,746 +35753,6 @@
       "contentType": "news",
       "countries": [],
       "locations": []
-    },
-    {
-      "title": "Canada says AI-driven attack breached its export permit system",
-      "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-      "canonicalUrl": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-      "source": "BleepingComputer",
-      "category": "IA",
-      "published": "2026-12-01T18:07:57+00:00",
-      "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "ai"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "lastSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "id": "65ee5a5b0935ecf9931f",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "CA",
-          "label": "Canadá",
-          "relation": "mentioned",
-          "matchedAlias": "Canada",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "Conflictos",
-      "published": "2026-12-01T17:47:29+00:00",
-      "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "war"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "lastSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "id": "d3922a33a4f666f3f524",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "LB",
-          "label": "Líbano",
-          "relation": "mentioned",
-          "matchedAlias": "Lebanon",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "countryCode": "IL",
-          "label": "Israel",
-          "relation": "mentioned",
-          "matchedAlias": "Israel",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened",
-      "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-      "canonicalUrl": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-      "source": "The Guardian World",
-      "category": "Conflictos",
-      "published": "2026-12-01T17:43:22+00:00",
-      "summary": "Russia has launched a wave of deadly missile attacks on Ukrainian cities UK ambassador’s Kyiv residence damaged amid Russian strikes Rutte claims that Russia is “not doing well” in its war against Ukraine, saying the Russian president, Vladimir Putin, is “sacrificing” about 50,000 soldiers a month who are killed or seriously injured in the conflict. He said Ukraine is “holding the frontline” and even pushing back in some areas. The Nato secretary general, Mark Rutte , has begun his address to journalists ahead of a meeting with foreign ministers. He said Nato is constantly responding to the escalating Russian threat, which includes drone inci",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "summary_context",
-        "signals": [
-          "missile",
-          "nato",
-          "war"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-01T12:00:15.644921+00:00",
-      "lastSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "id": "08fc895b6b70fbb6e8a1",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "UA",
-          "label": "Ucrania",
-          "relation": "mentioned",
-          "matchedAlias": "Ukraine",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates"
-        },
-        {
-          "countryCode": "RU",
-          "label": "Rusia",
-          "relation": "mentioned",
-          "matchedAlias": "Russia",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates"
-        },
-        {
-          "countryCode": "GB",
-          "label": "Reino Unido",
-          "relation": "mentioned",
-          "matchedAlias": "UK",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "\"Mi familia fue asesinada en Ucrania. Mi madre culpa a las tropas de Zelensky. La verdad es más complicada\"",
-      "url": "https://www.bbc.com/mundo/articles/cmglrz554z0ko?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.com/mundo/articles/cmglrz554z0ko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Mundo",
-      "category": "Conflictos",
-      "published": "2026-12-01T16:35:23+00:00",
-      "summary": "La periodista de la BBC, Anastasiya Gribanova, investiga quién mató a su padre y a sus abuelos en un pueblo ucraniano ocupado por tropas rusas.",
-      "language": "es",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "tropas"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "lastSeenAt": "2026-12-04T08:17:32.714166+00:00",
-      "id": "2bb3bcf318d6d85d1980",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "UA",
-          "label": "Ucrania",
-          "relation": "mentioned",
-          "matchedAlias": "Ucrania",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.bbc.com/mundo/articles/cmglrz554z0ko?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "canonicalUrl": "https://openai.com/index/openai-aws-reinvent-2026",
-      "source": "OpenAI News",
-      "category": "IA",
-      "published": "2026-12-01T16:30:00+00:00",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "openai"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "lastSeenAt": "2026-12-15T07:37:27.872224+00:00",
-      "id": "0578a492dd719d534746",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "publisher_post",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Character AI está en quiebra y se le ha ocurrido la genial idea de subastar las conversaciones privadas de más de 21 millones de usuarios",
-      "url": "https://www.xataka.com/empresas-y-economia/character-ai-esta-quiebra-se-le-ha-ocurrido-genial-idea-subastar-conversaciones-privadas-21-millones-usuarios",
-      "canonicalUrl": "https://www.xataka.com/empresas-y-economia/character-ai-esta-quiebra-se-le-ha-ocurrido-genial-idea-subastar-conversaciones-privadas-21-millones-usuarios",
-      "source": "Xataka IA",
-      "category": "IA",
-      "published": "2026-12-01T16:28:16+00:00",
-      "summary": "Character.ai, una plataforma que ofrece conversaciones con chatbots personalizados con IA, inició en octubre el proceso para entrar en bancarrota. Sin embargo, la compañía también está sacando su plataforma a subasta, lo que implica que las conversaciones privadas de más de 21 millones de usuarios forman parte de ese paquete. Una coalición de 42 fiscales generales en Estados Unidos está intentando ponerle freno a esto. Por qué importa. Muchas de esos chats no son charlas casuales, pues según el escrito judicial de la coalición, los datos incluyen conversaciones en las que los usuarios revelaban todo tipo de información confidencial crítica qu",
-      "language": "es",
-      "languageMethod": "source_configuration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "ai"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "lastSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "id": "245c3782e56f0368e111",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "US",
-          "label": "Estados Unidos",
-          "relation": "mentioned",
-          "matchedAlias": "Estados Unidos",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.xataka.com/empresas-y-economia/character-ai-esta-quiebra-se-le-ha-ocurrido-genial-idea-subastar-conversaciones-privadas-21-millones-usuarios"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
-      "url": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-      "canonicalUrl": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-      "source": "BleepingComputer",
-      "category": "IA",
-      "published": "2026-12-01T16:10:33+00:00",
-      "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "ai"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "lastSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "id": "0c8e0099839e2dbd65f0",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Nvidia ya tiene listo su servidor de IA para el espacio: viajará en un satélite de SpaceX el año que viene",
-      "url": "https://www.xataka.com/empresas-y-economia/nvidia-tiene-listo-su-servidor-ia-para-espacio-viajara-satelite-spacex-ano-que-viene",
-      "canonicalUrl": "https://www.xataka.com/empresas-y-economia/nvidia-tiene-listo-su-servidor-ia-para-espacio-viajara-satelite-spacex-ano-que-viene",
-      "source": "Xataka IA",
-      "category": "IA",
-      "published": "2026-12-01T16:07:00+00:00",
-      "summary": "Nvidia ha diseñado una versión de su servidor de IA de próxima generación concebida para operar en órbita, y afirma que la primera unidad se lanzará el año que viene a bordo de un satélite de SpaceX. El sistema, llamado Kyber Galaxy, se ha anunciado este martes en la GTC de Washington D.C. Te contamos todos los detalles. Centros de datos en el espacio . El anuncio es la señal más clara hasta la fecha de que la idea de poner centros de datos de IA en el espacio está pasando del concepto al hardware. También vincula más estrechamente a Nvidia con SpaceX, que planea utilizar la tecnología en una constelación de satélites de centros de datos orbi",
-      "language": "es",
-      "languageMethod": "source_configuration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "ia"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "lastSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "id": "186161f206ec1c026735",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
-      "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "Conflictos",
-      "published": "2026-12-01T15:36:57+00:00",
-      "summary": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "summary_context",
-        "signals": [
-          "elections",
-          "immigration"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "lastSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "id": "6a8ec85d5dc28b55c6dd",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "ES",
-          "label": "España",
-          "relation": "mentioned",
-          "matchedAlias": "Spain",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "Building the next cognitive network",
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "canonicalUrl": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "source": "MIT Technology Review",
-      "category": "IA",
-      "published": "2026-12-01T15:00:00+00:00",
-      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.…",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "summary_context",
-        "signals": [
-          "ai"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "lastSeenAt": "2026-12-07T02:29:59.315459+00:00",
-      "id": "2e90d8a4a2f792a83503",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "The Download: AI’s impacts on cryptography and medicine",
-      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
-      "canonicalUrl": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
-      "source": "MIT Technology Review",
-      "category": "IA",
-      "published": "2026-12-01T13:10:00+00:00",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum…",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "ai"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "lastSeenAt": "2026-12-04T08:17:32.714166+00:00",
-      "id": "6b0d891a82aca919188e",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-      "canonicalUrl": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-      "source": "BleepingComputer",
-      "category": "Ciberseguridad",
-      "published": "2026-12-01T13:08:08+00:00",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Ciberseguridad",
-        "reason": "summary_context",
-        "signals": [
-          "cybersecurity"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "lastSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "id": "fed00cf74f222417d6e2",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Securing the enterprise with AI detection and response",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "canonicalUrl": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "source": "MIT Technology Review",
-      "category": "IA",
-      "published": "2026-12-01T13:00:00+00:00",
-      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "ai"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "lastSeenAt": "2026-12-04T08:17:32.714166+00:00",
-      "id": "7796d838d19118741e8b",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Los ladrones ya no roban a cualquiera: primero le preguntan a una IA si sales rentable",
-      "url": "https://www.xataka.com/robotica-e-ia/nuevo-malware-no-solo-roba-tus-contrasenas-tambien-le-pregunta-a-ia-cuanto-vales-para-atacarte-mejor",
-      "canonicalUrl": "https://www.xataka.com/robotica-e-ia/nuevo-malware-no-solo-roba-tus-contrasenas-tambien-le-pregunta-a-ia-cuanto-vales-para-atacarte-mejor",
-      "source": "Xataka IA",
-      "category": "IA",
-      "published": "2026-12-01T13:00:00+00:00",
-      "summary": "Estamos en una época en la que una tecnología ha irrumpido en la sociedad como un elefante en una cacharrería. La inteligencia artificial facilita multitud de tareas y abre la puerta a herramientas que no habríamos imaginado hace cinco años. La otra cara es que vivimos una oleada de ciberataques que amenaza con vulnerar casi cualquier servicio que utilicemos. Y como la IA hace más sencillo obtener un perfil de cualquier persona, se está convirtiendo en la palanca ideal para los ataques a medida. Sacar una foto es más fácil que nunca . Tanto en sentido figurado como literal, porque por Internet compartimos nuestra vida privada casi sin filtro.",
-      "language": "es",
-      "languageMethod": "source_configuration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "ia"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "lastSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "id": "4664bb1b63d290f5eb17",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "¿Qué consecuencias puede tener en el resto de Europa el resultado de las elecciones en España?",
-      "url": "https://www.bbc.com/mundo/articles/cm1dvz7qk7k4o?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.com/mundo/articles/cm1dvz7qk7k4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Mundo",
-      "category": "Conflictos",
-      "published": "2026-12-01T12:52:35+00:00",
-      "summary": "El resultado de estos comicios confirma el giro ideológico que atraviesa el Viejo Continente.",
-      "language": "es",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "elecciones"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "lastSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "id": "fd2ddd7d650fe04691a0",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "ES",
-          "label": "España",
-          "relation": "mentioned",
-          "matchedAlias": "España",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.bbc.com/mundo/articles/cm1dvz7qk7k4o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "Anthropic y OpenAI ya tratan algunas matemáticas como material sensible. El cifrado de Internet depende de ellas",
-      "url": "https://www.xataka.com/robotica-e-ia/anthropic-openai-tratan-algunas-matematicas-como-material-sensible-cifrado-internet-depende-ellas",
-      "canonicalUrl": "https://www.xataka.com/robotica-e-ia/anthropic-openai-tratan-algunas-matematicas-como-material-sensible-cifrado-internet-depende-ellas",
-      "source": "Xataka IA",
-      "category": "IA",
-      "published": "2026-12-01T12:30:25+00:00",
-      "summary": "Anthropic acaba de publicar cuatro trabajos sobre criptografía de retículos hechos con (que no \"por\") un modelo interno de Claude. El principal resultado es un algoritmo cuántico que ataca la base matemática de ML-KEM y ML-DSA, los estándares poscuánticos del NIST , más rápido de lo que creíamos posible hasta ahora. No ha roto nada, de momento. Sí, pero . El CIRG, un grupo de 21 criptógrafos , estima que su coste contra los parámetros actuales es \"galáctico\". No mejora ningún ataque clásico. Tampoco mejora los ataques contra retículos desestructurados. El grupo recomienda seguir migrando, porque un frenazo alargaría la vida de sistemas mucho ",
-      "language": "es",
-      "languageMethod": "source_configuration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "openai"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "lastSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "id": "978e909dd3391d62df44",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Nextgen Healthcare Mirth Connect (Update A)",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
-      "canonicalUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
-      "source": "CISA Alerts",
-      "category": "Ciberseguridad",
-      "published": "2026-12-01T12:00:00+00:00",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect (Update A) are affected: BridgeLink <26.3.1 (CVE-2026-128050, CVE-2026-128061, CVE-2026-128062) CVSS Vendor Equipment v3 9.8 Innovar Healthcare BridgeLink 3 Vulnerabilities Use of Default Credentials, Insufficiently Protected Credentials, Weak Password Requirements Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Ciberseguridad",
-        "reason": "summary_context",
-        "signals": [
-          "cve-2026",
-          "vulnerabilities"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "lastSeenAt": "2026-12-15T07:37:27.872224+00:00",
-      "id": "461d139653d3040a0edb",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "official_advisory",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "OFFIS DCMTK (DICOM Toolkit) (Update A)",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
-      "canonicalUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
-      "source": "CISA Alerts",
-      "category": "Ciberseguridad",
-      "published": "2026-12-01T12:00:00+00:00",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) (Update A) are affected: Toolkit >=3.5.4|<=3.7.0 (CVE-2026-125130, CVE-2026-126500) CVSS Vendor Equipment v3 9.1 OFFIS DCMTK Toolkit 2 Vulnerabilities Missing Authorization, Partial String Comparison Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas Deployed: Worldwide Company Headquarters Location: Germany Vulnerabilities Expand All + CVE-2026-125130 An unauthenticat",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Ciberseguridad",
-        "reason": "summary_context",
-        "signals": [
-          "cve-2026",
-          "vulnerabilities"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "lastSeenAt": "2026-12-15T07:37:27.872224+00:00",
-      "id": "e0b15f17e88bdd76e458",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "official_advisory",
-      "countries": [
-        {
-          "countryCode": "DE",
-          "label": "Alemania",
-          "relation": "mentioned",
-          "matchedAlias": "Germany",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "WAGO OS Linux",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
-      "canonicalUrl": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
-      "source": "CISA Alerts",
-      "category": "Ciberseguridad",
-      "published": "2026-12-01T12:00:00+00:00",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. The following versions of WAGO OS Linux are affected: custom wago_os_linux <4.10.0 (70) installed on CC100 0751-9x01 (CVE-2026-80466, CVE-2026-88850) custom wago_os_linux <4.10.0 (70) installed on Edge Controller 0752-8303-8000-0002 (CVE-2026-80466, CVE-2026-88850) custom wago_os_linux <4.10.0 (70) installed on PFC100 G2 0750-811x-xxxx-xxxx (CVE-2026-80466, CVE-2026-88850) custom wago_os_linux <",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Ciberseguridad",
-        "reason": "summary_context",
-        "signals": [
-          "cve-2026",
-          "vulnerabilities"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "lastSeenAt": "2026-12-15T07:37:27.872224+00:00",
-      "id": "4ddf5e4bc844d1429980",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "official_advisory",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "canonicalUrl": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "source": "MIT Technology Review",
-      "category": "IA",
-      "published": "2026-12-01T12:00:00+00:00",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "ai"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "lastSeenAt": "2026-12-04T08:17:32.714166+00:00",
-      "id": "869fa5709944f22bd646",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "CISA warns of hackers using AI tools to target federal agencies",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
-      "canonicalUrl": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
-      "source": "BleepingComputer",
-      "category": "IA",
-      "published": "2026-12-01T10:47:28+00:00",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "ai"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-01T12:00:15.644921+00:00",
-      "lastSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "id": "33ee4ab8eb0b1185a9b5",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Valve cancela el festival de demos de Steam de febrero: la plataforma se ahoga ante el volumen de juegos hechos con IA",
-      "url": "https://www.xataka.com/videojuegos/valve-cancela-festival-demos-steam-febrero-plataforma-se-ahoga-volumen-juegos-hechos-ia",
-      "canonicalUrl": "https://www.xataka.com/videojuegos/valve-cancela-festival-demos-steam-febrero-plataforma-se-ahoga-volumen-juegos-hechos-ia",
-      "source": "Xataka IA",
-      "category": "IA",
-      "published": "2026-12-01T10:31:26+00:00",
-      "summary": "Valve ha cancelado la edición de febrero del Steam Next Fest, su festival de demos en el que muchos estudios independientes aprovechan para ofrecer a los jugadores un pequeño vistazo a sus próximos proyectos. La compañía anunció la decisión este lunes, afirmando que sus sistemas no pueden hacer frente al volumen actual de juegos y demos. Y es que precisamente este volumen de juegos se ha incrementado en gran medida ahora que cada vez son más los que prueban suerte publicando juegos generados casi en su totalidad mediante IA. Por qué importa. Next Fest es una de las principales formas en las que los pequeños desarrolladores se dan a conocer en",
-      "language": "es",
-      "languageMethod": "source_configuration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "ia"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-01T12:00:15.644921+00:00",
-      "lastSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "id": "eb73a4a098f171353d3b",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
     }
   ],
   "sources": [
@@ -35687,8 +35766,8 @@
       "receivedCount": 23,
       "excludedCount": 18,
       "error": null,
-      "lastAttemptAt": "2026-12-28T12:58:45.685458+00:00",
-      "lastSuccessAt": "2026-12-28T12:58:45.685458+00:00"
+      "lastAttemptAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSuccessAt": "2026-12-28T23:20:13.836194+00:00"
     },
     {
       "name": "Al Jazeera",
@@ -35696,12 +35775,12 @@
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "language": "en",
       "status": "ok",
-      "count": 3,
+      "count": 8,
       "receivedCount": 25,
-      "excludedCount": 22,
+      "excludedCount": 17,
       "error": null,
-      "lastAttemptAt": "2026-12-28T12:58:45.685458+00:00",
-      "lastSuccessAt": "2026-12-28T12:58:45.685458+00:00"
+      "lastAttemptAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSuccessAt": "2026-12-28T23:20:13.836194+00:00"
     },
     {
       "name": "The Guardian World",
@@ -35709,12 +35788,12 @@
       "url": "https://www.theguardian.com/world/rss",
       "language": "en",
       "status": "ok",
-      "count": 11,
+      "count": 9,
       "receivedCount": 35,
-      "excludedCount": 24,
+      "excludedCount": 26,
       "error": null,
-      "lastAttemptAt": "2026-12-28T12:58:45.685458+00:00",
-      "lastSuccessAt": "2026-12-28T12:58:45.685458+00:00"
+      "lastAttemptAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSuccessAt": "2026-12-28T23:20:13.836194+00:00"
     },
     {
       "name": "CISA Alerts",
@@ -35726,8 +35805,8 @@
       "receivedCount": 30,
       "excludedCount": 1,
       "error": null,
-      "lastAttemptAt": "2026-12-28T12:58:45.685458+00:00",
-      "lastSuccessAt": "2026-12-28T12:58:45.685458+00:00"
+      "lastAttemptAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSuccessAt": "2026-12-28T23:20:13.836194+00:00"
     },
     {
       "name": "BleepingComputer",
@@ -35735,12 +35814,12 @@
       "url": "https://www.bleepingcomputer.com/feed/",
       "language": "en",
       "status": "ok",
-      "count": 3,
+      "count": 4,
       "receivedCount": 15,
-      "excludedCount": 12,
+      "excludedCount": 11,
       "error": null,
-      "lastAttemptAt": "2026-12-28T12:58:45.685458+00:00",
-      "lastSuccessAt": "2026-12-28T12:58:45.685458+00:00"
+      "lastAttemptAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSuccessAt": "2026-12-28T23:20:13.836194+00:00"
     },
     {
       "name": "Cloudflare Blog",
@@ -35752,8 +35831,8 @@
       "receivedCount": 20,
       "excludedCount": 17,
       "error": null,
-      "lastAttemptAt": "2026-12-28T12:58:45.685458+00:00",
-      "lastSuccessAt": "2026-12-28T12:58:45.685458+00:00"
+      "lastAttemptAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSuccessAt": "2026-12-28T23:20:13.836194+00:00"
     },
     {
       "name": "Internet Society",
@@ -35765,8 +35844,8 @@
       "receivedCount": 20,
       "excludedCount": 18,
       "error": null,
-      "lastAttemptAt": "2026-12-28T12:58:45.685458+00:00",
-      "lastSuccessAt": "2026-12-28T12:58:45.685458+00:00"
+      "lastAttemptAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSuccessAt": "2026-12-28T23:20:13.836194+00:00"
     },
     {
       "name": "Google Research",
@@ -35778,8 +35857,8 @@
       "receivedCount": 35,
       "excludedCount": 23,
       "error": null,
-      "lastAttemptAt": "2026-12-28T12:58:45.685458+00:00",
-      "lastSuccessAt": "2026-12-28T12:58:45.685458+00:00"
+      "lastAttemptAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSuccessAt": "2026-12-28T23:20:13.836194+00:00"
     },
     {
       "name": "OpenAI News",
@@ -35791,8 +35870,8 @@
       "receivedCount": 35,
       "excludedCount": 16,
       "error": null,
-      "lastAttemptAt": "2026-12-28T12:58:45.685458+00:00",
-      "lastSuccessAt": "2026-12-28T12:58:45.685458+00:00"
+      "lastAttemptAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSuccessAt": "2026-12-28T23:20:13.836194+00:00"
     },
     {
       "name": "MIT Technology Review",
@@ -35804,8 +35883,8 @@
       "receivedCount": 10,
       "excludedCount": 7,
       "error": null,
-      "lastAttemptAt": "2026-12-28T12:58:45.685458+00:00",
-      "lastSuccessAt": "2026-12-28T12:58:45.685458+00:00"
+      "lastAttemptAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSuccessAt": "2026-12-28T23:20:13.836194+00:00"
     },
     {
       "name": "BBC Mundo",
@@ -35813,12 +35892,12 @@
       "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
       "language": "es",
       "status": "ok",
-      "count": 6,
+      "count": 9,
       "receivedCount": 34,
-      "excludedCount": 28,
+      "excludedCount": 25,
       "error": null,
-      "lastAttemptAt": "2026-12-28T12:58:45.685458+00:00",
-      "lastSuccessAt": "2026-12-28T12:58:45.685458+00:00"
+      "lastAttemptAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSuccessAt": "2026-12-28T23:20:13.836194+00:00"
     },
     {
       "name": "DW Español",
@@ -35827,11 +35906,11 @@
       "language": "es",
       "status": "ok",
       "count": 2,
-      "receivedCount": 11,
-      "excludedCount": 9,
+      "receivedCount": 15,
+      "excludedCount": 13,
       "error": null,
-      "lastAttemptAt": "2026-12-28T12:58:45.685458+00:00",
-      "lastSuccessAt": "2026-12-28T12:58:45.685458+00:00"
+      "lastAttemptAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSuccessAt": "2026-12-28T23:20:13.836194+00:00"
     },
     {
       "name": "INCIBE-CERT",
@@ -35843,8 +35922,8 @@
       "receivedCount": 10,
       "excludedCount": 6,
       "error": null,
-      "lastAttemptAt": "2026-12-28T12:58:45.685458+00:00",
-      "lastSuccessAt": "2026-12-28T12:58:45.685458+00:00"
+      "lastAttemptAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSuccessAt": "2026-12-28T23:20:13.836194+00:00"
     },
     {
       "name": "Xataka IA",
@@ -35856,8 +35935,8 @@
       "receivedCount": 10,
       "excludedCount": 3,
       "error": null,
-      "lastAttemptAt": "2026-12-28T12:58:45.685458+00:00",
-      "lastSuccessAt": "2026-12-28T12:58:45.685458+00:00"
+      "lastAttemptAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSuccessAt": "2026-12-28T23:20:13.836194+00:00"
     },
     {
       "name": "Xataka Internet",
@@ -35869,8 +35948,8 @@
       "receivedCount": 10,
       "excludedCount": 5,
       "error": null,
-      "lastAttemptAt": "2026-12-28T12:58:45.685458+00:00",
-      "lastSuccessAt": "2026-12-28T12:58:45.685458+00:00"
+      "lastAttemptAt": "2026-12-28T23:20:13.836194+00:00",
+      "lastSuccessAt": "2026-12-28T23:20:13.836194+00:00"
     }
   ],
   "relatedGroups": [
@@ -35901,13 +35980,13 @@
   ],
   "retentionDays": 30,
   "collection": {
-    "startedAt": "2026-12-28T12:58:45.685458+00:00",
-    "completedAt": "2026-12-28T12:58:58.483560+00:00",
+    "startedAt": "2026-12-28T23:20:13.836194+00:00",
+    "completedAt": "2026-12-28T23:20:25.137292+00:00",
     "outcome": "ok",
     "successfulSources": 15,
     "totalSources": 15,
     "trigger": "schedule",
-    "runId": "52299872601",
+    "runId": "52407229549",
     "requestId": null
   },
   "scopeFilter": {

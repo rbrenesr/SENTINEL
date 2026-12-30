@@ -1,8 +1,550 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30T08:50:35.105620+00:00",
-  "lastAttemptAt": "2026-12-30T08:50:35.105620+00:00",
+  "updatedAt": "2026-12-30T16:42:24.046714+00:00",
+  "lastAttemptAt": "2026-12-30T16:42:24.046714+00:00",
   "items": [
+    {
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "canonicalUrl": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "source": "BleepingComputer",
+      "category": "Ciberseguridad",
+      "published": "2026-12-30T16:31:42+00:00",
+      "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Ciberseguridad",
+        "reason": "title_topic",
+        "signals": [
+          "phishing"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "id": "629a24309f39db1d19bb",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [],
+      "locations": []
+    },
+    {
+      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "Conflictos",
+      "published": "2026-12-30T16:25:19+00:00",
+      "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "ceasefire"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "id": "e9bc3d9cf9163b30d4b2",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "UA",
+          "label": "Ucrania",
+          "relation": "mentioned",
+          "matchedAlias": "Ukraine",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "countryCode": "RU",
+          "label": "Rusia",
+          "relation": "mentioned",
+          "matchedAlias": "Russia",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
+      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+      "canonicalUrl": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+      "source": "The Guardian World",
+      "category": "Conflictos",
+      "published": "2026-12-30T16:02:46+00:00",
+      "summary": "Attacks came as US president said fresh call with Russian counterpart had left him with ‘strong feeling’ that Moscow wanted to end war Russia has launched a massive missile and drone attack on Ukraine, on the eve of the second of three short ceasefires marking the Christmas and new year holidays, which was due to start later on Wednesday. The latest deadly Russian strikes were continuing even as the US president, Donald Trump, announced he had spoken to Vladimir Putin earlier on Wednesday and had come away with a “the strong feeling” that Russia’s president would like “peace”. Continue reading...",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "missile"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "id": "2585d960b38c867e4a3f",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "UA",
+          "label": "Ucrania",
+          "relation": "mentioned",
+          "matchedAlias": "Ukraine",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+        },
+        {
+          "countryCode": "RU",
+          "label": "Rusia",
+          "relation": "mentioned",
+          "matchedAlias": "Russia",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Trump habló con Putin y parece querer terminar la guerra en Ucrania",
+      "url": "https://www.dw.com/es/trump-habló-con-putin-y-parece-querer-terminar-la-guerra-en-ucrania/a-80322514?maca=spa-rss-sp-all-1122-rdf",
+      "canonicalUrl": "https://www.dw.com/es/trump-habló-con-putin-y-parece-querer-terminar-la-guerra-en-ucrania/a-80322514?maca=spa-rss-sp-all-1122-rdf",
+      "source": "DW Español",
+      "category": "Conflictos",
+      "published": "2026-12-30T15:39:00+00:00",
+      "summary": "El presidente estadounidense habló con su par ruso tras la primera fase del actual canje de prisioneros entre Rusia y Ucrania. Mientras tanto, Kiev anuncia un intercambio adicional de otros 500 prisioneros por bando.",
+      "language": "es",
+      "languageMethod": "entry_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "guerra"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "id": "05c250907ee93cd07e64",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "UA",
+          "label": "Ucrania",
+          "relation": "mentioned",
+          "matchedAlias": "Ucrania",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.dw.com/es/trump-habló-con-putin-y-parece-querer-terminar-la-guerra-en-ucrania/a-80322514?maca=spa-rss-sp-all-1122-rdf"
+        },
+        {
+          "countryCode": "RU",
+          "label": "Rusia",
+          "relation": "mentioned",
+          "matchedAlias": "Rusia",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.dw.com/es/trump-habló-con-putin-y-parece-querer-terminar-la-guerra-en-ucrania/a-80322514?maca=spa-rss-sp-all-1122-rdf"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "DSA praise of Cuba’s ‘alternative to US capitalism’ draws criticism from some Democrats",
+      "url": "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism",
+      "canonicalUrl": "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism",
+      "source": "The Guardian World",
+      "category": "Conflictos",
+      "published": "2026-12-30T15:37:27+00:00",
+      "summary": "Democratic socialist group extolled the Cuban government while condemning the US’s illegal military strike A statement by the Democratic Socialists of America (DSA) extolling the virtues of Cuba’s communist government as an alternative to “US capitalism and imperialism” is drawing criticism from centrist Democrats, days before six DSA members elected in November’s midterm elections are sworn in to Congress. The organization said that while the US strike on Cuba was illegal under international and US law, the Cuban government was an “example of an alternative to US capitalism, imperialism and neocolonialism”. Continue reading...",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "summary_context",
+        "signals": [
+          "elections",
+          "midterm",
+          "military"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "id": "aff016e001b6f316ef60",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "CU",
+          "label": "Cuba",
+          "relation": "mentioned",
+          "matchedAlias": "Cuba",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "IA",
+      "published": "2026-12-30T15:32:19+00:00",
+      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "IA",
+        "reason": "title_topic",
+        "signals": [
+          "ai"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "id": "22fd0c9c006e0e74e018",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [],
+      "locations": []
+    },
+    {
+      "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
+      "canonicalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire",
+      "source": "Al Jazeera",
+      "category": "Conflictos",
+      "published": "2026-12-30T15:31:35+00:00",
+      "summary": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "ceasefire"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "id": "7c670f77f96dc239fb3f",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "RU",
+          "label": "Rusia",
+          "relation": "mentioned",
+          "matchedAlias": "Russia",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "canonicalUrl": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "source": "BleepingComputer",
+      "category": "Ciberseguridad",
+      "published": "2026-12-30T15:26:18+00:00",
+      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Ciberseguridad",
+        "reason": "summary_context",
+        "signals": [
+          "malware"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "id": "57c79ee1ef3be58aa47d",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [],
+      "locations": []
+    },
+    {
+      "title": "España ya compite por una de las grandes gigafactorías de IA de Europa. A un día antes del cierre tiene sede confirmada: Tarragona",
+      "url": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona",
+      "canonicalUrl": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona",
+      "source": "Xataka IA",
+      "category": "IA",
+      "published": "2026-12-30T15:13:48+00:00",
+      "summary": "España ya compite de manera oficial por una de las grandes gigafactorías de inteligencia artificial de la Unión Europea. El consorcio que impulsa el proyecto entregó su propuesta el martes 29 de diciembre, justo a un día del cierre, y la dio a conocer el miércoles. La sede elegida es Móra la Nova, Tarragona, la cual llevamos siguiendo desde mediados de 2025 . Qué ha cambiado. En junio, el plan repartía las instalaciones entre Móra la Nova y San Fernando de Henares (Madrid). Ahora la única sede confirmada es la tarraconense. La ampliación a la Comunidad de Madrid queda abierta, pero cualquier ubicación adicional “quedará sujeta a la decisión y",
+      "language": "es",
+      "languageMethod": "source_configuration",
+      "relevance": {
+        "included": true,
+        "category": "IA",
+        "reason": "title_topic",
+        "signals": [
+          "ia"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "id": "17cf3626c2c899c9ce98",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "ES",
+          "label": "España",
+          "relation": "mentioned",
+          "matchedAlias": "España",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
+      "url": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
+      "canonicalUrl": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts",
+      "source": "Al Jazeera",
+      "category": "Conflictos",
+      "published": "2026-12-30T14:26:40+00:00",
+      "summary": "After nearly two years of tariffs, none of the stated goals of more manufacturing, jobs and tax revenue have come true.",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "tariffs"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "id": "1333fd1a0e012ee18c34",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [],
+      "locations": []
+    },
+    {
+      "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
+      "canonicalUrl": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
+      "source": "The Guardian World",
+      "category": "IA",
+      "published": "2026-12-30T14:00:25+00:00",
+      "summary": "Attorney general Michelle Rowland tries to convince creative industry that Labor’s plans will be ‘AI the Australian way’ Get our breaking news email , free app or daily news podcast Australia’s arts sector has sounded the alarm in response to flagged changes to copyright ahead of a suite of artificial intelligence reforms in the new year. Addressing a group of creatives in mid-December, the attorney general, Michelle Rowland, held an invite-only virtual briefing outlining the government’s approach to ensuring “AI the Australian way”. Continue reading...",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "IA",
+        "reason": "title_topic",
+        "signals": [
+          "ai"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "id": "8cba79047037a0f2a39e",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "AU",
+          "label": "Australia",
+          "relation": "mentioned",
+          "matchedAlias": "Australia",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Rusia golpea Ucrania con cientos de drones y provoca apagones masivos",
+      "url": "https://www.dw.com/es/rusia-golpea-ucrania-con-cientos-de-drones-y-provoca-apagones-masivos/a-80321120?maca=spa-rss-sp-all-1122-rdf",
+      "canonicalUrl": "https://www.dw.com/es/rusia-golpea-ucrania-con-cientos-de-drones-y-provoca-apagones-masivos/a-80321120?maca=spa-rss-sp-all-1122-rdf",
+      "source": "DW Español",
+      "category": "Conflictos",
+      "published": "2026-12-30T13:35:00+00:00",
+      "summary": "Moscú lanzó más de 50 misiles y unos 350 drones contra Ucrania. Los bombardeos dejaron al menos un muerto y provocaron cortes de luz generalizados, mientras ambos países preparan una nueva tregua.",
+      "language": "es",
+      "languageMethod": "entry_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "summary_context",
+        "signals": [
+          "bombardeos",
+          "misiles"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "id": "b509234dcc2894cd4ca3",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "UA",
+          "label": "Ucrania",
+          "relation": "mentioned",
+          "matchedAlias": "Ucrania",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.dw.com/es/rusia-golpea-ucrania-con-cientos-de-drones-y-provoca-apagones-masivos/a-80321120?maca=spa-rss-sp-all-1122-rdf"
+        },
+        {
+          "countryCode": "RU",
+          "label": "Rusia",
+          "relation": "mentioned",
+          "matchedAlias": "Rusia",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.dw.com/es/rusia-golpea-ucrania-con-cientos-de-drones-y-provoca-apagones-masivos/a-80321120?maca=spa-rss-sp-all-1122-rdf"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Google confirma el robo de dos modelos de inteligencia artificial",
+      "url": "https://www.dw.com/es/google-confirma-el-robo-de-dos-modelos-de-inteligencia-artificial/a-80319880?maca=spa-rss-sp-all-1122-rdf",
+      "canonicalUrl": "https://www.dw.com/es/google-confirma-el-robo-de-dos-modelos-de-inteligencia-artificial/a-80319880?maca=spa-rss-sp-all-1122-rdf",
+      "source": "DW Español",
+      "category": "IA",
+      "published": "2026-12-30T11:16:00+00:00",
+      "summary": "El gigante tecnológico confirma que un pirata informático accedió a dos de sus modelos de inteligencia artificial. Los expertos advierten de posibles riesgos para la seguridad.",
+      "language": "es",
+      "languageMethod": "entry_declaration",
+      "relevance": {
+        "included": true,
+        "category": "IA",
+        "reason": "title_topic",
+        "signals": [
+          "inteligencia artificial"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "id": "f58aed1248771ab9eb25",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [],
+      "locations": []
+    },
+    {
+      "title": "Alexandr Wang, jefe de IA de Meta: \"La IA va a ser, sin duda, mejor que los humanos creando empresas\"",
+      "url": "https://www.xataka.com/robotica-e-ia/alexandr-wang-jefe-ia-meta-ia-va-a-ser-duda-mejor-que-humanos-creando-empresas",
+      "canonicalUrl": "https://www.xataka.com/robotica-e-ia/alexandr-wang-jefe-ia-meta-ia-va-a-ser-duda-mejor-que-humanos-creando-empresas",
+      "source": "Xataka IA",
+      "category": "IA",
+      "published": "2026-12-30T11:07:25+00:00",
+      "summary": "Alexandr Wang, director de IA de Meta, dijo el pasado verano ante un grupo de fundadores de startups que la inteligencia artificial acabará siendo mejor que las personas creando empresas, en un tono pasado de rosca: “Somos unos auténticos idiotas. Los humanos somos tan estúpidos. La IA va a ser, sin duda, mejor que los humanos a la hora de crear empresas”, dijo Wang según The New York Times , que afirma haber obtenido y verificado una grabación de la charla, de unos 45 minutos. Wang sostiene que sus palabras se han sacado de contexto. De cara al público . El mensaje choca con el discurso público de la compañía. Mark Zuckerberg lleva meses def",
+      "language": "es",
+      "languageMethod": "source_configuration",
+      "relevance": {
+        "included": true,
+        "category": "IA",
+        "reason": "title_topic",
+        "signals": [
+          "ia"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "id": "e53cf7c577e175279684",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [],
+      "locations": []
+    },
+    {
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "IA",
+      "published": "2026-12-30T10:47:35+00:00",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "IA",
+        "reason": "title_topic",
+        "signals": [
+          "ai"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2026-12-30T01:46:32.390181+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
+      "id": "ca8471ef906928b7e30b",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [],
+      "locations": []
+    },
     {
       "title": "Múltiples vulnerabilidades en productos de PaperCut",
       "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-papercut",
@@ -24,7 +566,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-30T08:50:35.105620+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "30abdd7226202b61b218",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -121,7 +663,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-30T08:50:35.105620+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "49186fd809468ac6e226",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -217,7 +759,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-30T08:50:35.105620+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "892db5d79067c4f79d37",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -240,35 +782,6 @@
           "evidenceUrl": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea"
         }
       ],
-      "locations": []
-    },
-    {
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "IA",
-      "published": "2026-12-30T03:43:45+00:00",
-      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "ai"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-30T01:46:32.390181+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
-      "id": "ca8471ef906928b7e30b",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
       "locations": []
     },
     {
@@ -360,7 +873,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-30T01:46:32.390181+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "9316ade71e615ea6d873",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -485,7 +998,7 @@
       "source": "The Guardian World",
       "category": "IA",
       "published": "2026-12-29T22:09:49+00:00",
-      "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and prose, including one worth $15,000 and another run by descendants of Jane Austen. Kailum Graves, an artist and writer based in Brisbane, had not published a single literary work before 2026, according to his extensive online CV. Continue reading...",
+      "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been accused of winning a swathe of local and international literary prizes with AI-generated poetry and prose, including one worth $15,000 and another run by relatives of Jane Austen. Kailum Graves, an artist and writer based in Brisbane, had not published a single literary work before 2026, according to his extensive online CV. Continue reading...",
       "language": "en",
       "languageMethod": "feed_declaration",
       "relevance": {
@@ -499,7 +1012,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-30T01:46:32.390181+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "bec81f185ab20152752c",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -595,7 +1108,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-29T20:53:51.903890+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "4366badecf792280f136",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -624,7 +1137,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-29T20:53:51.903890+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "eaf74871c5d0baa0cae3",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -776,7 +1289,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-29T20:53:51.903890+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "bf1d05f15d7d7363ba9e",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -814,7 +1327,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-29T20:53:51.903890+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "20719502430677a89b8d",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -843,7 +1356,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-29T20:53:51.903890+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "d88c2a8687c61fbb79a0",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -910,7 +1423,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-29T20:53:51.903890+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "61e898a4bad8cab8ca99",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -986,7 +1499,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-29T20:53:51.903890+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "b66581ba5619076182e1",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -1071,7 +1584,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-29T13:13:15.974324+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "9fe6c6812487e3ff5521",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -1139,7 +1652,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-29T20:53:51.903890+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "9a277e787e171c8d5651",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -1345,7 +1858,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-29T13:13:15.974324+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "97c8a3f9b57abad4513c",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -1374,7 +1887,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-29T13:13:15.974324+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "6a4a74152c63dd8b2860",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -1676,7 +2189,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-29T13:13:15.974324+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "a247bfb63603bdb32522",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -1800,7 +2313,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "dd7681f3ea6b36d3ad28",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -1930,7 +2443,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "fd00b2620fcf4563953f",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -2308,7 +2821,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "55b0d53f3c1d60fb146a",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -2346,7 +2859,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "db0cfd762610c39c4cc1",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -2491,7 +3004,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "e9ad21c4ce4366629c2a",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -2776,7 +3289,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "253932536ab08d3385e1",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -6782,7 +7295,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-24T15:23:41.338895+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "aacc14d8104b77ee54e6",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -7434,7 +7947,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-23T21:19:26.404666+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "4c94ebec3870de97cbe5",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -8162,7 +8675,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-23T21:19:26.404666+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "c231f62fa3408ae2ca4c",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -8321,7 +8834,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-23T16:08:56.160457+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "48c1113215702c8ff83f",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -8856,7 +9369,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-24T07:53:10.561945+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "4fab33da78714cc20d4d",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -9179,7 +9692,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-22T21:55:37.392324+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "485b3725f878d0a2ea3e",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -9333,7 +9846,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-22T21:55:37.392324+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "4d01301b1d80e278d57a",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -9779,7 +10292,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-22T21:55:37.392324+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "a05aa314a345085b0625",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -9808,7 +10321,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-22T21:55:37.392324+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "bcb138e2775990be6991",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -10097,7 +10610,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-23T08:43:33.223076+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "bbe8dea14490baaad45e",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -10672,7 +11185,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-22T17:01:44.668391+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "f0d10c2831494cc6f6ac",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -11221,7 +11734,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-21T20:12:44.520224+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "9935b53850acd7226995",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -11645,7 +12158,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-21T10:58:24.959912+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "d294495880cbc598096e",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -12070,7 +12583,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-22T02:16:37.114359+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "7bcfd617ed679f324479",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -13548,7 +14061,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-19T15:10:43.837543+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "2c1c0ba26037f36a4af0",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -13586,7 +14099,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-19T15:10:43.837543+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "ada2d2bd2c47f15f3399",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -14334,7 +14847,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-18T20:14:26.404167+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "8581291c60b6bb203221",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -14363,7 +14876,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-18T20:14:26.404167+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "60f468f820b84ff8a677",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -14564,7 +15077,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-18T23:47:16.641243+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "74d895ac5f3515e825d3",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -14593,7 +15106,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-18T20:14:26.404167+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "88f5bfc0a828ea1a25fb",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -14841,7 +15354,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-18T15:43:38.327922+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "7b8e3adde0e882754ead",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -15045,7 +15558,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-18T20:14:26.404167+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "88243b2551bd3a7bd598",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -15075,7 +15588,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-18T20:14:26.404167+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "59a3bc9939b05d6be576",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -15398,7 +15911,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-18T23:47:16.641243+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "30bc467cf00aa22895aa",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -15427,7 +15940,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-19T03:13:42.738711+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "5bd559d3620895a8d14f",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -15878,7 +16391,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "87588e29dd0215bb9508",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -15974,7 +16487,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "c82f978b96ca7d1e74e4",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -16383,7 +16896,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "684789a173366d8b826c",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -16422,7 +16935,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "e46525365e0547b75cf0",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -16452,7 +16965,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "0ff84fed05edda263db4",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -16483,7 +16996,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "43ec21d9b86599ffc170",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -16522,7 +17035,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "43d9ac88f64477e7bf86",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -16553,7 +17066,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "c308a03cc405f4b4df22",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -16593,7 +17106,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "0b800e6a66f8298d605d",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -16624,7 +17137,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "2996e85fd09019d5c691",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -16664,7 +17177,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "e41b7aeb875617fc233b",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -16703,7 +17216,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "5ec19ba68117c97ee301",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -16743,7 +17256,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "652047ddf3530335dd07",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -16781,7 +17294,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T23:35:58.481264+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "00298a31d02f46a7d75f",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -17773,7 +18286,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "a9e79e8ade0e86345d99",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18700,7 +19213,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T22:23:10.665027+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "5d490b5b0726077fa822",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -19879,7 +20392,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T14:41:08.972646+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "b9e09e746230010f2793",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -21052,7 +21565,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "aa5e65d6468daaa04d9a",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -21112,7 +21625,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "4c54a2c7e8508ba133b5",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -21141,7 +21654,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "8c92ee27ddf085f6cd82",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -21202,7 +21715,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "5fe26e5e9285c84f8959",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -21263,7 +21776,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "65a4b832b6a1c93842e2",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -21293,7 +21806,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "98c33e08f7754277c069",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -21323,7 +21836,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "9e63f7f03d483c7413b2",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -21354,7 +21867,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "786db45c3f33c3858994",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -21408,7 +21921,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "6825fd9bf9c77a4c5330",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -21469,7 +21982,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "c42b52eaaadd27d19c09",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -21499,7 +22012,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "05f7bb79e195b8f41e9c",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -21834,7 +22347,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "4e8d7ac29fe69b03c9dc",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -22062,7 +22575,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "297804c941d40c1c012f",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -22541,7 +23054,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-15T07:37:27.872224+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "974ad9b2839a5e5f6e74",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -22907,7 +23420,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-15T07:37:27.872224+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "062ab09e0119b326dbd6",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -23713,7 +24226,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-15T07:37:27.872224+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "cf43bdf1328935a67eb6",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -25139,7 +25652,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-12T01:28:36.391242+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
+      "lastSeenAt": "2026-12-30T16:42:24.046714+00:00",
       "id": "0ccddec4cba8231cf3ea",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -35459,472 +35972,6 @@
       "contentType": "news",
       "countries": [],
       "locations": []
-    },
-    {
-      "title": "Russia summons UK and French ambassadors over dubious ‘transcript’ of supposed plot to extend Ukraine war",
-      "url": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine",
-      "canonicalUrl": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine",
-      "source": "The Guardian World",
-      "category": "Conflictos",
-      "published": "2026-12-03T20:00:46+00:00",
-      "summary": "The Kremlin’s embrace of the bizarre ‘conversation’ seems to bolster its strategy of portraying France and the UK as hostile powers Russia’s foreign ministry has summoned the British and French ambassadors to Moscow over a dubious transcript of a phone call in which Andy Burnham and Emmanuel Macron supposedly plotted to aid Ukraine in order to seize Kaliningrad and drive Russia “back into the steppes”. A purported Japanese-language transcript of their phone call, which the UK has called fake and France has ridiculed as a forgery, was first posted by an anonymous blogger and then widely reported in Russian state media, before being endorsed by",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "war"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-04T08:17:32.714166+00:00",
-      "lastSeenAt": "2026-12-04T08:17:32.714166+00:00",
-      "id": "d8fca874950ce55c106c",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "UA",
-          "label": "Ucrania",
-          "relation": "mentioned",
-          "matchedAlias": "Ukraine",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine"
-        },
-        {
-          "countryCode": "RU",
-          "label": "Rusia",
-          "relation": "mentioned",
-          "matchedAlias": "Russia",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine"
-        },
-        {
-          "countryCode": "FR",
-          "label": "Francia",
-          "relation": "mentioned",
-          "matchedAlias": "France",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine"
-        },
-        {
-          "countryCode": "GB",
-          "label": "Reino Unido",
-          "relation": "mentioned",
-          "matchedAlias": "UK",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.theguardian.com/world/2026/dec/03/russia-transcript-uk-france-ukraine"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "Alemania enviará más misiles de defensa aérea a Ucrania",
-      "url": "https://www.dw.com/es/alemania-enviará-más-misiles-de-defensa-aérea-a-ucrania/a-80136143?maca=spa-rss-sp-all-1122-rdf",
-      "canonicalUrl": "https://www.dw.com/es/alemania-enviará-más-misiles-de-defensa-aérea-a-ucrania/a-80136143?maca=spa-rss-sp-all-1122-rdf",
-      "source": "DW Español",
-      "category": "Conflictos",
-      "published": "2026-12-03T19:32:00+00:00",
-      "summary": "\"Ucrania necesita urgentemente sistemas de defensa aérea\", aseguró el ministro alemán de Defensa, Boris Pistorius.",
-      "language": "es",
-      "languageMethod": "entry_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "misiles"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-04T08:17:32.714166+00:00",
-      "lastSeenAt": "2026-12-04T08:17:32.714166+00:00",
-      "id": "7d1fb8926e3a00fd7fb5",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "DE",
-          "label": "Alemania",
-          "relation": "mentioned",
-          "matchedAlias": "Alemania",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.dw.com/es/alemania-enviará-más-misiles-de-defensa-aérea-a-ucrania/a-80136143?maca=spa-rss-sp-all-1122-rdf"
-        },
-        {
-          "countryCode": "UA",
-          "label": "Ucrania",
-          "relation": "mentioned",
-          "matchedAlias": "Ucrania",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.dw.com/es/alemania-enviará-más-misiles-de-defensa-aérea-a-ucrania/a-80136143?maca=spa-rss-sp-all-1122-rdf"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "Las tecnológicas piden con urgencia que se adopte una seguridad avanzada online ante la amenaza de la computación cuántica y la IA",
-      "url": "https://www.bbc.com/mundo/articles/crz9dvy4kv4vo?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.com/mundo/articles/crz9dvy4kv4vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Mundo",
-      "category": "IA",
-      "published": "2026-12-03T18:44:41+00:00",
-      "summary": "Los expertos explican cómo los avances en inteligencia artificial y computación cuántica podrían afectar a los sistemas de seguridad digital y qué medidas se están tomando para adaptarlos a las nuevas tecnologías.",
-      "language": "es",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "ia"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-04T08:17:32.714166+00:00",
-      "lastSeenAt": "2026-12-07T12:05:50.487819+00:00",
-      "id": "b3aa1265b0796f35f59e",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
-      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-      "canonicalUrl": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-      "source": "Google Research",
-      "category": "IA",
-      "published": "2026-12-03T17:11:00+00:00",
-      "summary": "Generative AI",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "ai"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-04T08:17:32.714166+00:00",
-      "lastSeenAt": "2026-12-30T08:50:35.105620+00:00",
-      "id": "22baa50f955c7a086247",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "publisher_post",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Por segundo año consecutivo, más venezolanos regresan a su país de los que emigran, según la OIM",
-      "url": "https://www.bbc.com/mundo/articles/c95y1j5jn415o?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.com/mundo/articles/c95y1j5jn415o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Mundo",
-      "category": "Conflictos",
-      "published": "2026-12-03T15:16:24+00:00",
-      "summary": "La directora general de la OIM, Amy Pope, fue recibida en Venezuela por la presidenta encargada Delcy Rodríguez y aseguró que la dinámica de la migración venezolana está cambiando.",
-      "language": "es",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "summary_context",
-        "signals": [
-          "migracion",
-          "presidenta"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-02T10:46:48.658519+00:00",
-      "lastSeenAt": "2026-12-09T11:11:12.223683+00:00",
-      "id": "455840b6e8a7d9109ff5",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "VE",
-          "label": "Venezuela",
-          "relation": "mentioned",
-          "matchedAlias": "Venezuela",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.bbc.com/mundo/articles/c95y1j5jn415o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "Ese grupo que nunca leo por pereza ya tiene quien lo lea por mí: el nuevo agente de Telegram es mi revisor con IA",
-      "url": "https://www.xataka.com/robotica-e-ia/he-probado-dictator-nuevo-agente-ia-telegram-resume-tus-grupos-ordena-tus-chats-escribe-que-le-dictas",
-      "canonicalUrl": "https://www.xataka.com/robotica-e-ia/he-probado-dictator-nuevo-agente-ia-telegram-resume-tus-grupos-ordena-tus-chats-escribe-que-le-dictas",
-      "source": "Xataka IA",
-      "category": "IA",
-      "published": "2026-12-03T15:00:00+00:00",
-      "summary": "Ayer Pavel Durov salió a un escenario en Dubái a lo Chuck Norris y dispuesto a presentar una novedad para Telegram con la que cambiar por completo el uso de la mensajería instantánea: Dictator. Es una aplicación de IA, de momento para ordenadores con macOS, que une Telegram con un agente que tiene su propio ordenador virtual. Está basado en Hermes y ya está disponible para probar. No tardé en hacerlo. Se llama Dictator, utiliza como cerebro las suscripciones de IA que ya estemos pagando (también puede enlazar por API con servicios como OpenRouter ) y se mantiene vigilante en local y a golpe de Telegram. Ambos quedan enlazados en el primer pas",
-      "language": "es",
-      "languageMethod": "source_configuration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "ia"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-04T08:17:32.714166+00:00",
-      "lastSeenAt": "2026-12-07T02:29:59.315459+00:00",
-      "id": "dc2436e1d6d323e6db08",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "IA",
-      "published": "2026-12-03T14:55:41+00:00",
-      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "ai"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-03T13:02:17.993446+00:00",
-      "lastSeenAt": "2026-12-04T17:12:50.832507+00:00",
-      "id": "af55a975da928b2d4419",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-      "canonicalUrl": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-      "source": "BleepingComputer",
-      "category": "Ciberseguridad",
-      "published": "2026-12-03T14:14:17+00:00",
-      "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Ciberseguridad",
-        "reason": "title_topic",
-        "signals": [
-          "phishing"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-04T08:17:32.714166+00:00",
-      "lastSeenAt": "2026-12-04T17:12:50.832507+00:00",
-      "id": "967ac4629daa9d6473c6",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "canonicalUrl": "https://openai.com/business/customer-stories/intuit",
-      "source": "OpenAI News",
-      "category": "IA",
-      "published": "2026-12-03T14:00:00+00:00",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "openai"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-04T08:17:32.714166+00:00",
-      "lastSeenAt": "2026-12-18T15:43:38.327922+00:00",
-      "id": "4cb875fa8c036c79f5f0",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "publisher_post",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Rethinking governance for AI at scale",
-      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "canonicalUrl": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "source": "MIT Technology Review",
-      "category": "IA",
-      "published": "2026-12-03T14:00:00+00:00",
-      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "ai"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-04T08:17:32.714166+00:00",
-      "lastSeenAt": "2026-12-08T12:55:29.818318+00:00",
-      "id": "30c810b4a78b9e391f3c",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Building for two complementary modes of AI work",
-      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "canonicalUrl": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "source": "MIT Technology Review",
-      "category": "IA",
-      "published": "2026-12-03T14:00:00+00:00",
-      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "ai"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-04T08:17:32.714166+00:00",
-      "lastSeenAt": "2026-12-08T12:55:29.818318+00:00",
-      "id": "75746718e51c505f3e6e",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Race to form new Israeli governing coalition hit by ultimatum",
-      "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
-      "canonicalUrl": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "Conflictos",
-      "published": "2026-12-03T13:51:18+00:00",
-      "summary": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "coalition"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-04T08:17:32.714166+00:00",
-      "lastSeenAt": "2026-12-05T00:00:05.803371+00:00",
-      "id": "e7b5089f466e3084058a",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Gigantes tecnológicos piden adoptar criptografía poscuántica vs. IA",
-      "url": "https://www.dw.com/es/gigantes-tecnológicos-piden-adoptar-criptografía-poscuántica-vs-ia/a-80129242?maca=spa-rss-sp-all-1122-rdf",
-      "canonicalUrl": "https://www.dw.com/es/gigantes-tecnológicos-piden-adoptar-criptografía-poscuántica-vs-ia/a-80129242?maca=spa-rss-sp-all-1122-rdf",
-      "source": "DW Español",
-      "category": "IA",
-      "published": "2026-12-03T12:50:00+00:00",
-      "summary": "Amazón, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle respaldan las directrices del Gobierno de EE. UU. para adoptar algoritmos de los estándares de criptografía postcuántica (PQC) ante la IA cuántica.",
-      "language": "es",
-      "languageMethod": "entry_declaration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "ia"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-03T13:02:17.993446+00:00",
-      "lastSeenAt": "2026-12-03T13:02:17.993446+00:00",
-      "id": "9f7fd24f90b5f92820ab",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
-    },
-    {
-      "title": "Tecnológicas piden adoptar criptografía postcuántica frente a la IA",
-      "url": "https://www.dw.com/es/tecnológicas-piden-adoptar-criptografía-postcuántica-frente-a-la-ia/a-80129242?maca=spa-rss-sp-all-1122-rdf",
-      "canonicalUrl": "https://www.dw.com/es/tecnológicas-piden-adoptar-criptografía-postcuántica-frente-a-la-ia/a-80129242?maca=spa-rss-sp-all-1122-rdf",
-      "source": "DW Español",
-      "category": "IA",
-      "published": "2026-12-03T12:50:00+00:00",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle respaldan las directrices del Gobierno de EE. UU. para adoptar algoritmos de los estándares de criptografía postcuántica (PQC) ante la IA cuántica.",
-      "language": "es",
-      "languageMethod": "entry_declaration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "ia"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-04T08:17:32.714166+00:00",
-      "lastSeenAt": "2026-12-05T22:50:08.037611+00:00",
-      "id": "c2f305b0d9848ff1c29b",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
     }
   ],
   "sources": [
@@ -35934,12 +35981,12 @@
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "language": "en",
       "status": "ok",
-      "count": 5,
+      "count": 6,
       "receivedCount": 31,
-      "excludedCount": 26,
+      "excludedCount": 25,
       "error": null,
-      "lastAttemptAt": "2026-12-30T08:50:35.105620+00:00",
-      "lastSuccessAt": "2026-12-30T08:50:35.105620+00:00"
+      "lastAttemptAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSuccessAt": "2026-12-30T16:42:24.046714+00:00"
     },
     {
       "name": "Al Jazeera",
@@ -35947,12 +35994,12 @@
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "language": "en",
       "status": "ok",
-      "count": 5,
+      "count": 2,
       "receivedCount": 25,
-      "excludedCount": 20,
+      "excludedCount": 23,
       "error": null,
-      "lastAttemptAt": "2026-12-30T08:50:35.105620+00:00",
-      "lastSuccessAt": "2026-12-30T08:50:35.105620+00:00"
+      "lastAttemptAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSuccessAt": "2026-12-30T16:42:24.046714+00:00"
     },
     {
       "name": "The Guardian World",
@@ -35960,12 +36007,12 @@
       "url": "https://www.theguardian.com/world/rss",
       "language": "en",
       "status": "ok",
-      "count": 8,
+      "count": 5,
       "receivedCount": 35,
-      "excludedCount": 27,
+      "excludedCount": 30,
       "error": null,
-      "lastAttemptAt": "2026-12-30T08:50:35.105620+00:00",
-      "lastSuccessAt": "2026-12-30T08:50:35.105620+00:00"
+      "lastAttemptAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSuccessAt": "2026-12-30T16:42:24.046714+00:00"
     },
     {
       "name": "CISA Alerts",
@@ -35977,8 +36024,8 @@
       "receivedCount": 30,
       "excludedCount": 1,
       "error": null,
-      "lastAttemptAt": "2026-12-30T08:50:35.105620+00:00",
-      "lastSuccessAt": "2026-12-30T08:50:35.105620+00:00"
+      "lastAttemptAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSuccessAt": "2026-12-30T16:42:24.046714+00:00"
     },
     {
       "name": "BleepingComputer",
@@ -35990,8 +36037,8 @@
       "receivedCount": 15,
       "excludedCount": 9,
       "error": null,
-      "lastAttemptAt": "2026-12-30T08:50:35.105620+00:00",
-      "lastSuccessAt": "2026-12-30T08:50:35.105620+00:00"
+      "lastAttemptAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSuccessAt": "2026-12-30T16:42:24.046714+00:00"
     },
     {
       "name": "Cloudflare Blog",
@@ -36003,8 +36050,8 @@
       "receivedCount": 20,
       "excludedCount": 17,
       "error": null,
-      "lastAttemptAt": "2026-12-30T08:50:35.105620+00:00",
-      "lastSuccessAt": "2026-12-30T08:50:35.105620+00:00"
+      "lastAttemptAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSuccessAt": "2026-12-30T16:42:24.046714+00:00"
     },
     {
       "name": "Internet Society",
@@ -36016,8 +36063,8 @@
       "receivedCount": 20,
       "excludedCount": 18,
       "error": null,
-      "lastAttemptAt": "2026-12-30T08:50:35.105620+00:00",
-      "lastSuccessAt": "2026-12-30T08:50:35.105620+00:00"
+      "lastAttemptAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSuccessAt": "2026-12-30T16:42:24.046714+00:00"
     },
     {
       "name": "Google Research",
@@ -36029,8 +36076,8 @@
       "receivedCount": 35,
       "excludedCount": 23,
       "error": null,
-      "lastAttemptAt": "2026-12-30T08:50:35.105620+00:00",
-      "lastSuccessAt": "2026-12-30T08:50:35.105620+00:00"
+      "lastAttemptAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSuccessAt": "2026-12-30T16:42:24.046714+00:00"
     },
     {
       "name": "OpenAI News",
@@ -36042,8 +36089,8 @@
       "receivedCount": 35,
       "excludedCount": 16,
       "error": null,
-      "lastAttemptAt": "2026-12-30T08:50:35.105620+00:00",
-      "lastSuccessAt": "2026-12-30T08:50:35.105620+00:00"
+      "lastAttemptAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSuccessAt": "2026-12-30T16:42:24.046714+00:00"
     },
     {
       "name": "MIT Technology Review",
@@ -36051,12 +36098,12 @@
       "url": "https://www.technologyreview.com/feed/",
       "language": "en",
       "status": "ok",
-      "count": 3,
+      "count": 2,
       "receivedCount": 10,
-      "excludedCount": 7,
+      "excludedCount": 8,
       "error": null,
-      "lastAttemptAt": "2026-12-30T08:50:35.105620+00:00",
-      "lastSuccessAt": "2026-12-30T08:50:35.105620+00:00"
+      "lastAttemptAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSuccessAt": "2026-12-30T16:42:24.046714+00:00"
     },
     {
       "name": "BBC Mundo",
@@ -36064,12 +36111,12 @@
       "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
       "language": "es",
       "status": "ok",
-      "count": 6,
-      "receivedCount": 32,
-      "excludedCount": 26,
+      "count": 4,
+      "receivedCount": 34,
+      "excludedCount": 30,
       "error": null,
-      "lastAttemptAt": "2026-12-30T08:50:35.105620+00:00",
-      "lastSuccessAt": "2026-12-30T08:50:35.105620+00:00"
+      "lastAttemptAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSuccessAt": "2026-12-30T16:42:24.046714+00:00"
     },
     {
       "name": "DW Español",
@@ -36077,12 +36124,12 @@
       "url": "https://rss.dw.com/rdf/rss-sp-all",
       "language": "es",
       "status": "ok",
-      "count": 3,
-      "receivedCount": 15,
-      "excludedCount": 12,
+      "count": 5,
+      "receivedCount": 16,
+      "excludedCount": 11,
       "error": null,
-      "lastAttemptAt": "2026-12-30T08:50:35.105620+00:00",
-      "lastSuccessAt": "2026-12-30T08:50:35.105620+00:00"
+      "lastAttemptAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSuccessAt": "2026-12-30T16:42:24.046714+00:00"
     },
     {
       "name": "INCIBE-CERT",
@@ -36094,8 +36141,8 @@
       "receivedCount": 10,
       "excludedCount": 5,
       "error": null,
-      "lastAttemptAt": "2026-12-30T08:50:35.105620+00:00",
-      "lastSuccessAt": "2026-12-30T08:50:35.105620+00:00"
+      "lastAttemptAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSuccessAt": "2026-12-30T16:42:24.046714+00:00"
     },
     {
       "name": "Xataka IA",
@@ -36103,12 +36150,12 @@
       "url": "https://www.xataka.com/tag/inteligencia-artificial/rss2.xml",
       "language": "es",
       "status": "ok",
-      "count": 5,
+      "count": 6,
       "receivedCount": 10,
-      "excludedCount": 5,
+      "excludedCount": 4,
       "error": null,
-      "lastAttemptAt": "2026-12-30T08:50:35.105620+00:00",
-      "lastSuccessAt": "2026-12-30T08:50:35.105620+00:00"
+      "lastAttemptAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSuccessAt": "2026-12-30T16:42:24.046714+00:00"
     },
     {
       "name": "Xataka Internet",
@@ -36120,8 +36167,8 @@
       "receivedCount": 10,
       "excludedCount": 5,
       "error": null,
-      "lastAttemptAt": "2026-12-30T08:50:35.105620+00:00",
-      "lastSuccessAt": "2026-12-30T08:50:35.105620+00:00"
+      "lastAttemptAt": "2026-12-30T16:42:24.046714+00:00",
+      "lastSuccessAt": "2026-12-30T16:42:24.046714+00:00"
     }
   ],
   "relatedGroups": [
@@ -36152,13 +36199,13 @@
   ],
   "retentionDays": 30,
   "collection": {
-    "startedAt": "2026-12-30T08:50:35.105620+00:00",
-    "completedAt": "2026-12-30T08:50:41.069054+00:00",
+    "startedAt": "2026-12-30T16:42:24.046714+00:00",
+    "completedAt": "2026-12-30T16:42:31.421527+00:00",
     "outcome": "ok",
     "successfulSources": 15,
     "totalSources": 15,
     "trigger": "schedule",
-    "runId": "52715315124",
+    "runId": "52794291941",
     "requestId": null
   },
   "scopeFilter": {

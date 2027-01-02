@@ -1,16 +1,64 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-01T20:57:06.216807+00:00",
-  "lastAttemptAt": "2027-01-01T20:57:06.216807+00:00",
+  "updatedAt": "2027-01-02T01:57:22.457062+00:00",
+  "lastAttemptAt": "2027-01-02T01:57:22.457062+00:00",
   "items": [
     {
-      "title": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes",
-      "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-      "canonicalUrl": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+      "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "canonicalUrl": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
       "source": "The Guardian World",
       "category": "Conflictos",
-      "published": "2027-01-01T20:35:00+00:00",
-      "summary": "Britain withdraws diplomatic staff and Israeli military on high alert as Tehran holds talks with neighbours A flurry of diplomatic moves unfurled on Friday amid rising fears that the US may be about to unleash new military strikes on Iran following reports that Donald Trump and top White House advisers met last week to discuss options for renewed military action. The diplomatic developments include a decision by Britain to withdraw all Foreign Office staff from Iran amid concerns about the security situation in the country. Continue reading...",
+      "published": "2027-01-02T01:40:08+00:00",
+      "summary": "President claimed ‘Iran’s increasingly brazen conduct in recent months’ led to latest attack US and Israel launch airstrikes against Iran as Trump issues new threat Sign up for the Breaking News US email Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”. “Trump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.” Continue reading...",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "summary_context",
+        "signals": [
+          "airstrikes",
+          "military",
+          "war"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2027-01-02T01:57:22.457062+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
+      "id": "1892d19e19364faf63df",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "IL",
+          "label": "Israel",
+          "relation": "mentioned",
+          "matchedAlias": "Israel",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+        },
+        {
+          "countryCode": "IR",
+          "label": "Irán",
+          "relation": "mentioned",
+          "matchedAlias": "Iran",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
+      "canonicalUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes",
+      "source": "Al Jazeera",
+      "category": "Conflictos",
+      "published": "2027-01-02T01:29:08+00:00",
+      "summary": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
       "language": "en",
       "languageMethod": "feed_declaration",
       "relevance": {
@@ -18,13 +66,253 @@
         "category": "Conflictos",
         "reason": "title_topic",
         "signals": [
-          "diplomatic"
+          "missiles"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2027-01-02T01:57:22.457062+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
+      "id": "2c3dd99950624cf58d74",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "IL",
+          "label": "Israel",
+          "relation": "mentioned",
+          "matchedAlias": "Israel",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss"
+        },
+        {
+          "countryCode": "IR",
+          "label": "Irán",
+          "relation": "mentioned",
+          "matchedAlias": "Iran",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+      "canonicalUrl": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+      "source": "The Guardian World",
+      "category": "Conflictos",
+      "published": "2027-01-02T00:48:25+00:00",
+      "summary": "US president announces ‘missile, aerial, and drone attack’ as Iran reports explosions in Tehran and Mashhad Middle East crisis live The United States and Israel launched a new round of strikes on Iran early on Saturday morning, Donald Trump confirmed on social media, resuming major military operations in the 10-month-old conflict for the first time in months. “This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,” Trump wrote on his Truth Social platform. “PLEASE LET THIS STATEMENT SERVE TO REPRESENT THE FACT THAT IF I",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "airstrikes"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2027-01-02T01:57:22.457062+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
+      "id": "e537754688db1c0e1193",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "US",
+          "label": "Estados Unidos",
+          "relation": "mentioned",
+          "matchedAlias": "United States",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
+        },
+        {
+          "countryCode": "IL",
+          "label": "Israel",
+          "relation": "mentioned",
+          "matchedAlias": "Israel",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
+        },
+        {
+          "countryCode": "IR",
+          "label": "Irán",
+          "relation": "mentioned",
+          "matchedAlias": "Iran",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+      "canonicalUrl": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
+      "source": "Al Jazeera",
+      "category": "Conflictos",
+      "published": "2027-01-02T00:00:00+00:00",
+      "summary": "The US and Israel launch air strikes on Iran as explosions rock cities across the country, including Tehran.",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "war"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2027-01-02T01:57:22.457062+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
+      "id": "3bf0b7056a6fb61fcdc1",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "IL",
+          "label": "Israel",
+          "relation": "mentioned",
+          "matchedAlias": "Israel",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss"
+        },
+        {
+          "countryCode": "IR",
+          "label": "Irán",
+          "relation": "mentioned",
+          "matchedAlias": "Iran",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+      "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
+      "canonicalUrl": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends",
+      "source": "Al Jazeera",
+      "category": "Conflictos",
+      "published": "2027-01-01T23:37:25+00:00",
+      "summary": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "ceasefire",
+          "missile"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2027-01-02T01:57:22.457062+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
+      "id": "75049d80a6fa5df07b38",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "UA",
+          "label": "Ucrania",
+          "relation": "mentioned",
+          "matchedAlias": "Ukraine",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+        },
+        {
+          "countryCode": "RU",
+          "label": "Rusia",
+          "relation": "mentioned",
+          "matchedAlias": "Russia",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
+      "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+      "canonicalUrl": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+      "source": "Al Jazeera",
+      "category": "Conflictos",
+      "published": "2027-01-01T23:14:56+00:00",
+      "summary": "US President Donald Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "missiles"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2027-01-02T01:57:22.457062+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
+      "id": "571e936ad9f3268cd677",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "IL",
+          "label": "Israel",
+          "relation": "mentioned",
+          "matchedAlias": "Israel",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss"
+        },
+        {
+          "countryCode": "IR",
+          "label": "Irán",
+          "relation": "mentioned",
+          "matchedAlias": "Iran",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss"
+        }
+      ],
+      "locations": []
+    },
+    {
+      "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+      "canonicalUrl": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+      "source": "The Guardian World",
+      "category": "Conflictos",
+      "published": "2027-01-01T22:48:52+00:00",
+      "summary": "Britain withdraws staff from Tehran and Israeli military on high alert amid flurry of diplomatic activity Donald Trump reportedly met with top national security advisers on Friday to discuss options for new military strikes on Iran, the Wall Street Journal reported , as a flurry of diplomatic moves unfurled amid rising fears about renewed military action by the US. Axios reported earlier on Friday on Trump’s plans to convene another meeting on Iran, two days after he met with advisers to discuss potential strikes. Continue reading...",
+      "language": "en",
+      "languageMethod": "feed_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "summary_context",
+        "signals": [
+          "diplomatic",
+          "military"
         ],
         "method": "topic_rules",
         "version": 1
       },
       "firstSeenAt": "2027-01-01T20:57:06.216807+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "5694595192a53d21720f",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -50,6 +338,60 @@
       "locations": []
     },
     {
+      "title": "Estados Unidos e Israel reanudan bombardeos a gran escala contra Irán",
+      "url": "https://www.dw.com/es/estados-unidos-e-israel-reanudan-bombardeos-a-gran-escala-contra-irán/a-80333194?maca=spa-rss-sp-all-1122-rdf",
+      "canonicalUrl": "https://www.dw.com/es/estados-unidos-e-israel-reanudan-bombardeos-a-gran-escala-contra-irán/a-80333194?maca=spa-rss-sp-all-1122-rdf",
+      "source": "DW Español",
+      "category": "Conflictos",
+      "published": "2027-01-01T22:35:00+00:00",
+      "summary": "El mandatario Donald Trump amenazó con \"aniquilar\" la economía de Irán, que ya anunció una respuesta \"contundente y decisiva\" a los ataques.",
+      "language": "es",
+      "languageMethod": "entry_declaration",
+      "relevance": {
+        "included": true,
+        "category": "Conflictos",
+        "reason": "title_topic",
+        "signals": [
+          "bombardeos"
+        ],
+        "method": "topic_rules",
+        "version": 1
+      },
+      "firstSeenAt": "2027-01-02T01:57:22.457062+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
+      "id": "9f8c96f8559d15bd391a",
+      "categoryMethod": "scope_topic_rules",
+      "verification": "not_independently_verified",
+      "contentType": "news",
+      "countries": [
+        {
+          "countryCode": "US",
+          "label": "Estados Unidos",
+          "relation": "mentioned",
+          "matchedAlias": "Estados Unidos",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.dw.com/es/estados-unidos-e-israel-reanudan-bombardeos-a-gran-escala-contra-irán/a-80333194?maca=spa-rss-sp-all-1122-rdf"
+        },
+        {
+          "countryCode": "IL",
+          "label": "Israel",
+          "relation": "mentioned",
+          "matchedAlias": "Israel",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.dw.com/es/estados-unidos-e-israel-reanudan-bombardeos-a-gran-escala-contra-irán/a-80333194?maca=spa-rss-sp-all-1122-rdf"
+        },
+        {
+          "countryCode": "IR",
+          "label": "Irán",
+          "relation": "mentioned",
+          "matchedAlias": "Iran",
+          "method": "dictionary",
+          "evidenceUrl": "https://www.dw.com/es/estados-unidos-e-israel-reanudan-bombardeos-a-gran-escala-contra-irán/a-80333194?maca=spa-rss-sp-all-1122-rdf"
+        }
+      ],
+      "locations": []
+    },
+    {
       "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
       "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
       "canonicalUrl": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war",
@@ -70,7 +412,7 @@
         "version": 1
       },
       "firstSeenAt": "2027-01-01T20:57:06.216807+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "87b540ca00d49b0874e0",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -116,7 +458,7 @@
         "version": 1
       },
       "firstSeenAt": "2027-01-01T20:57:06.216807+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "d97c810d9204281f45e3",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -145,7 +487,7 @@
         "version": 1
       },
       "firstSeenAt": "2027-01-01T13:19:31.885645+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "774992197c58c0e587a1",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -183,7 +525,7 @@
         "version": 1
       },
       "firstSeenAt": "2027-01-01T20:57:06.216807+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "fb5deeab8b8fd1a62da6",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -251,7 +593,7 @@
         "version": 1
       },
       "firstSeenAt": "2027-01-01T20:57:06.216807+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "48e395a5ec3617ac1c56",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -298,7 +640,7 @@
         "version": 1
       },
       "firstSeenAt": "2027-01-01T20:57:06.216807+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "3a44ff9f2953867fb937",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -374,7 +716,7 @@
         "version": 1
       },
       "firstSeenAt": "2027-01-01T13:19:31.885645+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "6e3b856768e1183d2611",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -505,7 +847,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-31T23:47:49.878018+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "15372f75db46864ebf1d",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -855,7 +1197,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-31T23:47:49.878018+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "848f7901c6796c7a898f",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -901,7 +1243,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-31T18:19:55.805362+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "dfc8886c0a07b38686e8",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -939,7 +1281,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-31T23:47:49.878018+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "5fa0e04f46aef0cdaba4",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -969,7 +1311,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-31T23:47:49.878018+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "1fbcc85ed780b60cf7fb",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -1007,7 +1349,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-30T22:35:56.969924+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "4ac98e53006750fd798b",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -1221,7 +1563,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-31T18:19:55.805362+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "58c9aaacdb16caa325b2",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -1297,7 +1639,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-31T18:19:55.805362+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "ad83a2a7ae8a6a1597df",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -1410,7 +1752,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-31T18:19:55.805362+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "22aae91d0be7ed70c29c",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -1456,7 +1798,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-31T23:47:49.878018+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "c0218c2005577d25666f",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -1951,7 +2293,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-30T16:42:24.046714+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "629a24309f39db1d19bb",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -2179,7 +2521,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-30T16:42:24.046714+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "57c79ee1ef3be58aa47d",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -2208,7 +2550,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-30T16:42:24.046714+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "17cf3626c2c899c9ce98",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -2360,7 +2702,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-30T22:35:56.969924+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "7a6fc91346725b66c042",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -2418,7 +2760,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-30T16:42:24.046714+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "e53cf7c577e175279684",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -2476,7 +2818,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-30T08:50:35.105620+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "30abdd7226202b61b218",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -3018,7 +3360,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-29T20:53:51.903890+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "4366badecf792280f136",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -3266,7 +3608,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-29T20:53:51.903890+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "d88c2a8687c61fbb79a0",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -3409,7 +3751,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-29T20:53:51.903890+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "b66581ba5619076182e1",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -3494,7 +3836,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-29T13:13:15.974324+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "9fe6c6812487e3ff5521",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -3562,7 +3904,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-29T20:53:51.903890+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "9a277e787e171c8d5651",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -5199,7 +5541,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-28T23:20:13.836194+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "253932536ab08d3385e1",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -9857,7 +10199,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-23T21:19:26.404666+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "4c94ebec3870de97cbe5",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -10585,7 +10927,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-23T21:19:26.404666+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "c231f62fa3408ae2ca4c",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -10744,7 +11086,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-23T16:08:56.160457+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "48c1113215702c8ff83f",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -11279,7 +11621,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-24T07:53:10.561945+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "4fab33da78714cc20d4d",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -11602,7 +11944,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-22T21:55:37.392324+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "485b3725f878d0a2ea3e",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -11756,7 +12098,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-22T21:55:37.392324+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "4d01301b1d80e278d57a",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -12202,7 +12544,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-22T21:55:37.392324+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "a05aa314a345085b0625",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -12231,7 +12573,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-22T21:55:37.392324+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "bcb138e2775990be6991",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -12520,7 +12862,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-23T08:43:33.223076+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "bbe8dea14490baaad45e",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -13095,7 +13437,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-22T17:01:44.668391+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "f0d10c2831494cc6f6ac",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -13644,7 +13986,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-21T20:12:44.520224+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "9935b53850acd7226995",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -14068,7 +14410,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-21T10:58:24.959912+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "d294495880cbc598096e",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -14493,7 +14835,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-22T02:16:37.114359+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "7bcfd617ed679f324479",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -15971,7 +16313,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-19T15:10:43.837543+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "2c1c0ba26037f36a4af0",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -16009,7 +16351,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-19T15:10:43.837543+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "ada2d2bd2c47f15f3399",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -16757,7 +17099,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-18T20:14:26.404167+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "8581291c60b6bb203221",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -16786,7 +17128,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-18T20:14:26.404167+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "60f468f820b84ff8a677",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -16987,7 +17329,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-18T23:47:16.641243+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "74d895ac5f3515e825d3",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -17016,7 +17358,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-18T20:14:26.404167+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "88f5bfc0a828ea1a25fb",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -17264,7 +17606,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-18T15:43:38.327922+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "7b8e3adde0e882754ead",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -17468,7 +17810,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-18T20:14:26.404167+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "88243b2551bd3a7bd598",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -17498,7 +17840,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-18T20:14:26.404167+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "59a3bc9939b05d6be576",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -17821,7 +18163,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-18T23:47:16.641243+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "30bc467cf00aa22895aa",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -17850,7 +18192,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-19T03:13:42.738711+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "5bd559d3620895a8d14f",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18301,7 +18643,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "87588e29dd0215bb9508",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18397,7 +18739,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "c82f978b96ca7d1e74e4",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18806,7 +19148,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "684789a173366d8b826c",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18845,7 +19187,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "e46525365e0547b75cf0",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18875,7 +19217,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "0ff84fed05edda263db4",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18906,7 +19248,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "43ec21d9b86599ffc170",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18945,7 +19287,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "43d9ac88f64477e7bf86",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -18976,7 +19318,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "c308a03cc405f4b4df22",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -19016,7 +19358,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "0b800e6a66f8298d605d",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -19047,7 +19389,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "2996e85fd09019d5c691",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -19087,7 +19429,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "e41b7aeb875617fc233b",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -19126,7 +19468,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "5ec19ba68117c97ee301",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -19166,7 +19508,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T19:59:01.603655+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "652047ddf3530335dd07",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -19204,7 +19546,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T23:35:58.481264+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "00298a31d02f46a7d75f",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -20196,7 +20538,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-17T15:38:38.903144+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "a9e79e8ade0e86345d99",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -21123,7 +21465,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T22:23:10.665027+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "5d490b5b0726077fa822",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -22302,7 +22644,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T14:41:08.972646+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "b9e09e746230010f2793",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -23475,7 +23817,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "aa5e65d6468daaa04d9a",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -23535,7 +23877,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "4c54a2c7e8508ba133b5",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -23564,7 +23906,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "8c92ee27ddf085f6cd82",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -23686,7 +24028,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "65a4b832b6a1c93842e2",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -23716,7 +24058,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "98c33e08f7754277c069",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -23746,7 +24088,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "9e63f7f03d483c7413b2",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -23831,7 +24173,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "6825fd9bf9c77a4c5330",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -23892,7 +24234,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "c42b52eaaadd27d19c09",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -23922,7 +24264,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "05f7bb79e195b8f41e9c",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -24257,7 +24599,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "4e8d7ac29fe69b03c9dc",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -24485,7 +24827,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-16T03:12:15.310279+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "297804c941d40c1c012f",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -24964,7 +25306,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-15T07:37:27.872224+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "974ad9b2839a5e5f6e74",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -25330,7 +25672,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-15T07:37:27.872224+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "062ab09e0119b326dbd6",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -26136,7 +26478,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-15T07:37:27.872224+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "cf43bdf1328935a67eb6",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -27562,7 +27904,7 @@
         "version": 1
       },
       "firstSeenAt": "2026-12-12T01:28:36.391242+00:00",
-      "lastSeenAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastSeenAt": "2027-01-02T01:57:22.457062+00:00",
       "id": "0ccddec4cba8231cf3ea",
       "categoryMethod": "scope_topic_rules",
       "verification": "not_independently_verified",
@@ -35967,279 +36309,6 @@
         }
       ],
       "locations": []
-    },
-    {
-      "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
-      "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
-      "canonicalUrl": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution",
-      "source": "Al Jazeera",
-      "category": "Conflictos",
-      "published": "2026-12-05T15:20:01+00:00",
-      "summary": "Foreign minister says Tehran has the right to defend itself by carrying out strikes on US targets in the region.",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "war"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-05T16:35:55.288804+00:00",
-      "lastSeenAt": "2026-12-05T16:35:55.288804+00:00",
-      "id": "97e2c402e9e82fe7f695",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "IR",
-          "label": "Irán",
-          "relation": "mentioned",
-          "matchedAlias": "Iran",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
-      "url": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss",
-      "canonicalUrl": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai",
-      "source": "Al Jazeera",
-      "category": "IA",
-      "published": "2026-12-05T15:01:59+00:00",
-      "summary": "Head of MI6, Blaise Metreweli, says that only a global effort can contain the dangers at stake.",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "ai"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-05T16:35:55.288804+00:00",
-      "lastSeenAt": "2026-12-05T16:35:55.288804+00:00",
-      "id": "005e46e2db0bbaa3a85f",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "GB",
-          "label": "Reino Unido",
-          "relation": "mentioned",
-          "matchedAlias": "UK",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
-      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-      "canonicalUrl": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-      "source": "The Guardian World",
-      "category": "IA",
-      "published": "2026-12-05T13:49:14+00:00",
-      "summary": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russian AI cyber-attacks? The head of Britain’s foreign intelligence agency has warned of the “potentially catastrophic risks” of AI, including greater Russian use of cognitive warfare. Blaise Metreweli said war was “spreading into new dimensions”, including “into space and below ground”. She added: “The frontline has edged ever closer to home, with drones, sabotage, assassination plots, cyber and cognitive warfare designed to divide us and disrupt our democracies.” Cont",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "ai"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-05T16:35:55.288804+00:00",
-      "lastSeenAt": "2026-12-06T03:38:06.922785+00:00",
-      "id": "872b9412e49550e1a44e",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "GB",
-          "label": "Reino Unido",
-          "relation": "mentioned",
-          "matchedAlias": "Britain",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "Qatar’s PM says diplomacy requires courage not weakness at Doha Forum",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss",
-      "canonicalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum",
-      "source": "Al Jazeera",
-      "category": "Conflictos",
-      "published": "2026-12-05T12:44:30+00:00",
-      "summary": "Qatar’s prime minister has defended diplomacy as an act of courage, urging continued dialogue to resolve conflicts.",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "diplomacy"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-05T16:35:55.288804+00:00",
-      "lastSeenAt": "2026-12-05T16:35:55.288804+00:00",
-      "id": "55ab0a79ced236efcdb2",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "QA",
-          "label": "Catar",
-          "relation": "mentioned",
-          "matchedAlias": "Qatar",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "Coalición liderada por Arabia Saudita denuncia nuevo ataque de hutíes",
-      "url": "https://www.dw.com/es/coalición-liderada-por-arabia-saudita-denuncia-nuevo-ataque-de-hutíes/a-80149510?maca=spa-rss-sp-all-1122-rdf",
-      "canonicalUrl": "https://www.dw.com/es/coalición-liderada-por-arabia-saudita-denuncia-nuevo-ataque-de-hutíes/a-80149510?maca=spa-rss-sp-all-1122-rdf",
-      "source": "DW Español",
-      "category": "Conflictos",
-      "published": "2026-12-05T12:34:00+00:00",
-      "summary": "Los rebeldes de Yemen siguen en su ofensiva por controlar el mar Rojo y alejar la influencia saudita.",
-      "language": "es",
-      "languageMethod": "entry_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "coalicion"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-05T16:35:55.288804+00:00",
-      "lastSeenAt": "2026-12-06T03:38:06.922785+00:00",
-      "id": "19ae26dffa0714315801",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "SA",
-          "label": "Arabia Saudita",
-          "relation": "mentioned",
-          "matchedAlias": "Arabia Saudita",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.dw.com/es/coalición-liderada-por-arabia-saudita-denuncia-nuevo-ataque-de-hutíes/a-80149510?maca=spa-rss-sp-all-1122-rdf"
-        },
-        {
-          "countryCode": "YE",
-          "label": "Yemen",
-          "relation": "mentioned",
-          "matchedAlias": "Yemen",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.dw.com/es/coalición-liderada-por-arabia-saudita-denuncia-nuevo-ataque-de-hutíes/a-80149510?maca=spa-rss-sp-all-1122-rdf"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
-      "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
-      "canonicalUrl": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
-      "source": "Al Jazeera",
-      "category": "Conflictos",
-      "published": "2026-12-05T12:31:31+00:00",
-      "summary": "The Saudi-led coalition said it intercepted and destroyed several drones launched by the Houthis towards the kingdom.",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "Conflictos",
-        "reason": "title_topic",
-        "signals": [
-          "coalition"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-05T16:35:55.288804+00:00",
-      "lastSeenAt": "2026-12-05T16:35:55.288804+00:00",
-      "id": "d78ccc07ae558e83bfd3",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [
-        {
-          "countryCode": "SA",
-          "label": "Arabia Saudita",
-          "relation": "mentioned",
-          "matchedAlias": "Saudi Arabia",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss"
-        },
-        {
-          "countryCode": "YE",
-          "label": "Yemen",
-          "relation": "mentioned",
-          "matchedAlias": "Yemen",
-          "method": "dictionary",
-          "evidenceUrl": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss"
-        }
-      ],
-      "locations": []
-    },
-    {
-      "title": "‘The public needs to know which voting records are AI’",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/the-public-needs-to-know-which-voting-records-are?traffic_source=rss",
-      "canonicalUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/5/the-public-needs-to-know-which-voting-records-are",
-      "source": "Al Jazeera",
-      "category": "IA",
-      "published": "2026-12-05T12:06:30+00:00",
-      "summary": "‘The public needs to know which voting records are AI’",
-      "language": "en",
-      "languageMethod": "feed_declaration",
-      "relevance": {
-        "included": true,
-        "category": "IA",
-        "reason": "title_topic",
-        "signals": [
-          "ai"
-        ],
-        "method": "topic_rules",
-        "version": 1
-      },
-      "firstSeenAt": "2026-12-05T16:35:55.288804+00:00",
-      "lastSeenAt": "2026-12-05T16:35:55.288804+00:00",
-      "id": "5391e2ed68e37c2c7346",
-      "categoryMethod": "scope_topic_rules",
-      "verification": "not_independently_verified",
-      "contentType": "news",
-      "countries": [],
-      "locations": []
     }
   ],
   "sources": [
@@ -36253,8 +36322,8 @@
       "receivedCount": 35,
       "excludedCount": 32,
       "error": null,
-      "lastAttemptAt": "2027-01-01T20:57:06.216807+00:00",
-      "lastSuccessAt": "2027-01-01T20:57:06.216807+00:00"
+      "lastAttemptAt": "2027-01-02T01:57:22.457062+00:00",
+      "lastSuccessAt": "2027-01-02T01:57:22.457062+00:00"
     },
     {
       "name": "Al Jazeera",
@@ -36262,12 +36331,12 @@
       "url": "https://www.aljazeera.com/xml/rss/all.xml",
       "language": "en",
       "status": "ok",
-      "count": 3,
+      "count": 6,
       "receivedCount": 25,
-      "excludedCount": 22,
+      "excludedCount": 19,
       "error": null,
-      "lastAttemptAt": "2027-01-01T20:57:06.216807+00:00",
-      "lastSuccessAt": "2027-01-01T20:57:06.216807+00:00"
+      "lastAttemptAt": "2027-01-02T01:57:22.457062+00:00",
+      "lastSuccessAt": "2027-01-02T01:57:22.457062+00:00"
     },
     {
       "name": "The Guardian World",
@@ -36275,12 +36344,12 @@
       "url": "https://www.theguardian.com/world/rss",
       "language": "en",
       "status": "ok",
-      "count": 7,
+      "count": 9,
       "receivedCount": 35,
-      "excludedCount": 28,
+      "excludedCount": 26,
       "error": null,
-      "lastAttemptAt": "2027-01-01T20:57:06.216807+00:00",
-      "lastSuccessAt": "2027-01-01T20:57:06.216807+00:00"
+      "lastAttemptAt": "2027-01-02T01:57:22.457062+00:00",
+      "lastSuccessAt": "2027-01-02T01:57:22.457062+00:00"
     },
     {
       "name": "CISA Alerts",
@@ -36292,8 +36361,8 @@
       "receivedCount": 30,
       "excludedCount": 1,
       "error": null,
-      "lastAttemptAt": "2027-01-01T20:57:06.216807+00:00",
-      "lastSuccessAt": "2027-01-01T20:57:06.216807+00:00"
+      "lastAttemptAt": "2027-01-02T01:57:22.457062+00:00",
+      "lastSuccessAt": "2027-01-02T01:57:22.457062+00:00"
     },
     {
       "name": "BleepingComputer",
@@ -36305,8 +36374,8 @@
       "receivedCount": 15,
       "excludedCount": 10,
       "error": null,
-      "lastAttemptAt": "2027-01-01T20:57:06.216807+00:00",
-      "lastSuccessAt": "2027-01-01T20:57:06.216807+00:00"
+      "lastAttemptAt": "2027-01-02T01:57:22.457062+00:00",
+      "lastSuccessAt": "2027-01-02T01:57:22.457062+00:00"
     },
     {
       "name": "Cloudflare Blog",
@@ -36318,8 +36387,8 @@
       "receivedCount": 20,
       "excludedCount": 17,
       "error": null,
-      "lastAttemptAt": "2027-01-01T20:57:06.216807+00:00",
-      "lastSuccessAt": "2027-01-01T20:57:06.216807+00:00"
+      "lastAttemptAt": "2027-01-02T01:57:22.457062+00:00",
+      "lastSuccessAt": "2027-01-02T01:57:22.457062+00:00"
     },
     {
       "name": "Internet Society",
@@ -36331,8 +36400,8 @@
       "receivedCount": 20,
       "excludedCount": 18,
       "error": null,
-      "lastAttemptAt": "2027-01-01T20:57:06.216807+00:00",
-      "lastSuccessAt": "2027-01-01T20:57:06.216807+00:00"
+      "lastAttemptAt": "2027-01-02T01:57:22.457062+00:00",
+      "lastSuccessAt": "2027-01-02T01:57:22.457062+00:00"
     },
     {
       "name": "Google Research",
@@ -36344,8 +36413,8 @@
       "receivedCount": 35,
       "excludedCount": 23,
       "error": null,
-      "lastAttemptAt": "2027-01-01T20:57:06.216807+00:00",
-      "lastSuccessAt": "2027-01-01T20:57:06.216807+00:00"
+      "lastAttemptAt": "2027-01-02T01:57:22.457062+00:00",
+      "lastSuccessAt": "2027-01-02T01:57:22.457062+00:00"
     },
     {
       "name": "OpenAI News",
@@ -36357,8 +36426,8 @@
       "receivedCount": 35,
       "excludedCount": 16,
       "error": null,
-      "lastAttemptAt": "2027-01-01T20:57:06.216807+00:00",
-      "lastSuccessAt": "2027-01-01T20:57:06.216807+00:00"
+      "lastAttemptAt": "2027-01-02T01:57:22.457062+00:00",
+      "lastSuccessAt": "2027-01-02T01:57:22.457062+00:00"
     },
     {
       "name": "MIT Technology Review",
@@ -36368,7 +36437,7 @@
       "status": "error",
       "count": 0,
       "error": "not well-formed (invalid token): line 262, column 245",
-      "lastAttemptAt": "2027-01-01T20:57:06.216807+00:00",
+      "lastAttemptAt": "2027-01-02T01:57:22.457062+00:00",
       "lastSuccessAt": "2027-01-01T04:44:24.697194+00:00"
     },
     {
@@ -36377,12 +36446,12 @@
       "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
       "language": "es",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "receivedCount": 34,
-      "excludedCount": 32,
+      "excludedCount": 33,
       "error": null,
-      "lastAttemptAt": "2027-01-01T20:57:06.216807+00:00",
-      "lastSuccessAt": "2027-01-01T20:57:06.216807+00:00"
+      "lastAttemptAt": "2027-01-02T01:57:22.457062+00:00",
+      "lastSuccessAt": "2027-01-02T01:57:22.457062+00:00"
     },
     {
       "name": "DW Español",
@@ -36391,11 +36460,11 @@
       "language": "es",
       "status": "ok",
       "count": 2,
-      "receivedCount": 17,
-      "excludedCount": 15,
+      "receivedCount": 15,
+      "excludedCount": 13,
       "error": null,
-      "lastAttemptAt": "2027-01-01T20:57:06.216807+00:00",
-      "lastSuccessAt": "2027-01-01T20:57:06.216807+00:00"
+      "lastAttemptAt": "2027-01-02T01:57:22.457062+00:00",
+      "lastSuccessAt": "2027-01-02T01:57:22.457062+00:00"
     },
     {
       "name": "INCIBE-CERT",
@@ -36407,8 +36476,8 @@
       "receivedCount": 10,
       "excludedCount": 5,
       "error": null,
-      "lastAttemptAt": "2027-01-01T20:57:06.216807+00:00",
-      "lastSuccessAt": "2027-01-01T20:57:06.216807+00:00"
+      "lastAttemptAt": "2027-01-02T01:57:22.457062+00:00",
+      "lastSuccessAt": "2027-01-02T01:57:22.457062+00:00"
     },
     {
       "name": "Xataka IA",
@@ -36420,8 +36489,8 @@
       "receivedCount": 10,
       "excludedCount": 4,
       "error": null,
-      "lastAttemptAt": "2027-01-01T20:57:06.216807+00:00",
-      "lastSuccessAt": "2027-01-01T20:57:06.216807+00:00"
+      "lastAttemptAt": "2027-01-02T01:57:22.457062+00:00",
+      "lastSuccessAt": "2027-01-02T01:57:22.457062+00:00"
     },
     {
       "name": "Xataka Internet",
@@ -36433,8 +36502,8 @@
       "receivedCount": 10,
       "excludedCount": 5,
       "error": null,
-      "lastAttemptAt": "2027-01-01T20:57:06.216807+00:00",
-      "lastSuccessAt": "2027-01-01T20:57:06.216807+00:00"
+      "lastAttemptAt": "2027-01-02T01:57:22.457062+00:00",
+      "lastSuccessAt": "2027-01-02T01:57:22.457062+00:00"
     }
   ],
   "relatedGroups": [
@@ -36465,13 +36534,13 @@
   ],
   "retentionDays": 30,
   "collection": {
-    "startedAt": "2027-01-01T20:57:06.216807+00:00",
-    "completedAt": "2027-01-01T20:57:17.841143+00:00",
+    "startedAt": "2027-01-02T01:57:22.457062+00:00",
+    "completedAt": "2027-01-02T01:57:33.089520+00:00",
     "outcome": "partial",
     "successfulSources": 14,
     "totalSources": 15,
     "trigger": "schedule",
-    "runId": "53198539854",
+    "runId": "53232590725",
     "requestId": null
   },
   "scopeFilter": {
